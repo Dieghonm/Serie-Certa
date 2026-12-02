@@ -1,5 +1,6 @@
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
+import { FundoTela } from "@/components/FundoTela";
 import { cores } from "@/styles/tema";
 
 export default function RootLayout() {
@@ -7,12 +8,13 @@ export default function RootLayout() {
     <>
       <StatusBar style="light" />
       <Stack
+        screenLayout={({ children }) => <FundoTela>{children}</FundoTela>}
         screenOptions={{
-          headerStyle: { backgroundColor: cores.fundo },
+          headerStyle: { backgroundColor: cores.fundoBase },
           headerTintColor: cores.texto,
-          headerTitleStyle: { fontWeight: "700" },
+          headerTitleStyle: { fontWeight: "800", fontSize: 20 },
           headerShadowVisible: false,
-          contentStyle: { backgroundColor: cores.fundo },
+          contentStyle: { backgroundColor: cores.fundoBase },
         }}
       >
         <Stack.Screen name="index" options={{ title: "Série Certa" }} />

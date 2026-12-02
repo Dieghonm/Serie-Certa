@@ -10,6 +10,9 @@ const NOMES_GRUPOS: Record<string, string> = {
   peito: "Peito",
   ombros: "Ombros",
   pernas: "Pernas",
+  gluteos: "Glúteos",
+  panturrilha: "Panturrilha",
+  antebraco: "Antebraço",
   core: "Core",
 };
 
