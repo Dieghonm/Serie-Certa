@@ -1,6 +1,7 @@
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { FundoTela } from "@/components/FundoTela";
+import { MenuCabecalho } from "@/components/MenuCabecalho";
 import { cores } from "@/styles/tema";
 
 export default function RootLayout() {
@@ -15,13 +16,18 @@ export default function RootLayout() {
           headerTitleStyle: { fontWeight: "800", fontSize: 20 },
           headerShadowVisible: false,
           contentStyle: { backgroundColor: cores.fundoBase },
+          headerRight: () => <MenuCabecalho />,
         }}
       >
         <Stack.Screen name="index" options={{ title: "Série Certa" }} />
         <Stack.Screen name="montar" options={{ title: "Montar série" }} />
         <Stack.Screen name="historico" options={{ title: "Histórico" }} />
         <Stack.Screen name="arquivadas" options={{ title: "Séries arquivadas" }} />
-        <Stack.Screen name="serie/[id]" options={{ title: "Série" }} />
+        <Stack.Screen name="contato" options={{ title: "Contato" }} />
+        <Stack.Screen
+          name="serie/[id]"
+          options={{ title: "Série", headerRight: () => null }}
+        />
       </Stack>
     </>
   );

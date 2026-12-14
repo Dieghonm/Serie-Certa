@@ -22,8 +22,15 @@ import { ExercicioDoTreino, Treino } from "@/types/treino";
 import { estilosMontar } from "@/styles/telas/montar";
 import { cores } from "@/styles/tema";
 
-const exercicios = buscarTodos();
-const grupos = ["Todos", ...new Set(exercicios.map((e) => e.grupoPrincipal))];
+const todos = buscarTodos();
+
+const grupos = ["Todos", ...new Set(todos.map((e) => e.grupoPrincipal))];
+const exercicios = [...todos].sort((a, b) => {
+  const aTemImagem = a.img.trim() !== "";
+  const bTemImagem = b.img.trim() !== "";
+  if (aTemImagem !== bTemImagem) return aTemImagem ? -1 : 1;
+  return a.nome.localeCompare(b.nome, "pt-BR", { sensitivity: "base" });
+});
 
 export default function Montar() {
   const { id } = useLocalSearchParams<{ id?: string }>();
