@@ -128,10 +128,21 @@
     ]
   },
   {
+    "id": "supino-halteres",
+    "nome": "Supino com Halteres",
+    "descricao": "Deitado em um banco reto, segure um halter em cada mão, posicionados ao lado do peito, com as palmas voltadas para a frente. Empurre os halteres para cima até quase estender completamente os braços, aproximando-os sem bater um no outro. Retorne lentamente à posição inicial, controlando a descida e mantendo os cotovelos levemente flexionados.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2QXgx0S1_PYWcxU9Wtac-H116LGCbqcsGOoJn6fvxnIEJgiL5s6L4rmpx&s=10",
+    "grupoPrincipal": "peito",
+    "gruposSecundarios": [
+      "triceps",
+      "ombros"
+    ]
+  },
+  {
     "id": "supino-declinado",
     "nome": "Supino declinado",
     "descricao": "No banco declinado, desça a barra até a parte baixa do peito e empurre de volta com controle.",
-    "img": "",
+    "img": "https://lyfta.app/images/exercises/00361101.png",
     "grupoPrincipal": "peito",
     "gruposSecundarios": [
       "triceps"
@@ -165,7 +176,7 @@
     "id": "voador",
     "nome": "Voador (peck deck)",
     "descricao": "Sentado na máquina, una os braços à frente do peito e retorne devagar, sem deixar os pesos encostarem.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxZWeIdkB6T9p7jwKH0dpzEKXFXPGevQcX2i9ZRYJYMFVXJBPETwE5bdE&s=10",
     "grupoPrincipal": "peito",
     "gruposSecundarios": []
   },
@@ -173,7 +184,7 @@
     "id": "flexao-de-braco",
     "nome": "Flexão de braço",
     "descricao": "Em posição de prancha, desça o corpo até o peito quase tocar o chão e empurre de volta, mantendo o corpo alinhado.",
-    "img": "",
+    "img": "https://treinoemalta.com.br/wp-content/uploads/2026/05/Flexao.gif",
     "grupoPrincipal": "peito",
     "gruposSecundarios": [
       "triceps"
@@ -183,7 +194,7 @@
     "id": "triceps-pulley",
     "nome": "Tríceps pulley (barra)",
     "descricao": "Na polia alta, com os cotovelos colados ao corpo, estenda os braços para baixo e retorne devagar.",
-    "img": "",
+    "img": "https://treinoemalta.com.br/wp-content/uploads/2023/07/Triceps-Pulley-Barra.gif",
     "grupoPrincipal": "triceps",
     "gruposSecundarios": []
   },
@@ -207,7 +218,7 @@
     "id": "triceps-frances",
     "nome": "Tríceps francês",
     "descricao": "Sentado ou em pé, segure um halter acima da cabeça, flexione os cotovelos atrás da nuca e estenda.",
-    "img": "",
+    "img": "https://i.pinimg.com/170x/48/cf/29/48cf2957c601e7d56b1949ceee76fe49.jpg",
     "grupoPrincipal": "triceps",
     "gruposSecundarios": []
   },
@@ -325,7 +336,7 @@
     "id": "panturrilha-sentado",
     "nome": "Panturrilha sentado",
     "descricao": "Sentado na máquina, com a carga sobre os joelhos, eleve os calcanhares e desça com controle.",
-    "img": "",
+    "img": "https://treinoemalta.com.br/wp-content/uploads/2023/07/sentado.gif",
     "grupoPrincipal": "panturrilha",
     "gruposSecundarios": []
   },
@@ -369,7 +380,7 @@
     "id": "rotacao-russa",
     "nome": "Rotação russa",
     "descricao": "Sentado com o tronco inclinado para trás, gire o tronco de um lado para o outro, com ou sem peso.",
-    "img": "",
+    "img": "https://www.lyfta.app/_next/image?url=%2Fthumbnails%2F12471201.jpg&w=3840&q=75",
     "grupoPrincipal": "core",
     "gruposSecundarios": [
       "obliquos"
@@ -379,7 +390,7 @@
     "id": "abdominal-roda",
     "nome": "Abdominal com rodinha",
     "descricao": "De joelhos, role a rodinha para a frente estendendo o corpo e retorne contraindo o abdômen.",
-    "img": "",
+    "img": "https://i.pinimg.com/736x/f2/07/20/f2072008f571a528cbe10ec9ddb721cd.jpg",
     "grupoPrincipal": "core",
     "gruposSecundarios": []
   },
@@ -560,34 +571,34 @@
       "gluteos"
     ]
   },
-  {"id": "remada-cavalinho", "nome": "Remada cavalinho (barra T)", "descricao": "Em pé sobre a barra T, com o tronco inclinado e as costas retas, puxe a carga em direção ao abdômen e desça controlando.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "remada-maquina", "nome": "Remada na máquina", "descricao": "Sentado com o peito apoiado, puxe as manoplas em direção ao tronco aproximando as escápulas e retorne devagar.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "remada-curvada-supinada", "nome": "Remada curvada supinada", "descricao": "Com o tronco inclinado e a pegada supinada, puxe a barra até a parte baixa do abdômen mantendo os cotovelos próximos ao corpo.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "remada-pendlay", "nome": "Remada Pendlay", "descricao": "Com o tronco paralelo ao chão, puxe a barra do chão até o abdômen com explosão e devolva ao chão a cada repetição.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "remada-unilateral-polia", "nome": "Remada unilateral na polia", "descricao": "Na polia baixa, puxe a manopla em direção ao quadril com um braço de cada vez, sem girar o tronco.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "remada-invertida", "nome": "Remada invertida", "descricao": "Deitado sob uma barra baixa, segure-a e puxe o peito até a barra com o corpo alinhado, descendo com controle.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "puxada-supinada", "nome": "Puxada supinada", "descricao": "Sentado na polia alta com a pegada supinada na largura dos ombros, puxe a barra até o peito e retorne com controle.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "puxada-triangulo", "nome": "Puxada com triângulo", "descricao": "Na polia alta com o triângulo, puxe até a parte alta do peito com o tronco levemente inclinado para trás.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "puxada-unilateral", "nome": "Puxada unilateral na polia alta", "descricao": "Sentado na polia alta, puxe a manopla até a altura do ombro com um braço de cada vez, levando o cotovelo para baixo.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "barra-fixa-supinada", "nome": "Barra fixa supinada", "descricao": "Pendurado na barra com a pegada supinada, puxe o corpo até o queixo passar da barra e desça com controle.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
-  {"id": "pullover-halter", "nome": "Pullover com halter", "descricao": "Deitado no banco, segure um halter com as duas mãos e leve-o atrás da cabeça com os braços semiestendidos, depois traga de volta acima do peito.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["peito"]},
-  {"id": "encolhimento-barra", "nome": "Encolhimento com barra", "descricao": "Em pé com a barra à frente das coxas, eleve os ombros em direção às orelhas e desça devagar, sem girar os ombros.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": []},
-  {"id": "hiperextensao-lombar", "nome": "Hiperextensão lombar", "descricao": "No banco de hiperextensão, desça o tronco com as costas retas e suba até alinhar com as pernas, sem exagerar na extensão.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["gluteos"]},
-  {"id": "superman", "nome": "Superman", "descricao": "Deitado de bruços, eleve braços e pernas do chão ao mesmo tempo contraindo a lombar e os glúteos, e desça devagar.", "img": "", "grupoPrincipal": "costas", "gruposSecundarios": ["gluteos"]},
+  {"id": "remada-cavalinho", "nome": "Remada cavalinho (barra T)", "descricao": "Em pé sobre a barra T, com o tronco inclinado e as costas retas, puxe a carga em direção ao abdômen e desça controlando.", "img": "https://treinomestre.com.br/wp-content/uploads/2018/09/remada-cavalinho-.jpg", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "remada-maquina", "nome": "Remada na máquina", "descricao": "Sentado com o peito apoiado, puxe as manoplas em direção ao tronco aproximando as escápulas e retorne devagar.", "img": "https://static.strengthlevel.com/images/exercises/machine-row/machine-row-800.jpg", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "remada-curvada-supinada", "nome": "Remada curvada supinada", "descricao": "Com o tronco inclinado e a pegada supinada, puxe a barra até a parte baixa do abdômen mantendo os cotovelos próximos ao corpo.", "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2020/12/costas-remada-curvada-com-pegada-invertida.gif", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "remada-pendlay", "nome": "Remada Pendlay", "descricao": "Com o tronco paralelo ao chão, puxe a barra do chão até o abdômen com explosão e devolva ao chão a cada repetição.", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVmfVSqL72IeiD8z3lrY2h74F73T0qs_z0pvQkwaikEYItXmrZRgY0Ef8v&s=10", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "remada-unilateral-polia", "nome": "Remada unilateral na polia", "descricao": "Na polia baixa, puxe a manopla em direção ao quadril com um braço de cada vez, sem girar o tronco.", "img": "https://static.strengthlevel.com/images/exercises/one-arm-seated-cable-row/one-arm-seated-cable-row-800.jpg", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "remada-invertida", "nome": "Remada invertida", "descricao": "Deitado sob uma barra baixa, segure-a e puxe o peito até a barra com o corpo alinhado, descendo com controle.", "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2021/09/remada-invertida-usando-o-smith-machine.gif", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "puxada-supinada", "nome": "Puxada supinada", "descricao": "Sentado na polia alta com a pegada supinada na largura dos ombros, puxe a barra até o peito e retorne com controle.", "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2023/06/10471301-puxada-com-pegada-fechada-no-pulley.gif", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "puxada-triangulo", "nome": "Puxada com triângulo", "descricao": "Na polia alta com o triângulo, puxe até a parte alta do peito com o tronco levemente inclinado para trás.", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVClzm7itVcMkSrq3cU5aLocwMAND-r1OcELK00OTDcHKjTJ7B450CjlU&s=10", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "puxada-unilateral", "nome": "Puxada unilateral na polia alta", "descricao": "Sentado na polia alta, puxe a manopla até a altura do ombro com um braço de cada vez, levando o cotovelo para baixo.", "img": "https://static.strengthlevel.com/images/exercises/one-arm-lat-pulldown/one-arm-lat-pulldown-800.jpg", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "barra-fixa-supinada", "nome": "Barra fixa supinada", "descricao": "Pendurado na barra com a pegada supinada, puxe o corpo até o queixo passar da barra e desça com controle.", "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2016/08/costas-barra-fixa-pegada-aberta-palma-para-tras-chinup.gif", "grupoPrincipal": "costas", "gruposSecundarios": ["biceps"]},
+  {"id": "pullover-halter", "nome": "Pullover com halter", "descricao": "Deitado no banco, segure um halter com as duas mãos e leve-o atrás da cabeça com os braços semiestendidos, depois traga de volta acima do peito.", "img": "https://treinomestre.com.br/wp-content/uploads/2016/10/pullover-capa.jpg", "grupoPrincipal": "costas", "gruposSecundarios": ["peito"]},
+  {"id": "encolhimento-barra", "nome": "Encolhimento com barra", "descricao": "Em pé com a barra à frente das coxas, eleve os ombros em direção às orelhas e desça devagar, sem girar os ombros.", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR78-ltt04SapifUsXjqgFCNyPrZF7ZhkyDYjsBJv3A6oy2_OXmlYIu6pa0&s=10", "grupoPrincipal": "costas", "gruposSecundarios": []},
+  {"id": "hiperextensao-lombar", "nome": "Hiperextensão lombar", "descricao": "No banco de hiperextensão, desça o tronco com as costas retas e suba até alinhar com as pernas, sem exagerar na extensão.", "img": "https://static.strengthlevel.com/images/exercises/back-extension/back-extension-800.jpg", "grupoPrincipal": "costas", "gruposSecundarios": ["gluteos"]},
+  {"id": "superman", "nome": "Superman", "descricao": "Deitado de bruços, eleve braços e pernas do chão ao mesmo tempo contraindo a lombar e os glúteos, e desça devagar.", "img": "https://thumbs.dreamstime.com/b/exerc%C3%ADcio-da-aptid%C3%A3o-o-exerc%C3%ADcio-gosta-do-superman-f%C3%AAmea-45723100.jpg", "grupoPrincipal": "costas", "gruposSecundarios": ["gluteos"]},
 
-  {"id": "rosca-barra-w", "nome": "Rosca direta com barra W", "descricao": "Em pé com a barra W, flexione os cotovelos até a altura dos ombros mantendo-os junto ao corpo.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-polia", "nome": "Rosca na polia baixa", "descricao": "De frente para a polia baixa com a barra, flexione os cotovelos mantendo a tensão constante no bíceps.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-corda-polia", "nome": "Rosca martelo na corda", "descricao": "Na polia baixa com a corda e as palmas voltadas uma para a outra, flexione os cotovelos sem balançar o tronco.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": ["antebraco"]},
-  {"id": "rosca-inclinada", "nome": "Rosca inclinada com halteres", "descricao": "Sentado no banco inclinado com os braços estendidos para trás, flexione os cotovelos alongando bem o bíceps na descida.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-spider", "nome": "Rosca spider", "descricao": "Deitado de bruços no banco inclinado, com os braços soltos à frente, flexione os cotovelos sem tirar o peito do apoio.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-inversa", "nome": "Rosca inversa", "descricao": "Com a pegada pronada na barra, flexione os cotovelos até a altura dos ombros mantendo os punhos firmes.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": ["antebraco"]},
-  {"id": "rosca-bayesiana", "nome": "Rosca bayesiana na polia", "descricao": "De costas para a polia baixa, com o braço atrás do corpo, flexione o cotovelo mantendo-o fixo e desça devagar.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-zottman", "nome": "Rosca Zottman", "descricao": "Suba o halter com a palma para cima e, no topo, gire o punho para baixo e desça lentamente com a pegada pronada.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": ["antebraco"]},
-  {"id": "rosca-scott-halter", "nome": "Rosca Scott unilateral", "descricao": "Com um braço apoiado no banco Scott, flexione o cotovelo com o halter e desça controlando, sem estender totalmente.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-maquina", "nome": "Rosca na máquina", "descricao": "Sentado com os braços apoiados, flexione os cotovelos levando as manoplas em direção aos ombros e retorne devagar.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-polia-dupla", "nome": "Rosca na polia dupla", "descricao": "Em pé entre as polias altas, com os braços abertos, flexione os cotovelos levando as mãos em direção à cabeça.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-arrastada", "nome": "Rosca arrastada", "descricao": "Em pé, suba a barra rente ao corpo levando os cotovelos para trás, sem balançar o tronco, e desça com controle.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": []},
-  {"id": "rosca-martelo-cruzada", "nome": "Rosca martelo cruzada", "descricao": "Com halteres, flexione um braço por vez levando o halter em direção ao ombro oposto, com a pegada neutra.", "img": "", "grupoPrincipal": "biceps", "gruposSecundarios": ["antebraco"]},
+  {"id": "rosca-barra-w", "nome": "Rosca direta com barra W", "descricao": "Em pé com a barra W, flexione os cotovelos até a altura dos ombros mantendo-os junto ao corpo.", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXerqvGBwwV1FU68bDE1FXz9q8mzcy1m-k1WLbQxyF2cSt4FZneu6bHbWX&s=10", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-polia", "nome": "Rosca na polia baixa", "descricao": "De frente para a polia baixa com a barra, flexione os cotovelos mantendo a tensão constante no bíceps.", "img": "https://static.strengthlevel.com/images/exercises/cable-bicep-curl/cable-bicep-curl-800.jpg", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-corda-polia", "nome": "Rosca martelo na corda", "descricao": "Na polia baixa com a corda e as palmas voltadas uma para a outra, flexione os cotovelos sem balançar o tronco.", "img": "https://treinomestre.com.br/wp-content/uploads/2025/09/rosca-direta-na-polia-com-corda.jpg", "grupoPrincipal": "biceps", "gruposSecundarios": ["antebraco"]},
+  {"id": "rosca-inclinada", "nome": "Rosca inclinada com halteres", "descricao": "Sentado no banco inclinado com os braços estendidos para trás, flexione os cotovelos alongando bem o bíceps na descida.", "img": "https://www.fitness4all.pt/wp-content/uploads/2023/11/rosca-inclinada-3.webp", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-spider", "nome": "Rosca spider", "descricao": "Deitado de bruços no banco inclinado, com os braços soltos à frente, flexione os cotovelos sem tirar o peito do apoio.", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtwUBj-lFhckH-K8Uq93LMIBpvi-6bCWRQIWOf4z0ykFTJRoQpMHC0BM5&s=10", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-inversa", "nome": "Rosca inversa", "descricao": "Com a pegada pronada na barra, flexione os cotovelos até a altura dos ombros mantendo os punhos firmes.", "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/03/barbell-reverse-curl.gif", "grupoPrincipal": "biceps", "gruposSecundarios": ["antebraco"]},
+  {"id": "rosca-bayesiana", "nome": "Rosca bayesiana na polia", "descricao": "De costas para a polia baixa, com o braço atrás do corpo, flexione o cotovelo mantendo-o fixo e desça devagar.", "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwvv8H3yI4MhQlwnt3raiXsK6-Hn9xSe5s8uz74iA8jw&s=10", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-zottman", "nome": "Rosca Zottman", "descricao": "Suba o halter com a palma para cima e, no topo, gire o punho para baixo e desça lentamente com a pegada pronada.", "img": "https://lyfta.app/images/exercises/04391101.png", "grupoPrincipal": "biceps", "gruposSecundarios": ["antebraco"]},
+  {"id": "rosca-scott-halter", "nome": "Rosca Scott unilateral", "descricao": "Com um braço apoiado no banco Scott, flexione o cotovelo com o halter e desça controlando, sem estender totalmente.", "img": "https://static.strengthlevel.com/images/exercises/one-arm-dumbbell-preacher-curl/one-arm-dumbbell-preacher-curl-800.jpg", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-maquina", "nome": "Rosca na máquina", "descricao": "Sentado com os braços apoiados, flexione os cotovelos levando as manoplas em direção aos ombros e retorne devagar.", "img": "https://static.exercisedb.dev/media/ye84CTU.gif", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-polia-dupla", "nome": "Rosca na polia dupla", "descricao": "Em pé entre as polias altas, com os braços abertos, flexione os cotovelos levando as mãos em direção à cabeça.", "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2023/05/cable-overhead-curl.gif", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-arrastada", "nome": "Rosca arrastada", "descricao": "Em pé, suba a barra rente ao corpo levando os cotovelos para trás, sem balançar o tronco, e desça com controle.", "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2019/04/rosca-arrastada.gif", "grupoPrincipal": "biceps", "gruposSecundarios": []},
+  {"id": "rosca-martelo-cruzada", "nome": "Rosca martelo cruzada", "descricao": "Com halteres, flexione um braço por vez levando o halter em direção ao ombro oposto, com a pegada neutra.", "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/08/dumbbell-cross-body-hammer-curl-v-2.gif", "grupoPrincipal": "biceps", "gruposSecundarios": ["antebraco"]},
 
   {"id": "triceps-testa-halteres", "nome": "Tríceps testa com halteres", "descricao": "Deitado no banco, com os halteres acima do peito e as palmas voltadas uma para a outra, flexione os cotovelos e estenda de volta.", "img": "", "grupoPrincipal": "triceps", "gruposSecundarios": []},
   {"id": "triceps-frances-polia", "nome": "Tríceps francês na polia", "descricao": "De costas para a polia com a corda e os cotovelos junto à cabeça, estenda os braços à frente e retorne devagar.", "img": "", "grupoPrincipal": "triceps", "gruposSecundarios": []},
@@ -675,8 +686,8 @@
   {"id": "bird-dog", "nome": "Bird dog", "descricao": "Em quatro apoios, estenda um braço e a perna oposta mantendo o tronco estável e alterne os lados.", "img": "", "grupoPrincipal": "core", "gruposSecundarios": ["costas", "gluteos"]},
   {"id": "tesoura", "nome": "Tesoura (flutter kick)", "descricao": "Deitado de costas com as pernas estendidas e elevadas, alterne movimentos curtos de sobe e desce com as pernas.", "img": "", "grupoPrincipal": "core", "emSegundos": true, "gruposSecundarios": []},
   {"id": "hollow-hold", "nome": "Hollow hold", "descricao": "Deitado de costas, eleve ombros e pernas estendidas mantendo a lombar colada no chão pelo tempo definido.", "img": "", "grupoPrincipal": "core", "emSegundos": true, "gruposSecundarios": []},
-  {"id": "lenhador-polia", "nome": "Lenhador na polia", "descricao": "Em pé ao lado da polia alta, puxe o cabo em diagonal até o lado oposto girando o tronco, sem mover o quadril.", "img": "", "grupoPrincipal": "core", "gruposSecundarios": ["obliquos"]},
-  {"id": "pallof-press", "nome": "Pallof press", "descricao": "Em pé de lado para a polia, empurre a manopla à frente estendendo os braços e resista à rotação do tronco.", "img": "", "grupoPrincipal": "core", "gruposSecundarios": ["obliquos"]},
-  {"id": "abdominal-canivete", "nome": "Abdominal canivete (V-up)", "descricao": "Deitado, eleve tronco e pernas ao mesmo tempo tocando as mãos nos pés e desça controlando.", "img": "", "grupoPrincipal": "core", "gruposSecundarios": []},
-  {"id": "toque-calcanhar", "nome": "Toque no calcanhar", "descricao": "Deitado com os joelhos flexionados, incline o tronco lateralmente tocando o calcanhar de cada lado, alternando.", "img": "", "grupoPrincipal": "core", "gruposSecundarios": ["obliquos"]}
+  {"id": "lenhador-polia", "nome": "Lenhador na polia", "descricao": "Em pé ao lado da polia alta, puxe o cabo em diagonal até o lado oposto girando o tronco, sem mover o quadril.", "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2023/05/cable-wood-chop.gif", "grupoPrincipal": "core", "gruposSecundarios": ["obliquos"]},
+  {"id": "pallof-press", "nome": "Pallof press", "descricao": "Em pé de lado para a polia, empurre a manopla à frente estendendo os braços e resista à rotação do tronco.", "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2023/05/pallof-press.gif", "grupoPrincipal": "core", "gruposSecundarios": ["obliquos"]},
+  {"id": "abdominal-canivete", "nome": "Abdominal canivete (V-up)", "descricao": "Deitado, eleve tronco e pernas ao mesmo tempo tocando as mãos nos pés e desça controlando.", "img": "https://i0.statig.com.br/bancodeimagens/3o/6l/2n/3o6l2nj2c5lpmsp2tza00tnaf.jpg", "grupoPrincipal": "core", "gruposSecundarios": []},
+  {"id": "toque-calcanhar", "nome": "Toque no calcanhar", "descricao": "Deitado com os joelhos flexionados, incline o tronco lateralmente tocando o calcanhar de cada lado, alternando.", "img": "https://www.repcountapp.com/images/exercises/heel-touches.jpg", "grupoPrincipal": "core", "gruposSecundarios": ["obliquos"]}
 ]
