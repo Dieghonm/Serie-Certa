@@ -36,8 +36,9 @@ export function CartaoExercicio({
   const [aberto, setAberto] = useState(false);
 
   const carga = String(item.carga).replace(".", ",");
+  const unidade = exercicio.emMinutos ? " min" : exercicio.emSegundos ? " s" : "";
   const resumo =
-    `${item.series} × ${item.repeticoes}${exercicio.emSegundos ? " s" : ""}` +
+    `${item.series} × ${item.repeticoes}${unidade}` +
     (item.carga > 0 ? ` · ${carga} kg` : "");
 
   function alternarConcluido() {
@@ -101,12 +102,20 @@ export function CartaoExercicio({
           <Text style={estilos.descricao}>{exercicio.descricao}</Text>
 
           <View style={estilos.estatisticas}>
-            <Estatistica rotulo="Séries" valor={String(item.series)} />
-            <Estatistica
-              rotulo={exercicio.emSegundos ? "Segundos" : "Repetições"}
-              valor={String(item.repeticoes)}
-            />
-            <Estatistica rotulo="Carga" valor={`${carga} kg`} />
+             <Estatistica rotulo="Séries" valor={String(item.series)} />
+              <Estatistica
+                rotulo={
+                  exercicio.emMinutos
+                    ? "Minutos"
+                    : exercicio.emSegundos
+                      ? "Segundos"
+                      : "Repetições"
+                }
+                valor={String(item.repeticoes)}
+              />
+              {!exercicio.emMinutos && (
+                <Estatistica rotulo="Carga" valor={`${carga} kg`} />
+              )}
             {editavel && (
               <Pressable
                 style={estilos.botaoEditar}

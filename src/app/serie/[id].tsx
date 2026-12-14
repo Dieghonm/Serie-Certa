@@ -1,9 +1,10 @@
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { Stack, router, useFocusEffect, useLocalSearchParams } from "expo-router";
 import { Alert, ScrollView, Text, View } from "react-native";
 import { AcoesTreino } from "@/components/AcoesTreino";
 import { Botao } from "@/components/Botao";
 import { CartaoExercicio } from "@/components/CartaoExercicio";
+import { Celebracao } from "@/components/Celebracao";
 import { Cronometro } from "@/components/cronometro";
 import { EditarExercicio } from "@/components/EditarExercicio";
 import {
@@ -15,6 +16,19 @@ import {
 import { buscarPorId } from "@/utils/exercicios";
 import { estilosSerie } from "@/styles/telas/serie";
 import { DESCANSO_PADRAO, ExercicioDoTreino, Treino } from "@/types/treino";
+
+const DURACAO_CELEBRACAO = 2000;
+
+const FRASES = [
+  "Parabéns!!",
+  "Mandou bem!",
+  "Missão cumprida!",
+  "Arrasou!",
+  "Que treino!",
+  "Orgulho de você!",
+  "Foco total!",
+  "É isso aí!",
+];
 
 function confirmar(
   titulo: string,
@@ -39,6 +53,7 @@ export default function DetalheSerie() {
   const [carregando, setCarregando] = useState(true);
   const [editandoId, setEditandoId] = useState<string | null>(null);
   const [concluidos, setConcluidos] = useState<string[]>([]);
+  const [celebracao, setCelebracao] = useState<string | null>(null);
 
   useFocusEffect(
     useCallback(() => {
@@ -49,6 +64,13 @@ export default function DetalheSerie() {
       carregar();
     }, [id])
   );
+
+  // Depois da celebração, volta para o início.
+  useEffect(() => {
+    if (celebracao === null) return;
+    const temporizador = setTimeout(() => router.replace("/"), DURACAO_CELEBRACAO);
+    return () => clearTimeout(temporizador);
+  }, [celebracao]);
 
   async function atualizar(alteracoes: Partial<Treino>) {
     if (treino === undefined) return;
@@ -68,9 +90,9 @@ export default function DetalheSerie() {
   }
 
   async function concluir() {
-    if (treino === undefined) return;
+    if (treino === undefined || celebracao !== null) return;
     await registrarConclusao(treino.nome);
-    router.replace("/");
+    setCelebracao(FRASES[Math.floor(Math.random() * FRASES.length)]);
   }
 
   function alternarConcluido(exercicioId: string) {
@@ -127,6 +149,7 @@ export default function DetalheSerie() {
     <View style={estilosSerie.container}>
       <Stack.Screen
         options={{
+          headerShown: celebracao === null,
           headerRight: arquivado
             ? undefined
             : () => (
@@ -212,6 +235,7 @@ export default function DetalheSerie() {
           key={itemEditando.exercicioId}
           nome={exercicioEditando?.nome ?? ""}
           emSegundos={exercicioEditando?.emSegundos ?? false}
+          emMinutos={exercicioEditando?.emMinutos ?? false}
           item={itemEditando}
           posicao={indiceEditando + 1}
           total={exercicios.length}
@@ -223,6 +247,8 @@ export default function DetalheSerie() {
           onFechar={() => setEditandoId(null)}
         />
       )}
+
+      {celebracao !== null && <Celebracao frase={celebracao} subtitulo={nome} />}
     </View>
   );
 }

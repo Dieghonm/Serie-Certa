@@ -20,6 +20,7 @@ type Props = {
   nome: string;
   item: ExercicioDoTreino;
   emSegundos: boolean;
+  emMinutos?: boolean;
   posicao: number;
   total: number;
   onSubir: () => void;
@@ -53,6 +54,7 @@ export function EditarExercicio({
   nome,
   item,
   emSegundos,
+  emMinutos = false,
   posicao,
   total,
   onSubir,
@@ -60,19 +62,25 @@ export function EditarExercicio({
   onSalvar,
   onFechar,
 }: Props) {
+  const cargaOriginal = String(item.carga).replace(".", ",");
+
   const [series, setSeries] = useState(item.series);
   const [repeticoes, setRepeticoes] = useState(item.repeticoes);
-  const [carga, setCarga] = useState(String(item.carga).replace(".", ","));
+  const [carga, setCarga] = useState(cargaOriginal);
   const [comentario, setComentario] = useState(item.comentario ?? "");
 
   const passo = emSegundos ? 5 : 1;
+  const rotuloUnidade = emMinutos ? "Minutos" : emSegundos ? "Segundos" : "Repetições";
 
   function salvar() {
-    const numero = Number(carga.replace(",", "."));
+    const texto = carga.trim();
+    const numero = Number(texto.replace(",", "."));
+    const valida = texto !== "" && Number.isFinite(numero) && numero >= 0;
+
     onSalvar({
       series,
       repeticoes,
-      carga: Number.isFinite(numero) && numero >= 0 ? numero : item.carga,
+      carga: valida ? numero : item.carga,
       comentario: comentario.trim(),
     });
   }
@@ -130,28 +138,32 @@ export function EditarExercicio({
 
             <View style={estilos.linha}>
               <Contador
-                rotulo={emSegundos ? "Segundos" : "Repetições"}
+                rotulo={rotuloUnidade}
                 valor={repeticoes}
                 onMenos={() => setRepeticoes((v) => Math.max(1, v - passo))}
                 onMais={() => setRepeticoes((v) => v + passo)}
               />
             </View>
 
-            <View style={estilos.linha}>
-              <View style={estilos.linhaCampo}>
-                <Text style={estilos.rotulo}>Carga</Text>
-                <View style={estilos.campoCarga}>
-                  <TextInput
-                    style={estilos.entradaCarga}
-                    value={carga}
-                    onChangeText={setCarga}
-                    keyboardType="decimal-pad"
-                    selectTextOnFocus
-                  />
-                  <Text style={estilos.unidade}>kg</Text>
+            {!emMinutos && (
+              <View style={estilos.linha}>
+                <View style={estilos.linhaCampo}>
+                  <Text style={estilos.rotulo}>Carga</Text>
+                  <View style={estilos.campoCarga}>
+                    <TextInput
+                      style={estilos.entradaCarga}
+                      value={carga}
+                      onChangeText={setCarga}
+                      onFocus={() => setCarga("")}
+                      placeholder={cargaOriginal}
+                      placeholderTextColor={cores.textoSecundario}
+                      keyboardType="decimal-pad"
+                    />
+                    <Text style={estilos.unidade}>kg</Text>
+                  </View>
                 </View>
               </View>
-            </View>
+            )}
 
             <View style={estilos.blocoComentario}>
               <Text style={estilos.rotulo}>Comentário</Text>

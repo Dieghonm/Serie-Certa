@@ -1,3 +1,5 @@
+export type TipoExercicio = "academia" | "casa" | "cardio";
+
 export type Exercicio = {
   id: string;
   nome: string;
@@ -5,5 +7,7 @@ export type Exercicio = {
   img: string;
   grupoPrincipal: string;
   gruposSecundarios: string[];
+  tipos?: TipoExercicio[];
   emSegundos?: boolean;
+  emMinutos?: boolean;
 };

@@ -1,10 +1,10 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import { fireEvent, render, screen } from "@testing-library/react-native";
 import { jest } from "@jest/globals";
 import { router } from "expo-router";
 import DetalheSerie from "@/app/serie/[id]";
 import { criarTreino, listarConclusoes } from "@/utils/armazenamento";
 import { Treino } from "@/types/treino";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react-native";
 
 jest.mock("expo-router", () => {
   const React = require("react");
@@ -67,10 +67,14 @@ it("registra a conclusão e volta para o início", async () => {
   await marcarPrimeiro();
   await fireEvent.press(screen.getByText(/Concluir treino/));
 
+  await waitFor(
+    () => expect(jest.mocked(router.replace)).toHaveBeenCalledWith("/"),
+    { timeout: 3000 }
+  );
+
   const conclusoes = await listarConclusoes();
   expect(conclusoes).toHaveLength(1);
   expect(conclusoes[0].nome).toBe("Treino de teste");
-  expect(jest.mocked(router.replace)).toHaveBeenCalledWith("/");
 });
 
 it("'Sair sem concluir' volta ao início sem registrar nada", async () => {

@@ -11,6 +11,7 @@ export const estilosMontar = StyleSheet.create({
     gap: espacamentos.pequeno,
     backgroundColor: cores.fundo,
   },
+  fixo: { gap: espacamentos.pequeno },
   rotulo: { fontSize: 16, fontWeight: "700", color: cores.texto },
   campo: {
     backgroundColor: cores.cartao,
@@ -22,12 +23,37 @@ export const estilosMontar = StyleSheet.create({
     fontSize: 16,
     color: cores.texto,
   },
-  tituloExercicios: {
-    fontSize: 18,
-    fontWeight: "700",
-    color: cores.texto,
-    marginTop: espacamentos.medio,
+  semSelecao: { color: cores.textoSecundario, fontSize: 13 },
+
+  abas: {
+    flexDirection: "row",
+    gap: 4,
+    padding: 4,
+    borderRadius: raios.medio,
+    backgroundColor: cores.superficie,
+    borderWidth: 1,
+    borderColor: cores.borda,
   },
+  aba: {
+    flex: 1,
+    paddingVertical: 10,
+    borderRadius: raios.pequeno,
+    alignItems: "center",
+  },
+  abaAtiva: { backgroundColor: cores.primaria },
+  textoAba: { color: cores.textoSecundario, fontWeight: "700", fontSize: 14 },
+  textoAbaAtiva: { color: cores.textoSobrePrimaria, fontWeight: "800" },
+
+  chipSelecionado: {
+    paddingVertical: 8,
+    paddingHorizontal: 14,
+    borderRadius: raios.pilula,
+    backgroundColor: cores.primariaClara,
+    borderWidth: 1,
+    borderColor: cores.primaria,
+  },
+  textoChipSelecionado: { color: cores.primaria, fontWeight: "700", fontSize: 13 },
+
   filtros: { flexGrow: 0 },
   filtrosLinha: { flexDirection: "row", gap: espacamentos.pequeno },
   chip: {

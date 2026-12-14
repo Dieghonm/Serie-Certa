@@ -1,7 +1,13 @@
 import exercicios from "../data/exercicios.json";
-import { Exercicio } from "../types/exercicio";
+import { Exercicio, TipoExercicio } from "../types/exercicio";
 
-const lista: Exercicio[] = exercicios;
+const lista = exercicios as Exercicio[];
+
+export const TIPOS: { id: TipoExercicio; rotulo: string }[] = [
+  { id: "academia", rotulo: "Academia" },
+  { id: "casa", rotulo: "Casa" },
+  { id: "cardio", rotulo: "Cardio" },
+];
 
 const NOMES_GRUPOS: Record<string, string> = {
   costas: "Costas",
@@ -14,6 +20,7 @@ const NOMES_GRUPOS: Record<string, string> = {
   panturrilha: "Panturrilha",
   antebraco: "Antebraço",
   core: "Core",
+  cardio: "Cardio",
 };
 
 export function buscarTodos(): Exercicio[] {
@@ -22,6 +29,14 @@ export function buscarTodos(): Exercicio[] {
 
 export function buscarPorId(id: string): Exercicio | undefined {
   return lista.find((e) => e.id === id);
+}
+
+export function tiposDoExercicio(e: Exercicio): TipoExercicio[] {
+  return e.tipos ?? ["academia"];
+}
+
+export function buscarPorTipo(tipo: TipoExercicio): Exercicio[] {
+  return lista.filter((e) => tiposDoExercicio(e).includes(tipo));
 }
 
 export function nomeDoGrupo(grupo: string): string {
