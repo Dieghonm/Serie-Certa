@@ -7,7 +7,7 @@ export const estilosCartaoTreino = StyleSheet.create({
     alignItems: "center",
     gap: 14,
     backgroundColor: cores.cartao,
-    paddingVertical: 18,
+    paddingVertical: 12,
     paddingRight: espacamentos.medio,
     paddingLeft: 14,
     borderRadius: raios.grande,

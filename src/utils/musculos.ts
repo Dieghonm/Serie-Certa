@@ -20,7 +20,6 @@ const POR_GRUPO: Record<string, Slug[]> = {
   obliquos: ["obliques"],
 };
 
-// Exercícios em que o grupo é amplo demais: aqui vale só o músculo certo.
 const POR_EXERCICIO: Record<string, Slug[]> = {
   "cadeira-extensora": ["quadriceps"],
   "extensora-unilateral": ["quadriceps"],
@@ -45,7 +44,6 @@ export const TODOS_MUSCULOS: Slug[] = [
   ...new Set<Slug>([...Object.values(POR_GRUPO).flat(), "lower-back", "tibialis"]),
 ];
 
-/** Músculos primários e secundários dos exercícios informados. */
 export function musculosDosExercicios(ids: string[]): Slug[] {
   const musculos = ids.flatMap((id) => {
     const exercicio = buscarPorId(id);
@@ -58,7 +56,6 @@ export function musculosDosExercicios(ids: string[]): Slug[] {
   return [...new Set(musculos)];
 }
 
-/** Menos de 24 h: vermelho. De 24 a 48 h: amarelo. Depois: verde. */
 export function estadoDoMusculo(
   musculo: Slug,
   conclusoes: Conclusao[],

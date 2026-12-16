@@ -1,19 +1,18 @@
-export const cores = {
+import { lerTema } from "@/utils/preferencias";
+
+const escuro = {
   primaria: "#FF7A45",
   primariaClara: "rgba(255, 122, 69, 0.18)",
   textoSobrePrimaria: "#0B0F14",
 
-  // Transparente: o fundo (imagem) aparece por trás das telas
   fundo: "transparent",
-  // Cor sólida do header e da base da imagem
   fundoBase: "#0B0F14",
+  veu: "rgba(11, 15, 20, 0.30)",
 
-  // Camadas translúcidas (efeito vidro)
   cartao: "rgba(16, 22, 30, 0.72)",
   superficie: "rgba(255, 255, 255, 0.07)",
   borda: "rgba(255, 255, 255, 0.12)",
 
-  // Para popups, que precisam ser opacos
   cartaoSolido: "#131A22",
 
   texto: "#F5F7FA",
@@ -22,10 +21,56 @@ export const cores = {
   perigo: "#F0566A",
   perigoClaro: "rgba(240, 86, 106, 0.14)",
   textoSobrePerigo: "#FFFFFF",
-  
-  azul: "#4DA8FF",
-  azulClaro: "rgba(77, 168, 255, 0.18)",
-} as const;
+
+  header: "#0B0F14",
+  textoHeader: "#F5F7FA",
+  textoHeaderSecundario: "#A3AEBD",
+  superficieHeader: "rgba(255, 255, 255, 0.07)",
+  bordaHeader: "rgba(255, 255, 255, 0.12)",
+  destaqueHeader: "#FF7A45",
+  textoSobreDestaqueHeader: "#0B0F14",
+};
+
+const bonecoEscuro = { corpo: "#3F3F3F", cabelo: "#BEBEBE" };
+
+const roxo: typeof escuro = {
+  primaria: "#4E2C99",
+  primariaClara: "rgba(78, 44, 153, 0.14)",
+  textoSobrePrimaria: "#FFFFFF",
+
+  fundo: "transparent",
+  fundoBase: "#D8D2E6",
+  veu: "transparent",
+
+  cartao: "rgba(236, 232, 245, 0.86)",
+  superficie: "rgba(70, 40, 130, 0.08)",
+  borda: "rgba(70, 40, 130, 0.18)",
+
+  cartaoSolido: "#E9E5F3",
+
+  texto: "#221A38",
+  textoSecundario: "#554C70",
+
+  perigo: "#B3243F",
+  perigoClaro: "rgba(179, 36, 63, 0.10)",
+  textoSobrePerigo: "#FFFFFF",
+
+  header: "#3D2478",
+  textoHeader: "#FFFFFF",
+  textoHeaderSecundario: "#CBBDF0",
+  superficieHeader: "rgba(255, 255, 255, 0.12)",
+  bordaHeader: "rgba(255, 255, 255, 0.22)",
+  destaqueHeader: "#D9C9FF",
+  textoSobreDestaqueHeader: "#2A1760",
+};
+
+export const temaRoxo = lerTema() === "roxo";
+
+export const cores = temaRoxo ? roxo : escuro;
+
+export const coresBoneco = temaRoxo
+  ? { corpo: "#9C8FBC", cabelo: "#6F5F99" }
+  : bonecoEscuro;
 
 export const espacamentos = {
   pequeno: 8,

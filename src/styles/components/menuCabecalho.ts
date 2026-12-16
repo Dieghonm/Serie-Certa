@@ -7,15 +7,14 @@ export const estilosMenuCabecalho = StyleSheet.create({
     height: 35,
     marginRight: espacamentos.pequeno,
     borderRadius: raios.medio,
-    backgroundColor: cores.superficie,
+    backgroundColor: cores.superficieHeader,
     borderWidth: 1,
-    borderColor: cores.borda,
+    borderColor: cores.bordaHeader,
     alignItems: "center",
     justifyContent: "center",
-
   },
   textoBotao: {
-    color: cores.texto,
+    color: cores.textoHeader,
     fontSize: 22,
     lineHeight: 22,
     fontWeight: "700",

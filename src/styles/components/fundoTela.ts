@@ -12,6 +12,6 @@ const cobrir = {
 export const estilosFundoTela = StyleSheet.create({
   raiz: { flex: 1, backgroundColor: cores.fundoBase },
   imagem: cobrir,
-  // Véu para escurecer a imagem. Aumente o alpha se o texto ficar difícil de ler.
-  veu: { ...cobrir, backgroundColor: "rgba(11, 15, 20, 0.30)" },
+
+  veu: { ...cobrir, backgroundColor: cores.veu },
 });

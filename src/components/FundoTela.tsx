@@ -2,8 +2,11 @@ import { ReactNode } from "react";
 import { View } from "react-native";
 import { Image } from "expo-image";
 import { estilosFundoTela as estilos } from "@/styles/components/fundoTela";
+import { temaRoxo } from "@/styles/tema";
 
-const imagemFundo = require("../../assets/images/fundo.jpg");
+const imagemFundo = temaRoxo
+  ? require("../../assets/images/fundo-roxo.jpg")
+  : require("../../assets/images/fundo.jpg");
 
 export function FundoTela({ children }: { children: ReactNode }) {
   return (
