@@ -15,6 +15,11 @@ describe("exercicios.json", () => {
       expect(nomeDoGrupo(e.grupoPrincipal)).not.toBe(e.grupoPrincipal);
     }
   });
+    it("todo exercício tem um número único", () => {
+    const codigos = todos.map((e) => e.codigo);
+    expect(codigos.every((c) => Number.isInteger(c) && (c as number) > 0)).toBe(true);
+    expect(new Set(codigos).size).toBe(codigos.length);
+  });
 });
 
 describe("séries iniciais", () => {
@@ -26,6 +31,8 @@ describe("séries iniciais", () => {
       }
     }
   });
+
+  
 });
 
 

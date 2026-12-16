@@ -1,14 +1,20 @@
 import { useCallback, useState } from "react";
 import { router, useFocusEffect } from "expo-router";
 import { FlatList, Text, View } from "react-native";
-import { listarTreinos, prepararSeriesIniciais } from "@/utils/armazenamento";
-import { Treino } from "@/types/treino";
+import {
+  listarConclusoes,
+  listarTreinos,
+  prepararSeriesIniciais,
+} from "@/utils/armazenamento";
+import { Conclusao, Treino } from "@/types/treino";
 import { estilosInicio } from "@/styles/telas/inicio";
 import { Botao } from "@/components/Botao";
 import { CartaoTreino } from "@/components/cartaoTreino";
+import { MapaMuscular } from "@/components/MapaMuscular";
 
 export default function Inicio() {
   const [treinos, setTreinos] = useState<Treino[]>([]);
+  const [conclusoes, setConclusoes] = useState<Conclusao[]>([]);
 
   useFocusEffect(
     useCallback(() => {
@@ -16,6 +22,7 @@ export default function Inicio() {
         await prepararSeriesIniciais();
         const todos = await listarTreinos();
         setTreinos(todos.filter((t) => !t.arquivado));
+        setConclusoes(await listarConclusoes());
       }
       carregar();
     }, [])
@@ -28,6 +35,7 @@ export default function Inicio() {
         contentContainerStyle={estilosInicio.lista}
         data={treinos}
         keyExtractor={(t) => t.id}
+        ListHeaderComponent={<MapaMuscular conclusoes={conclusoes} />}
         renderItem={({ item }) => (
           <CartaoTreino
             treino={item}

@@ -7,6 +7,7 @@ import { estilosMenuCabecalho as estilos } from "@/styles/components/menuCabecal
 const ITENS = [
   { rotulo: "Treinos", icone: "🏋️", rota: "/" },
   { rotulo: "Histórico", icone: "📅", rota: "/historico" },
+  { rotulo: "Compartilhar", icone: "🔗", rota: "/compartilhar" },
   { rotulo: "Contato", icone: "✉️", rota: "/contato" },
 ] as const;
 

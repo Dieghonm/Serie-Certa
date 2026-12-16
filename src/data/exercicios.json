@@ -1,6 +1,7 @@
 [
   {
     "id": "crossover",
+    "codigo": 1,
     "nome": "Crossover (cruzamento na polia)",
     "descricao": "Em pé entre as polias altas, traga as mãos à frente do corpo em um movimento de abraço, apertando o peito.",
     "img": "https://image.tuasaude.com/media/article/ly/ur/exercicios-para-peitoral_73975.gif?width=1372&height=974",
@@ -12,6 +13,7 @@
   },
   {
     "id": "crossover-baixo",
+    "codigo": 2,
     "nome": "Crossover na polia baixa",
     "descricao": "Em pé entre as polias baixas, leve as mãos em arco de baixo para cima até a altura do queixo, apertando a parte alta do peito.",
     "img": "",
@@ -25,6 +27,7 @@
   },
   {
     "id": "crucifixo-inclinado",
+    "codigo": 3,
     "nome": "Crucifixo inclinado",
     "descricao": "Com o banco em 45 graus, deite com os halteres acima do peito, abra os braços com cotovelos levemente flexionados e feche de volta.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2020/06/dumbbell-incline-fly.gif",
@@ -39,6 +42,7 @@
   },
   {
     "id": "crucifixo-reto",
+    "codigo": 4,
     "nome": "Crucifixo reto",
     "descricao": "Deitado com os halteres acima do peito, abra os braços com cotovelos levemente flexionados e feche de volta.",
     "img": "https://static.strengthlevel.com/images/exercises/dumbbell-fly/dumbbell-fly-800.jpg",
@@ -54,6 +58,7 @@
   },
   {
     "id": "flexao-joelhos",
+    "codigo": 5,
     "nome": "Flexão com apoio nos joelhos",
     "descricao": "Com os joelhos apoiados no chão e o corpo alinhado do quadril à cabeça, desça o peito e empurre de volta.",
     "img": "",
@@ -68,6 +73,7 @@
   },
   {
     "id": "flexao-palmas",
+    "codigo": 6,
     "nome": "Flexão com palmas",
     "descricao": "Desça em uma flexão e empurre com força para tirar as mãos do chão e bater palmas, aterrissando com os cotovelos flexionados.",
     "img": "",
@@ -82,6 +88,7 @@
   },
   {
     "id": "flexao-aberta",
+    "codigo": 7,
     "nome": "Flexão com pegada aberta",
     "descricao": "Em posição de flexão com as mãos mais afastadas que os ombros, desça o peito até quase tocar o chão e empurre de volta.",
     "img": "",
@@ -96,6 +103,7 @@
   },
   {
     "id": "flexao-inclinada",
+    "codigo": 8,
     "nome": "Flexão com pés elevados",
     "descricao": "Com os pés apoiados em um banco, desça o peito até quase tocar o chão e empurre de volta com o corpo alinhado.",
     "img": "",
@@ -111,6 +119,7 @@
   },
   {
     "id": "flexao-de-braco",
+    "codigo": 9,
     "nome": "Flexão de braço",
     "descricao": "Em posição de prancha, desça o corpo até o peito quase tocar o chão e empurre de volta, mantendo o corpo alinhado.",
     "img": "https://treinoemalta.com.br/wp-content/uploads/2026/05/Flexao.gif",
@@ -125,6 +134,7 @@
   },
   {
     "id": "flexao-parede",
+    "codigo": 10,
     "nome": "Flexão na parede",
     "descricao": "De frente para a parede, com as mãos apoiadas na altura dos ombros, flexione os cotovelos aproximando o peito e empurre de volta.",
     "img": "",
@@ -139,6 +149,7 @@
   },
   {
     "id": "supino-halteres",
+    "codigo": 11,
     "nome": "Supino com Halteres",
     "descricao": "Deitado em um banco reto, segure um halter em cada mão, posicionados ao lado do peito, com as palmas voltadas para a frente. Empurre os halteres para cima até quase estender completamente os braços, aproximando-os sem bater um no outro. Retorne lentamente à posição inicial, controlando a descida e mantendo os cotovelos levemente flexionados.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2QXgx0S1_PYWcxU9Wtac-H116LGCbqcsGOoJn6fvxnIEJgiL5s6L4rmpx&s=10",
@@ -154,6 +165,7 @@
   },
   {
     "id": "squeeze-press",
+    "codigo": 12,
     "nome": "Supino com halteres pegada neutra",
     "descricao": "Deitado, com os halteres juntos acima do peito, empurre para cima mantendo-os encostados um no outro durante todo o movimento.",
     "img": "",
@@ -168,6 +180,7 @@
   },
   {
     "id": "supino-declinado",
+    "codigo": 13,
     "nome": "Supino declinado",
     "descricao": "No banco declinado, desça a barra até a parte baixa do peito e empurre de volta com controle.",
     "img": "https://lyfta.app/images/exercises/00361101.png",
@@ -181,6 +194,7 @@
   },
   {
     "id": "supino-declinado-halteres",
+    "codigo": 14,
     "nome": "Supino declinado com halteres",
     "descricao": "No banco declinado, empurre os halteres para cima e desça até a parte baixa do peito com controle.",
     "img": "",
@@ -194,6 +208,7 @@
   },
   {
     "id": "supino-inclinado-barra",
+    "codigo": 15,
     "nome": "Supino inclinado com barra",
     "descricao": "No banco inclinado, desça a barra até a parte alta do peito e empurre para cima estendendo os braços.",
     "img": "",
@@ -208,6 +223,7 @@
   },
   {
     "id": "supino-inclinado-halteres",
+    "codigo": 16,
     "nome": "Supino inclinado com halteres",
     "descricao": "No banco inclinado, empurre os halteres para cima e desça até a altura do peito, focando na parte superior.",
     "img": "https://image.tuasaude.com/media/article/cf/eo/exercicios-para-peitoral_73971.gif?width=1372&height=974",
@@ -222,6 +238,7 @@
   },
   {
     "id": "supino-inclinado-maquina",
+    "codigo": 17,
     "nome": "Supino inclinado na máquina",
     "descricao": "Sentado na máquina inclinada, empurre as manoplas para cima e à frente e retorne controlando a volta.",
     "img": "",
@@ -236,6 +253,7 @@
   },
   {
     "id": "supino-maquina",
+    "codigo": 18,
     "nome": "Supino na máquina",
     "descricao": "Sentado com as costas apoiadas, empurre as manoplas à frente estendendo os braços e retorne devagar.",
     "img": "",
@@ -249,6 +267,7 @@
   },
   {
     "id": "supino-reto-barra",
+    "codigo": 19,
     "nome": "Supino reto com barra",
     "descricao": "Deitado no banco, desça a barra até o meio do peito e empurre para cima estendendo os braços.",
     "img": "https://image.tuasaude.com/media/article/sq/yo/exercicios-para-peitoral_73972.gif?width=1372&height=974",
@@ -262,6 +281,7 @@
   },
   {
     "id": "supino-smith",
+    "codigo": 20,
     "nome": "Supino reto no Smith",
     "descricao": "Deitado sob a barra do Smith, desça até o meio do peito e empurre para cima estendendo os braços.",
     "img": "",
@@ -275,6 +295,7 @@
   },
   {
     "id": "voador",
+    "codigo": 21,
     "nome": "Voador (peck deck)",
     "descricao": "Sentado na máquina, una os braços à frente do peito e retorne devagar, sem deixar os pesos encostarem.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxZWeIdkB6T9p7jwKH0dpzEKXFXPGevQcX2i9ZRYJYMFVXJBPETwE5bdE&s=10",
@@ -286,6 +307,7 @@
   },
   {
     "id": "barra-fixa",
+    "codigo": 22,
     "nome": "Barra fixa",
     "descricao": "Pendurado na barra, puxe o corpo até o queixo passar da barra e desça com controle.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2019/04/chinup.gif",
@@ -300,6 +322,7 @@
   },
   {
     "id": "barra-fixa-supinada",
+    "codigo": 23,
     "nome": "Barra fixa supinada",
     "descricao": "Pendurado na barra com a pegada supinada, puxe o corpo até o queixo passar da barra e desça com controle.",
     "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2016/08/costas-barra-fixa-pegada-aberta-palma-para-tras-chinup.gif",
@@ -314,6 +337,7 @@
   },
   {
     "id": "encolhimento-barra",
+    "codigo": 24,
     "nome": "Encolhimento com barra",
     "descricao": "Em pé com a barra à frente das coxas, eleve os ombros em direção às orelhas e desça devagar, sem girar os ombros.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR78-ltt04SapifUsXjqgFCNyPrZF7ZhkyDYjsBJv3A6oy2_OXmlYIu6pa0&s=10",
@@ -325,6 +349,7 @@
   },
   {
     "id": "encolhimento-halteres",
+    "codigo": 25,
     "nome": "Encolhimento com halteres",
     "descricao": "Em pé com um halter em cada mão, eleve os ombros em direção às orelhas e desça devagar.",
     "img": "https://www.lyfta.app/_next/image?url=https%3A%2F%2Flyfta.app%2Fimages%2Fexercises%2F04061101.png&w=640&q=80",
@@ -337,6 +362,7 @@
   },
   {
     "id": "fly-inverso",
+    "codigo": 26,
     "nome": "Fly inverso",
     "descricao": "Sentado de frente para o apoio da máquina, abra os braços para trás aproximando as escápulas e retorne devagar.",
     "img": "https://image.tuasaude.com/media/article/fx/ra/treino-costas_73937.gif?width=1372&height=974",
@@ -350,6 +376,7 @@
   },
   {
     "id": "hiperextensao-lombar",
+    "codigo": 27,
     "nome": "Hiperextensão lombar",
     "descricao": "No banco de hiperextensão, desça o tronco com as costas retas e suba até alinhar com as pernas, sem exagerar na extensão.",
     "img": "https://static.strengthlevel.com/images/exercises/back-extension/back-extension-800.jpg",
@@ -363,6 +390,7 @@
   },
   {
     "id": "pulldown",
+    "codigo": 28,
     "nome": "Pulldown na polia (corda)",
     "descricao": "Em pé na polia alta com a corda, braços quase estendidos, leve as mãos até as coxas mantendo o foco nas costas.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/09/pulldown-corda.gif",
@@ -374,6 +402,7 @@
   },
   {
     "id": "pullover-halter",
+    "codigo": 29,
     "nome": "Pullover com halter",
     "descricao": "Deitado no banco, segure um halter com as duas mãos e leve-o atrás da cabeça com os braços semiestendidos, depois traga de volta acima do peito.",
     "img": "https://treinomestre.com.br/wp-content/uploads/2016/10/pullover-capa.jpg",
@@ -388,6 +417,7 @@
   },
   {
     "id": "pullover-polia",
+    "codigo": 30,
     "nome": "Pullover na polia",
     "descricao": "Em pé na polia alta, com os braços quase estendidos, puxe a barra em arco até as coxas, sentindo as costas trabalharem.",
     "img": "https://image.tuasaude.com/media/article/ln/dm/treino-costas_73936.gif?width=1372&height=974",
@@ -399,6 +429,7 @@
   },
   {
     "id": "puxada-elastico",
+    "codigo": 31,
     "nome": "Puxada com elástico",
     "descricao": "Com o elástico preso no alto, ajoelhado ou em pé, puxe as pontas até a altura do peito levando os cotovelos para baixo.",
     "img": "",
@@ -412,6 +443,7 @@
   },
   {
     "id": "puxada-triangulo",
+    "codigo": 32,
     "nome": "Puxada com triângulo",
     "descricao": "Na polia alta com o triângulo, puxe até a parte alta do peito com o tronco levemente inclinado para trás.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVClzm7itVcMkSrq3cU5aLocwMAND-r1OcELK00OTDcHKjTJ7B450CjlU&s=10",
@@ -425,6 +457,7 @@
   },
   {
     "id": "puxada-frontal",
+    "codigo": 33,
     "nome": "Puxada frontal",
     "descricao": "Sentado na polia alta, puxe a barra até a altura do peito levando os cotovelos para baixo, sem balançar o tronco.",
     "img": "https://image.tuasaude.com/media/article/ku/ib/treino-costas_73930.gif?width=1372&height=974",
@@ -438,6 +471,7 @@
   },
   {
     "id": "puxada-graviton",
+    "codigo": 34,
     "nome": "Puxada graviton (barra assistida)",
     "descricao": "Na máquina de barra assistida, ajuste a carga de ajuda e puxe o corpo até o queixo passar da barra, descendo com controle.",
     "img": "https://image.tuasaude.com/media/article/rv/yd/treino-costas_73939.gif?width=1372&height=974",
@@ -451,6 +485,7 @@
   },
   {
     "id": "puxada-supinada",
+    "codigo": 35,
     "nome": "Puxada supinada",
     "descricao": "Sentado na polia alta com a pegada supinada na largura dos ombros, puxe a barra até o peito e retorne com controle.",
     "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2023/06/10471301-puxada-com-pegada-fechada-no-pulley.gif",
@@ -464,6 +499,7 @@
   },
   {
     "id": "puxada-unilateral",
+    "codigo": 36,
     "nome": "Puxada unilateral na polia alta",
     "descricao": "Sentado na polia alta, puxe a manopla até a altura do ombro com um braço de cada vez, levando o cotovelo para baixo.",
     "img": "https://static.strengthlevel.com/images/exercises/one-arm-lat-pulldown/one-arm-lat-pulldown-800.jpg",
@@ -477,6 +513,7 @@
   },
   {
     "id": "remada-alta",
+    "codigo": 37,
     "nome": "Remada alta",
     "descricao": "Em pé, puxe a barra ou os halteres rente ao corpo até a altura do peito, com os cotovelos acima das mãos, e desça devagar.",
     "img": "https://image.tuasaude.com/media/article/ss/kh/treino-costas_73934.gif?width=1372&height=974",
@@ -491,6 +528,7 @@
   },
   {
     "id": "remada-baixa",
+    "codigo": 38,
     "nome": "Remada baixa",
     "descricao": "Sentado na polia baixa, puxe o triângulo até o abdômen aproximando as escápulas, mantendo o tronco firme.",
     "img": "https://image.tuasaude.com/media/article/pe/zj/treino-costas_73940.gif?width=1372&height=974",
@@ -504,6 +542,7 @@
   },
   {
     "id": "remada-cavalinho",
+    "codigo": 39,
     "nome": "Remada cavalinho (barra T)",
     "descricao": "Em pé sobre a barra T, com o tronco inclinado e as costas retas, puxe a carga em direção ao abdômen e desça controlando.",
     "img": "https://treinomestre.com.br/wp-content/uploads/2018/09/remada-cavalinho-.jpg",
@@ -517,6 +556,7 @@
   },
   {
     "id": "remada-elastico",
+    "codigo": 40,
     "nome": "Remada com elástico",
     "descricao": "Sentado com as pernas estendidas e o elástico nos pés, puxe as pontas em direção ao abdômen aproximando as escápulas.",
     "img": "",
@@ -530,6 +570,7 @@
   },
   {
     "id": "remada-mochila",
+    "codigo": 41,
     "nome": "Remada com mochila",
     "descricao": "Com o tronco inclinado e as costas retas, puxe uma mochila com peso em direção ao abdômen e desça devagar.",
     "img": "",
@@ -543,6 +584,7 @@
   },
   {
     "id": "remada-curvada",
+    "codigo": 42,
     "nome": "Remada curvada",
     "descricao": "Com o tronco inclinado e as costas retas, puxe a barra em direção ao abdômen e controle a descida.",
     "img": "https://static1.minhavida.com.br/articles/a5/fc/48/f6/makatserchykshutterstock-orig-1.jpg",
@@ -556,6 +598,7 @@
   },
   {
     "id": "remada-curvada-halteres",
+    "codigo": 43,
     "nome": "Remada curvada com halteres",
     "descricao": "Com o tronco inclinado e as costas retas, puxe os halteres em direção ao quadril aproximando as escápulas e desça devagar.",
     "img": "",
@@ -569,6 +612,7 @@
   },
   {
     "id": "remada-curvada-supinada",
+    "codigo": 44,
     "nome": "Remada curvada supinada",
     "descricao": "Com o tronco inclinado e a pegada supinada, puxe a barra até a parte baixa do abdômen mantendo os cotovelos próximos ao corpo.",
     "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2020/12/costas-remada-curvada-com-pegada-invertida.gif",
@@ -582,6 +626,7 @@
   },
   {
     "id": "remada-invertida",
+    "codigo": 45,
     "nome": "Remada invertida",
     "descricao": "Deitado sob uma barra baixa, segure-a e puxe o peito até a barra com o corpo alinhado, descendo com controle.",
     "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2021/09/remada-invertida-usando-o-smith-machine.gif",
@@ -596,6 +641,7 @@
   },
   {
     "id": "remada-maquina",
+    "codigo": 46,
     "nome": "Remada na máquina",
     "descricao": "Sentado com o peito apoiado, puxe as manoplas em direção ao tronco aproximando as escápulas e retorne devagar.",
     "img": "https://static.strengthlevel.com/images/exercises/machine-row/machine-row-800.jpg",
@@ -609,6 +655,7 @@
   },
   {
     "id": "remada-pendlay",
+    "codigo": 47,
     "nome": "Remada Pendlay",
     "descricao": "Com o tronco paralelo ao chão, puxe a barra do chão até o abdômen com explosão e devolva ao chão a cada repetição.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVmfVSqL72IeiD8z3lrY2h74F73T0qs_z0pvQkwaikEYItXmrZRgY0Ef8v&s=10",
@@ -622,6 +669,7 @@
   },
   {
     "id": "remada-unilateral",
+    "codigo": 48,
     "nome": "Remada unilateral (serrote)",
     "descricao": "Apoiado no banco, puxe o halter até a lateral do quadril, um braço de cada vez.",
     "img": "https://image.tuasaude.com/media/article/dc/pn/treino-costas_73935.gif?width=1372&height=974",
@@ -636,6 +684,7 @@
   },
   {
     "id": "remada-unilateral-polia",
+    "codigo": 49,
     "nome": "Remada unilateral na polia",
     "descricao": "Na polia baixa, puxe a manopla em direção ao quadril com um braço de cada vez, sem girar o tronco.",
     "img": "https://static.strengthlevel.com/images/exercises/one-arm-seated-cable-row/one-arm-seated-cable-row-800.jpg",
@@ -649,6 +698,7 @@
   },
   {
     "id": "superman",
+    "codigo": 50,
     "nome": "Superman",
     "descricao": "Deitado de bruços, eleve braços e pernas do chão ao mesmo tempo contraindo a lombar e os glúteos, e desça devagar.",
     "img": "https://thumbs.dreamstime.com/b/exerc%C3%ADcio-da-aptid%C3%A3o-o-exerc%C3%ADcio-gosta-do-superman-f%C3%AAmea-45723100.jpg",
@@ -663,6 +713,7 @@
   },
   {
     "id": "superman-alternado",
+    "codigo": 51,
     "nome": "Superman alternado",
     "descricao": "Deitado de bruços, eleve o braço de um lado e a perna do lado oposto ao mesmo tempo, volte e alterne.",
     "img": "",
@@ -676,6 +727,7 @@
   },
   {
     "id": "arnold-press",
+    "codigo": 52,
     "nome": "Arnold press",
     "descricao": "Sentado com os halteres à frente do peito e as palmas voltadas para você, gire os punhos enquanto empurra para cima e inverta na descida.",
     "img": "https://image.tuasaude.com/media/article/ne/ga/exercicio-para-ombro_73965.gif?width=1372&height=974",
@@ -690,6 +742,7 @@
   },
   {
     "id": "crucifixo-inverso",
+    "codigo": 53,
     "nome": "Crucifixo inverso",
     "descricao": "Com o tronco inclinado à frente, abra os braços com halteres para os lados até a altura dos ombros, focando na parte de trás do ombro.",
     "img": "https://image.tuasaude.com/media/article/hj/aq/exercicio-para-ombro_73964.gif?width=1372&height=974",
@@ -704,6 +757,7 @@
   },
   {
     "id": "crucifixo-inverso-polia",
+    "codigo": 54,
     "nome": "Crucifixo inverso na polia",
     "descricao": "Em pé entre as polias altas, com os cabos cruzados, abra os braços para trás até a altura dos ombros.",
     "img": "",
@@ -717,6 +771,7 @@
   },
   {
     "id": "desenvolvimento-elastico",
+    "codigo": 55,
     "nome": "Desenvolvimento com elástico",
     "descricao": "Pise no elástico e, com as mãos na altura dos ombros, empurre as pontas para cima estendendo os braços e retorne devagar.",
     "img": "",
@@ -730,6 +785,7 @@
   },
   {
     "id": "desenvolvimento-halteres",
+    "codigo": 56,
     "nome": "Desenvolvimento com halteres",
     "descricao": "Sentado com um halter em cada mão na altura dos ombros, empurre para cima até estender os braços e desça com controle.",
     "img": "https://image.tuasaude.com/media/article/la/cj/exercicio-para-ombro_73966.gif?width=1372&height=974",
@@ -744,6 +800,7 @@
   },
   {
     "id": "desenvolvimento-barra",
+    "codigo": 57,
     "nome": "Desenvolvimento militar com barra",
     "descricao": "Em pé ou sentado com a barra na altura dos ombros, empurre para cima até estender os braços e desça com controle.",
     "img": "",
@@ -757,6 +814,7 @@
   },
   {
     "id": "desenvolvimento-maquina",
+    "codigo": 58,
     "nome": "Desenvolvimento na máquina",
     "descricao": "Sentado com as costas apoiadas, empurre as manoplas para cima estendendo os braços e retorne devagar.",
     "img": "",
@@ -770,6 +828,7 @@
   },
   {
     "id": "desenvolvimento-smith",
+    "codigo": 59,
     "nome": "Desenvolvimento no Smith",
     "descricao": "Sentado sob a barra do Smith, desça a barra até a altura do queixo e empurre para cima estendendo os braços.",
     "img": "",
@@ -783,6 +842,7 @@
   },
   {
     "id": "elevacao-y",
+    "codigo": 60,
     "nome": "Elevação em Y",
     "descricao": "Com o peito apoiado no banco inclinado, eleve os braços com halteres formando um Y acima da cabeça e desça devagar.",
     "img": "",
@@ -797,6 +857,7 @@
   },
   {
     "id": "elevacao-frontal",
+    "codigo": 61,
     "nome": "Elevação frontal",
     "descricao": "Em pé com halteres à frente das coxas, eleve os braços à frente até a altura dos ombros e desça com controle.",
     "img": "https://image.tuasaude.com/media/article/jc/zr/exercicio-para-ombro_73962.gif?width=1372&height=974",
@@ -809,6 +870,7 @@
   },
   {
     "id": "elevacao-frontal-anilha",
+    "codigo": 62,
     "nome": "Elevação frontal com anilha",
     "descricao": "Em pé segurando uma anilha com as duas mãos, eleve-a à frente até a altura dos olhos e desça devagar.",
     "img": "",
@@ -820,6 +882,7 @@
   },
   {
     "id": "elevacao-frontal-polia",
+    "codigo": 63,
     "nome": "Elevação frontal na polia",
     "descricao": "De costas para a polia baixa, eleve o braço à frente até a altura do ombro e desça devagar.",
     "img": "",
@@ -831,6 +894,7 @@
   },
   {
     "id": "elevacao-lateral",
+    "codigo": 64,
     "nome": "Elevação lateral",
     "descricao": "Em pé com halteres ao lado do corpo, eleve os braços lateralmente até a altura dos ombros e desça devagar.",
     "img": "https://image.tuasaude.com/media/article/hc/ml/exercicio-para-ombro_73961.gif?width=1372&height=974",
@@ -843,6 +907,7 @@
   },
   {
     "id": "elevacao-lateral-elastico",
+    "codigo": 65,
     "nome": "Elevação lateral com elástico",
     "descricao": "Pise no elástico e, segurando as pontas, eleve os braços lateralmente até a altura dos ombros e desça devagar.",
     "img": "",
@@ -854,6 +919,7 @@
   },
   {
     "id": "elevacao-lateral-maquina",
+    "codigo": 66,
     "nome": "Elevação lateral na máquina",
     "descricao": "Sentado na máquina, eleve os braços lateralmente até a altura dos ombros e retorne com controle.",
     "img": "",
@@ -865,6 +931,7 @@
   },
   {
     "id": "elevacao-lateral-polia",
+    "codigo": 67,
     "nome": "Elevação lateral na polia",
     "descricao": "Ao lado da polia baixa, eleve o braço lateralmente até a altura do ombro e desça devagar.",
     "img": "",
@@ -876,6 +943,7 @@
   },
   {
     "id": "face-pull",
+    "codigo": 68,
     "nome": "Face pull",
     "descricao": "Na polia alta com a corda, puxe em direção ao rosto abrindo os cotovelos para os lados e apertando as escápulas.",
     "img": "",
@@ -889,6 +957,7 @@
   },
   {
     "id": "flexao-pike",
+    "codigo": 69,
     "nome": "Flexão pike",
     "descricao": "Com o quadril elevado formando um V invertido, flexione os cotovelos levando a cabeça em direção ao chão e empurre de volta.",
     "img": "",
@@ -902,6 +971,7 @@
   },
   {
     "id": "pull-apart-elastico",
+    "codigo": 70,
     "nome": "Pull-apart com elástico",
     "descricao": "Segure o elástico à frente do peito com os braços estendidos e abra os braços para os lados apertando as escápulas.",
     "img": "",
@@ -915,6 +985,7 @@
   },
   {
     "id": "pulley-articulado",
+    "codigo": 71,
     "nome": "Pulley articulado",
     "descricao": "Na polia, puxe o cabo em direção ao rosto ou à altura do peito, com os cotovelos altos, focando nos ombros e na parte superior das costas.",
     "img": "https://image.tuasaude.com/media/article/ia/nw/exercicio-para-ombro_73967.gif?width=1372&height=974",
@@ -926,6 +997,7 @@
   },
   {
     "id": "rosca-alternada",
+    "codigo": 72,
     "nome": "Rosca alternada",
     "descricao": "Com halteres, flexione um braço de cada vez girando o punho para cima durante a subida.",
     "img": "https://treinoemalta.com.br/wp-content/uploads/2023/07/Rosca-Alternada-com-Halteres.gif",
@@ -938,6 +1010,7 @@
   },
   {
     "id": "rosca-arrastada",
+    "codigo": 73,
     "nome": "Rosca arrastada",
     "descricao": "Em pé, suba a barra rente ao corpo levando os cotovelos para trás, sem balançar o tronco, e desça com controle.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2019/04/rosca-arrastada.gif",
@@ -949,6 +1022,7 @@
   },
   {
     "id": "rosca-bayesiana",
+    "codigo": 74,
     "nome": "Rosca bayesiana na polia",
     "descricao": "De costas para a polia baixa, com o braço atrás do corpo, flexione o cotovelo mantendo-o fixo e desça devagar.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwvv8H3yI4MhQlwnt3raiXsK6-Hn9xSe5s8uz74iA8jw&s=10",
@@ -960,6 +1034,7 @@
   },
   {
     "id": "rosca-elastico",
+    "codigo": 75,
     "nome": "Rosca com elástico",
     "descricao": "Pise no elástico e, segurando as pontas, flexione os cotovelos até a altura dos ombros e desça com controle.",
     "img": "",
@@ -971,6 +1046,7 @@
   },
   {
     "id": "rosca-concentrada",
+    "codigo": 76,
     "nome": "Rosca concentrada",
     "descricao": "Sentado, com o cotovelo apoiado na parte interna da coxa, flexione o braço com o halter de forma controlada.",
     "img": "https://static.strengthlevel.com/images/exercises/dumbbell-concentration-curl/dumbbell-concentration-curl-800.jpg",
@@ -983,6 +1059,7 @@
   },
   {
     "id": "rosca-direta",
+    "codigo": 77,
     "nome": "Rosca direta",
     "descricao": "Em pé, flexione os cotovelos levando a barra até a altura dos ombros, sem balançar o tronco.",
     "img": "https://image.tuasaude.com/media/article/gj/wg/exercicios-para-biceps-e-triceps_30542.gif?width=1372&height=974",
@@ -994,6 +1071,7 @@
   },
   {
     "id": "rosca-barra-w",
+    "codigo": 78,
     "nome": "Rosca direta com barra W",
     "descricao": "Em pé com a barra W, flexione os cotovelos até a altura dos ombros mantendo-os junto ao corpo.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXerqvGBwwV1FU68bDE1FXz9q8mzcy1m-k1WLbQxyF2cSt4FZneu6bHbWX&s=10",
@@ -1005,6 +1083,7 @@
   },
   {
     "id": "rosca-inclinada",
+    "codigo": 79,
     "nome": "Rosca inclinada com halteres",
     "descricao": "Sentado no banco inclinado com os braços estendidos para trás, flexione os cotovelos alongando bem o bíceps na descida.",
     "img": "https://www.fitness4all.pt/wp-content/uploads/2023/11/rosca-inclinada-3.webp",
@@ -1016,6 +1095,7 @@
   },
   {
     "id": "rosca-inversa",
+    "codigo": 80,
     "nome": "Rosca inversa",
     "descricao": "Com a pegada pronada na barra, flexione os cotovelos até a altura dos ombros mantendo os punhos firmes.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/03/barbell-reverse-curl.gif",
@@ -1029,6 +1109,7 @@
   },
   {
     "id": "rosca-martelo",
+    "codigo": 81,
     "nome": "Rosca martelo",
     "descricao": "Com halteres e as palmas voltadas uma para a outra, flexione os cotovelos mantendo os punhos neutros.",
     "img": "https://image.tuasaude.com/media/article/mh/fb/exercicios-para-biceps-e-triceps_75259.gif?width=1372&height=974",
@@ -1043,6 +1124,7 @@
   },
   {
     "id": "rosca-martelo-cruzada",
+    "codigo": 82,
     "nome": "Rosca martelo cruzada",
     "descricao": "Com halteres, flexione um braço por vez levando o halter em direção ao ombro oposto, com a pegada neutra.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/08/dumbbell-cross-body-hammer-curl-v-2.gif",
@@ -1057,6 +1139,7 @@
   },
   {
     "id": "rosca-corda-polia",
+    "codigo": 83,
     "nome": "Rosca martelo na corda",
     "descricao": "Na polia baixa com a corda e as palmas voltadas uma para a outra, flexione os cotovelos sem balançar o tronco.",
     "img": "https://treinomestre.com.br/wp-content/uploads/2025/09/rosca-direta-na-polia-com-corda.jpg",
@@ -1070,6 +1153,7 @@
   },
   {
     "id": "rosca-maquina",
+    "codigo": 84,
     "nome": "Rosca na máquina",
     "descricao": "Sentado com os braços apoiados, flexione os cotovelos levando as manoplas em direção aos ombros e retorne devagar.",
     "img": "https://static.exercisedb.dev/media/ye84CTU.gif",
@@ -1081,6 +1165,7 @@
   },
   {
     "id": "rosca-polia",
+    "codigo": 85,
     "nome": "Rosca na polia baixa",
     "descricao": "De frente para a polia baixa com a barra, flexione os cotovelos mantendo a tensão constante no bíceps.",
     "img": "https://static.strengthlevel.com/images/exercises/cable-bicep-curl/cable-bicep-curl-800.jpg",
@@ -1092,6 +1177,7 @@
   },
   {
     "id": "rosca-polia-dupla",
+    "codigo": 86,
     "nome": "Rosca na polia dupla",
     "descricao": "Em pé entre as polias altas, com os braços abertos, flexione os cotovelos levando as mãos em direção à cabeça.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2023/05/cable-overhead-curl.gif",
@@ -1103,6 +1189,7 @@
   },
   {
     "id": "rosca-scott",
+    "codigo": 87,
     "nome": "Rosca Scott",
     "descricao": "Com os braços apoiados no banco Scott, flexione os cotovelos e desça devagar sem estender totalmente.",
     "img": "https://image.tuasaude.com/media/article/on/hu/exercicios-para-biceps-e-triceps_75260.gif?width=1372&height=974",
@@ -1114,6 +1201,7 @@
   },
   {
     "id": "rosca-scott-halter",
+    "codigo": 88,
     "nome": "Rosca Scott unilateral",
     "descricao": "Com um braço apoiado no banco Scott, flexione o cotovelo com o halter e desça controlando, sem estender totalmente.",
     "img": "https://static.strengthlevel.com/images/exercises/one-arm-dumbbell-preacher-curl/one-arm-dumbbell-preacher-curl-800.jpg",
@@ -1125,6 +1213,7 @@
   },
   {
     "id": "rosca-simultanea",
+    "codigo": 89,
     "nome": "Rosca simultânea com halteres",
     "descricao": "Em pé com um halter em cada mão, flexione os dois cotovelos ao mesmo tempo até a altura dos ombros e desça com controle.",
     "img": "",
@@ -1136,6 +1225,7 @@
   },
   {
     "id": "rosca-spider",
+    "codigo": 90,
     "nome": "Rosca spider",
     "descricao": "Deitado de bruços no banco inclinado, com os braços soltos à frente, flexione os cotovelos sem tirar o peito do apoio.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtwUBj-lFhckH-K8Uq93LMIBpvi-6bCWRQIWOf4z0ykFTJRoQpMHC0BM5&s=10",
@@ -1147,6 +1237,7 @@
   },
   {
     "id": "rosca-zottman",
+    "codigo": 91,
     "nome": "Rosca Zottman",
     "descricao": "Suba o halter com a palma para cima e, no topo, gire o punho para baixo e desça lentamente com a pegada pronada.",
     "img": "https://lyfta.app/images/exercises/04391101.png",
@@ -1161,6 +1252,7 @@
   },
   {
     "id": "flexao-diamante",
+    "codigo": 92,
     "nome": "Flexão diamante",
     "descricao": "Em posição de flexão com as mãos juntas sob o peito formando um losango, desça e empurre de volta com o corpo alinhado.",
     "img": "https://static.strengthlevel.com/images/exercises/diamond-push-ups/diamond-push-ups-800.jpg",
@@ -1175,6 +1267,7 @@
   },
   {
     "id": "mergulho-maquina",
+    "codigo": 93,
     "nome": "Mergulho na máquina",
     "descricao": "Sentado na máquina, empurre as alças para baixo estendendo os cotovelos e retorne devagar.",
     "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/27211895-homem-fazendo-assistido-maquina-sentado-triceps-mergulhos-exercicio-plano-ilustracao-isolado-em-branco-fundo-vetor.jpg",
@@ -1188,6 +1281,7 @@
   },
   {
     "id": "mergulho-paralelas",
+    "codigo": 94,
     "nome": "Mergulho nas paralelas",
     "descricao": "Apoiado nas barras paralelas, desça flexionando os cotovelos com o tronco ereto e suba estendendo os braços.",
     "img": "https://static1.minhavida.com.br/articles/d6/f9/d9/52/makatserchykshutterstock-mergulho-nas-barras-paralela-orig-1.jpg",
@@ -1201,6 +1295,7 @@
   },
   {
     "id": "mergulho-banco",
+    "codigo": 95,
     "nome": "Mergulho no banco",
     "descricao": "Com as mãos apoiadas no banco atrás de você, flexione os cotovelos descendo o quadril e suba estendendo os braços.",
     "img": "https://image.tuasaude.com/media/article/cj/bh/exercicios-para-biceps-e-triceps_30548.gif?width=1372&height=974",
@@ -1213,6 +1308,7 @@
   },
   {
     "id": "supino-fechado",
+    "codigo": 96,
     "nome": "Supino fechado",
     "descricao": "Deitado no banco, segure a barra com as mãos na largura dos ombros e desça até o peito mantendo os cotovelos próximos ao corpo, depois empurre.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2023/07/barbell-lying-closegrip-press.gif",
@@ -1226,6 +1322,7 @@
   },
   {
     "id": "triceps-coice",
+    "codigo": 97,
     "nome": "Tríceps coice",
     "descricao": "Com o tronco inclinado e o cotovelo junto ao corpo, estenda o braço para trás com o halter.",
     "img": "https://image.tuasaude.com/media/article/rk/hy/exercicios-para-biceps-e-triceps_75264.gif?width=1372&height=974",
@@ -1238,6 +1335,7 @@
   },
   {
     "id": "triceps-coice-polia",
+    "codigo": 98,
     "nome": "Tríceps coice na polia",
     "descricao": "Com o tronco inclinado e o cotovelo junto ao corpo, estenda o braço para trás puxando a manopla da polia baixa.",
     "img": "https://karoldeliberato.com.br/wp-content/uploads/2023/05/image73.gif",
@@ -1249,6 +1347,7 @@
   },
   {
     "id": "triceps-elastico",
+    "codigo": 99,
     "nome": "Tríceps com elástico",
     "descricao": "Com o elástico preso no alto e os cotovelos junto ao corpo, estenda os braços para baixo e retorne devagar.",
     "img": "",
@@ -1260,6 +1359,7 @@
   },
   {
     "id": "triceps-frances",
+    "codigo": 100,
     "nome": "Tríceps francês",
     "descricao": "Sentado ou em pé, segure um halter acima da cabeça, flexione os cotovelos atrás da nuca e estenda.",
     "img": "https://i.pinimg.com/170x/48/cf/29/48cf2957c601e7d56b1949ceee76fe49.jpg",
@@ -1272,6 +1372,7 @@
   },
   {
     "id": "triceps-frances-mochila",
+    "codigo": 101,
     "nome": "Tríceps francês com mochila",
     "descricao": "Segure uma mochila com peso atrás da cabeça com as duas mãos, estenda os braços para cima e retorne flexionando os cotovelos.",
     "img": "",
@@ -1283,6 +1384,7 @@
   },
   {
     "id": "triceps-frances-polia",
+    "codigo": 102,
     "nome": "Tríceps francês na polia",
     "descricao": "De costas para a polia com a corda e os cotovelos junto à cabeça, estenda os braços à frente e retorne devagar.",
     "img": "https://static1.minhavida.com.br/articles/84/85/01/a4/lio-putrashutterstock-article_m-1.jpg",
@@ -1294,6 +1396,7 @@
   },
   {
     "id": "triceps-frances-unilateral",
+    "codigo": 103,
     "nome": "Tríceps francês unilateral",
     "descricao": "Com um halter acima da cabeça, flexione o cotovelo levando-o atrás da cabeça e estenda, mantendo o cotovelo apontado para cima.",
     "img": "https://incomummagazine.com/images/Tricep-Francs-Unilateral.png",
@@ -1306,6 +1409,7 @@
   },
   {
     "id": "triceps-corda",
+    "codigo": 104,
     "nome": "Tríceps na corda",
     "descricao": "Na polia alta com a corda, estenda os braços para baixo abrindo as pontas da corda no final do movimento.",
     "img": "https://image.tuasaude.com/media/article/db/mr/exercicios-para-biceps-e-triceps_30547.gif?width=1372&height=974",
@@ -1317,6 +1421,7 @@
   },
   {
     "id": "triceps-maquina",
+    "codigo": 105,
     "nome": "Tríceps na máquina",
     "descricao": "Sentado na máquina, com as costas apoiadas, empurre as manoplas para baixo estendendo os cotovelos e retorne devagar.",
     "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2021/07/triceps-sentado-no-aparelho.gif",
@@ -1328,6 +1433,7 @@
   },
   {
     "id": "triceps-pulley",
+    "codigo": 106,
     "nome": "Tríceps pulley (barra)",
     "descricao": "Na polia alta, com os cotovelos colados ao corpo, estenda os braços para baixo e retorne devagar.",
     "img": "https://treinoemalta.com.br/wp-content/uploads/2023/07/Triceps-Pulley-Barra.gif",
@@ -1339,6 +1445,7 @@
   },
   {
     "id": "triceps-pulley-invertido",
+    "codigo": 107,
     "nome": "Tríceps pulley invertido",
     "descricao": "Na polia alta com a pegada supinada e os cotovelos colados ao corpo, estenda os braços para baixo e retorne devagar.",
     "img": "https://treinomestre.com.br/wp-content/uploads/2017/09/tricepes-pulley-corda-polia--scaled.jpg",
@@ -1350,6 +1457,7 @@
   },
   {
     "id": "triceps-testa",
+    "codigo": 108,
     "nome": "Tríceps testa",
     "descricao": "Deitado no banco, flexione os cotovelos levando a barra em direção à testa e estenda de volta.",
     "img": "https://image.tuasaude.com/media/article/hd/sc/exercicios-para-biceps-e-triceps_75262.gif?width=1372&height=974",
@@ -1361,6 +1469,7 @@
   },
   {
     "id": "triceps-testa-halteres",
+    "codigo": 109,
     "nome": "Tríceps testa com halteres",
     "descricao": "Deitado no banco, com os halteres acima do peito e as palmas voltadas uma para a outra, flexione os cotovelos e estenda de volta.",
     "img": "https://www.repcountapp.com/images/exercises/dumbbell-skull-crusher.jpg",
@@ -1373,6 +1482,7 @@
   },
   {
     "id": "triceps-testa-polia",
+    "codigo": 110,
     "nome": "Tríceps testa na polia",
     "descricao": "Deitado de frente para a polia baixa, flexione os cotovelos levando a barra em direção à testa e estenda.",
     "img": "https://i.pinimg.com/474x/76/81/16/76811680eec31ca72fa346b79c734931.jpg",
@@ -1384,6 +1494,7 @@
   },
   {
     "id": "triceps-unilateral-polia",
+    "codigo": 111,
     "nome": "Tríceps unilateral na polia",
     "descricao": "Na polia alta com a manopla e o cotovelo junto ao corpo, estenda o braço para baixo e retorne controlando.",
     "img": "https://www.repcountapp.com/images/exercises/single-arm-tricep-extension.jpg",
@@ -1395,6 +1506,7 @@
   },
   {
     "id": "caminhada-fazendeiro",
+    "codigo": 112,
     "nome": "Caminhada do fazendeiro",
     "descricao": "Em pé, segure halteres pesados ao lado do corpo e caminhe com o tronco ereto e os ombros firmes pelo tempo definido.",
     "img": "https://kaizer.app/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fkaizer-public-media%2Fexercises%2Fthumbnails%2F1e07d32d-dc5d-415f-b4b7-384b4232f8c6.jpg&w=828&q=75",
@@ -1410,6 +1522,7 @@
   },
   {
     "id": "rolo-punho",
+    "codigo": 113,
     "nome": "Rolo de punho (wrist roller)",
     "descricao": "Em pé com os braços estendidos à frente, enrole a corda no cabo girando os punhos para elevar a carga e desça controlando.",
     "img": "https://www.repcountapp.com/images/exercises/wrist-roller.jpg",
@@ -1423,6 +1536,7 @@
   },
   {
     "id": "rosca-punho",
+    "codigo": 114,
     "nome": "Rosca de punho",
     "descricao": "Com os antebraços apoiados nas coxas e as palmas para cima, flexione os punhos elevando a barra e desça devagar.",
     "img": "https://www.repcountapp.com/images/exercises/wrist-curl.jpg",
@@ -1434,6 +1548,7 @@
   },
   {
     "id": "rosca-punho-inversa",
+    "codigo": 115,
     "nome": "Rosca de punho inversa",
     "descricao": "Com os antebraços apoiados nas coxas e as palmas para baixo, eleve o dorso das mãos e desça devagar.",
     "img": "https://www.repcountapp.com/images/exercises/reverse-wrist-curl.jpg",
@@ -1445,6 +1560,7 @@
   },
   {
     "id": "suspensao-barra",
+    "codigo": 116,
     "nome": "Suspensão na barra",
     "descricao": "Pendurado na barra com os braços estendidos e os ombros firmes, segure pelo tempo definido.",
     "img": "https://kaizer.app/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fkaizer-public-media%2Fexercises%2Fthumbnails%2F8fc97fef-4e38-44c7-8645-04b36c0b6b0c.jpg&w=2048&q=75",
@@ -1460,6 +1576,7 @@
   },
   {
     "id": "afundo",
+    "codigo": 117,
     "nome": "Afundo",
     "descricao": "Dê um passo à frente e flexione os dois joelhos até o de trás quase tocar o chão, depois volte.",
     "img": "https://image.tuasaude.com/media/article/jc/eg/treino-de-perna_73982.gif?width=1372&height=974",
@@ -1474,6 +1591,7 @@
   },
   {
     "id": "afundo-andando",
+    "codigo": 118,
     "nome": "Afundo caminhando",
     "descricao": "Dê um passo longo à frente, desça até o joelho de trás quase tocar o chão e avance com a outra perna, alternando.",
     "img": "",
@@ -1488,6 +1606,7 @@
   },
   {
     "id": "afundo-salto",
+    "codigo": 119,
     "nome": "Afundo com salto",
     "descricao": "Em posição de afundo, salte trocando as pernas no ar e aterrisse já flexionando os joelhos, de forma controlada.",
     "img": "",
@@ -1501,6 +1620,7 @@
   },
   {
     "id": "afundo-lateral",
+    "codigo": 120,
     "nome": "Afundo lateral",
     "descricao": "Dê um passo para o lado e flexione o joelho dessa perna mantendo a outra estendida, depois volte ao centro.",
     "img": "",
@@ -1515,6 +1635,7 @@
   },
   {
     "id": "afundo-reverso",
+    "codigo": 121,
     "nome": "Afundo reverso",
     "descricao": "Dê um passo para trás e desça flexionando os dois joelhos, depois volte à posição inicial.",
     "img": "",
@@ -1529,6 +1650,7 @@
   },
   {
     "id": "agachamento-bulgaro",
+    "codigo": 122,
     "nome": "Agachamento búlgaro",
     "descricao": "Com o pé de trás apoiado em um banco, desça flexionando o joelho da frente e suba.",
     "img": "https://image.tuasaude.com/media/article/hw/gc/treino-de-perna_73983.gif?width=1372&height=974",
@@ -1543,6 +1665,7 @@
   },
   {
     "id": "agachamento-mochila",
+    "codigo": 123,
     "nome": "Agachamento com mochila",
     "descricao": "Segure uma mochila com peso junto ao peito, desça flexionando joelhos e quadril com o tronco ereto e suba.",
     "img": "",
@@ -1557,6 +1680,7 @@
   },
   {
     "id": "agachamento-pausa",
+    "codigo": 124,
     "nome": "Agachamento com pausa",
     "descricao": "Desça em um agachamento, mantenha a posição mais baixa por 2 a 3 segundos e suba com controle.",
     "img": "",
@@ -1570,6 +1694,7 @@
   },
   {
     "id": "agachamento-peso-corpo",
+    "codigo": 125,
     "nome": "Agachamento com peso do corpo",
     "descricao": "Com os pés na largura dos ombros, desça flexionando joelhos e quadril como se fosse sentar e suba empurrando o chão.",
     "img": "",
@@ -1583,6 +1708,7 @@
   },
   {
     "id": "agachamento-frontal",
+    "codigo": 126,
     "nome": "Agachamento frontal",
     "descricao": "Com a barra apoiada na frente dos ombros e o tronco ereto, desça flexionando joelhos e quadril e suba.",
     "img": "",
@@ -1597,6 +1723,7 @@
   },
   {
     "id": "agachamento-goblet",
+    "codigo": 127,
     "nome": "Agachamento goblet",
     "descricao": "Segurando um halter junto ao peito, desça flexionando joelhos e quadril com o tronco ereto e suba.",
     "img": "",
@@ -1612,6 +1739,7 @@
   },
   {
     "id": "agachamento-hack",
+    "codigo": 128,
     "nome": "Agachamento hack",
     "descricao": "Apoiado na máquina hack, desça flexionando os joelhos até as coxas ficarem paralelas ao apoio e empurre de volta.",
     "img": "",
@@ -1625,6 +1753,7 @@
   },
   {
     "id": "agachamento-parede",
+    "codigo": 129,
     "nome": "Agachamento isométrico na parede",
     "descricao": "Com as costas apoiadas na parede, desça até as coxas ficarem paralelas ao chão e mantenha a posição pelo tempo definido.",
     "img": "",
@@ -1640,6 +1769,7 @@
   },
   {
     "id": "agachamento-livre",
+    "codigo": 130,
     "nome": "Agachamento livre",
     "descricao": "Com a barra apoiada nas costas, desça flexionando joelhos e quadril até as coxas ficarem paralelas ao chão e suba.",
     "img": "https://image.tuasaude.com/media/article/vt/ko/treino-de-perna_73976.gif?width=1372&height=974",
@@ -1654,6 +1784,7 @@
   },
   {
     "id": "agachamento-smith",
+    "codigo": 131,
     "nome": "Agachamento no Smith",
     "descricao": "Com a barra do Smith apoiada nas costas e os pés levemente à frente, desça flexionando joelhos e quadril e suba.",
     "img": "",
@@ -1667,6 +1798,7 @@
   },
   {
     "id": "agachamento-pistol-assistido",
+    "codigo": 132,
     "nome": "Agachamento pistol assistido",
     "descricao": "Em uma perna só, com a outra estendida à frente, desça segurando em um apoio para ajudar e suba com controle.",
     "img": "",
@@ -1681,6 +1813,7 @@
   },
   {
     "id": "agachamento-sumo",
+    "codigo": 133,
     "nome": "Agachamento sumô",
     "descricao": "Com os pés bem afastados e as pontas voltadas para fora, desça flexionando joelhos e quadril e suba contraindo glúteos e parte interna das coxas.",
     "img": "https://image.tuasaude.com/media/article/hf/kq/treino-de-perna_73981.gif?width=1372&height=974",
@@ -1695,6 +1828,7 @@
   },
   {
     "id": "agachamento-sumo-peso-corpo",
+    "codigo": 134,
     "nome": "Agachamento sumô com peso do corpo",
     "descricao": "Com os pés bem afastados e as pontas voltadas para fora, desça flexionando joelhos e quadril e suba contraindo os glúteos.",
     "img": "",
@@ -1708,6 +1842,7 @@
   },
   {
     "id": "good-morning",
+    "codigo": 135,
     "nome": "Bom dia (good morning)",
     "descricao": "Com a barra apoiada nas costas, incline o tronco à frente com as costas retas e os joelhos levemente flexionados, e volte contraindo posteriores e lombar.",
     "img": "",
@@ -1722,6 +1857,7 @@
   },
   {
     "id": "cadeira-abdutora",
+    "codigo": 136,
     "nome": "Cadeira abdutora",
     "descricao": "Sentado na máquina, abra as pernas empurrando as almofadas para fora e retorne devagar.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/09/lever-seated-hip-abduction.gif",
@@ -1735,6 +1871,7 @@
   },
   {
     "id": "cadeira-adutora",
+    "codigo": 137,
     "nome": "Cadeira adutora",
     "descricao": "Sentado na máquina com as almofadas na parte interna das coxas, feche as pernas e retorne devagar.",
     "img": "https://image.tuasaude.com/media/article/qt/qw/treino-de-perna_73988.gif?width=1372&height=974",
@@ -1746,6 +1883,7 @@
   },
   {
     "id": "cadeira-extensora",
+    "codigo": 138,
     "nome": "Cadeira extensora",
     "descricao": "Sentado na máquina, estenda os joelhos elevando a carga e desça devagar.",
     "img": "https://image.tuasaude.com/media/article/no/dh/treino-de-perna_73985.gif?width=1372&height=974",
@@ -1757,6 +1895,7 @@
   },
   {
     "id": "extensora-unilateral",
+    "codigo": 139,
     "nome": "Cadeira extensora unilateral",
     "descricao": "Sentado na máquina, estenda um joelho de cada vez elevando a carga e desça devagar.",
     "img": "",
@@ -1768,6 +1907,7 @@
   },
   {
     "id": "cadeira-flexora",
+    "codigo": 140,
     "nome": "Cadeira flexora",
     "descricao": "Sentado na máquina, flexione os joelhos levando o apoio para baixo e para trás e retorne devagar.",
     "img": "https://i.pinimg.com/236x/7f/e9/34/7fe9341c3661842997cbc7fcc4c13ea2.jpg?nii=t",
@@ -1779,6 +1919,7 @@
   },
   {
     "id": "nordic-curl",
+    "codigo": 141,
     "nome": "Flexão nórdica",
     "descricao": "De joelhos com os calcanhares presos, incline o corpo à frente descendo o mais lentamente possível e retorne.",
     "img": "",
@@ -1790,6 +1931,7 @@
   },
   {
     "id": "flexora-em-pe",
+    "codigo": 142,
     "nome": "Flexora em pé",
     "descricao": "Em pé na máquina, flexione um joelho levando o calcanhar em direção ao glúteo e retorne devagar.",
     "img": "",
@@ -1801,6 +1943,7 @@
   },
   {
     "id": "leg-press",
+    "codigo": 143,
     "nome": "Leg press 45°",
     "descricao": "Sentado na máquina, empurre a plataforma estendendo as pernas e retorne controlando a descida.",
     "img": "https://image.tuasaude.com/media/article/mw/jl/treino-de-perna_73986.gif?width=1372&height=974",
@@ -1814,6 +1957,7 @@
   },
   {
     "id": "leg-press-horizontal",
+    "codigo": 144,
     "nome": "Leg press horizontal",
     "descricao": "Sentado na máquina horizontal, empurre a plataforma estendendo as pernas e retorne controlando.",
     "img": "",
@@ -1827,6 +1971,7 @@
   },
   {
     "id": "levantamento-terra",
+    "codigo": 145,
     "nome": "Levantamento terra",
     "descricao": "Com a barra rente às pernas e as costas retas, estenda quadril e joelhos para ficar em pé e desça controlando a barra.",
     "img": "https://image.tuasaude.com/media/article/xq/be/treino-de-perna_73989.gif?width=1372&height=974",
@@ -1841,6 +1986,7 @@
   },
   {
     "id": "levantamento-terra-sumo",
+    "codigo": 146,
     "nome": "Levantamento terra sumô",
     "descricao": "Com os pés bem afastados e a pegada entre as pernas, estenda quadril e joelhos para ficar em pé e desça controlando.",
     "img": "",
@@ -1855,6 +2001,7 @@
   },
   {
     "id": "mesa-flexora",
+    "codigo": 147,
     "nome": "Mesa flexora",
     "descricao": "Deitado de bruços na máquina, flexione os joelhos levando o rolo em direção aos glúteos.",
     "img": "https://image.tuasaude.com/media/article/pz/cr/treino-de-perna_73987.gif?width=1372&height=974",
@@ -1866,6 +2013,7 @@
   },
   {
     "id": "stiff",
+    "codigo": 148,
     "nome": "Stiff",
     "descricao": "Em pé com a barra ou halteres, incline o tronco com as pernas quase estendidas, sentindo alongar a parte de trás das coxas.",
     "img": "https://image.tuasaude.com/media/article/xs/wi/treino-de-perna_73977.gif?width=1372&height=974",
@@ -1880,6 +2028,7 @@
   },
   {
     "id": "stiff-unilateral",
+    "codigo": 149,
     "nome": "Stiff unilateral",
     "descricao": "Em pé sobre uma perna com halter na mão, incline o tronco à frente levando a outra perna para trás e volte.",
     "img": "",
@@ -1894,6 +2043,7 @@
   },
   {
     "id": "step-up",
+    "codigo": 150,
     "nome": "Subida no banco (step-up)",
     "descricao": "De frente para um banco, suba com uma perna estendendo quadril e joelho e desça com controle.",
     "img": "",
@@ -1908,6 +2058,7 @@
   },
   {
     "id": "abducao-polia",
+    "codigo": 151,
     "nome": "Abdução de quadril na polia",
     "descricao": "Com a tornozeleira na polia baixa, leve a perna lateralmente para fora sem girar o quadril e retorne devagar.",
     "img": "https://meutreinador.com/wp-content/uploads/2023/12/62_Abducao-de-quadril-na-polia-baixa.gif",
@@ -1921,6 +2072,7 @@
   },
   {
     "id": "abducao-quadril-chao",
+    "codigo": 152,
     "nome": "Abdução de quadril no chão",
     "descricao": "Deitado de lado, com as pernas alinhadas, eleve a perna de cima lateralmente e desça devagar sem girar o quadril.",
     "img": "https://image.tuasaude.com/media/article/ey/ky/treino-de-perna_73980.gif?width=1372&height=974",
@@ -1935,6 +2087,7 @@
   },
   {
     "id": "abducao-pe-elastico",
+    "codigo": 153,
     "nome": "Abdução em pé com elástico",
     "descricao": "Em pé com um elástico acima dos tornozelos, leve uma perna lateralmente para fora sem inclinar o tronco e retorne devagar.",
     "img": "",
@@ -1948,6 +2101,7 @@
   },
   {
     "id": "caminhada-lateral-elastico",
+    "codigo": 154,
     "nome": "Caminhada lateral com elástico",
     "descricao": "Com um elástico acima dos joelhos e os joelhos levemente flexionados, dê passos laterais mantendo a tensão no elástico.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRErA6HBFsKfqWEHum7Ic1bV8AOwBTVuTLGtVMtsW_E2_k77XTmqxlYVcY&s=10",
@@ -1962,6 +2116,7 @@
   },
   {
     "id": "coice-gluteo",
+    "codigo": 155,
     "nome": "Coice (glúteo)",
     "descricao": "Em quatro apoios, estenda uma perna para trás e para cima contraindo o glúteo no topo, sem arquear a lombar, e retorne com controle.",
     "img": "https://image.tuasaude.com/media/article/xy/fv/treino-de-perna_73979.gif?width=1372&height=974",
@@ -1976,6 +2131,7 @@
   },
   {
     "id": "coice-maquina",
+    "codigo": 156,
     "nome": "Coice na máquina",
     "descricao": "Na máquina de coice, apoie o pé na plataforma e estenda a perna para trás contraindo o glúteo, retornando devagar.",
     "img": "https://www.repcountapp.com/images/exercises/glute-kickback-machine.jpg",
@@ -1989,6 +2145,7 @@
   },
   {
     "id": "coice-polia",
+    "codigo": 157,
     "nome": "Coice na polia (glúteo)",
     "descricao": "Com a tornozeleira na polia baixa e as mãos apoiadas, leve a perna para trás e para cima contraindo o glúteo, sem arquear a lombar, e retorne com controle.",
     "img": "https://karoldeliberato.com.br/wp-content/uploads/2023/04/image32-1.gif",
@@ -2002,6 +2159,7 @@
   },
   {
     "id": "concha",
+    "codigo": 158,
     "nome": "Concha (clamshell)",
     "descricao": "Deitado de lado com os joelhos flexionados, abra o joelho de cima mantendo os pés juntos e volte devagar.",
     "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2021/11/clamshell-de-lado-deitado-no-chao.gif",
@@ -2014,6 +2172,7 @@
   },
   {
     "id": "elevacao-pelvica",
+    "codigo": 159,
     "nome": "Elevação pélvica",
     "descricao": "Com as costas apoiadas no banco e a barra sobre o quadril, eleve o quadril contraindo os glúteos no topo.",
     "img": "https://image.tuasaude.com/media/article/xl/it/treino-de-perna_73978.gif?width=1372&height=974",
@@ -2028,6 +2187,7 @@
   },
   {
     "id": "elevacao-pelvica-mochila",
+    "codigo": 160,
     "nome": "Elevação pélvica com mochila",
     "descricao": "Com as costas apoiadas em um sofá ou banco e uma mochila com peso sobre o quadril, eleve o quadril contraindo os glúteos e desça devagar.",
     "img": "",
@@ -2041,6 +2201,7 @@
   },
   {
     "id": "elevacao-pelvica-unilateral",
+    "codigo": 161,
     "nome": "Elevação pélvica unilateral",
     "descricao": "Com as costas apoiadas no banco e um pé no chão, eleve o quadril contraindo o glúteo no topo e desça controlando.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5YCJ_jOwZUWcSrsAZ0gjkRMkMOagqeP7wajqmKdUg3ohRUQSfAhUI7Ht8&s=10",
@@ -2055,6 +2216,7 @@
   },
   {
     "id": "hidrante",
+    "codigo": 162,
     "nome": "Hidrante (fire hydrant)",
     "descricao": "Em quatro apoios, eleve o joelho lateralmente mantendo-o flexionado, sem girar o quadril, e desça devagar.",
     "img": "https://img.magnific.com/vetores-premium/exercicio-hidrante-exercicio-mulher-treino-aerobico-e-exercicios_476141-1511.jpg",
@@ -2067,6 +2229,7 @@
   },
   {
     "id": "hip-thrust-maquina",
+    "codigo": 163,
     "nome": "Hip thrust na máquina",
     "descricao": "Sentado na máquina com o apoio sobre o quadril, eleve o quadril contraindo os glúteos e desça devagar.",
     "img": "https://www.hsefitness.com/wp-content/uploads/2024/12/How-to-Use-the-Hip-Thrust-Machine-Correctly-600x400.png.webp",
@@ -2080,6 +2243,7 @@
   },
   {
     "id": "ponte-gluteo",
+    "codigo": 164,
     "nome": "Ponte de glúteo",
     "descricao": "Deitado de costas com os joelhos flexionados, eleve o quadril contraindo os glúteos e desça devagar.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwjhe1FG6HLnVh7HQdCCeVnwGmJ5cuUnTu4l-97_KYLgZNYa_DNMbh9FaK&s=10",
@@ -2094,6 +2258,7 @@
   },
   {
     "id": "ponte-gluteo-elastico",
+    "codigo": 165,
     "nome": "Ponte de glúteo com elástico",
     "descricao": "Deitado com um elástico acima dos joelhos, eleve o quadril empurrando os joelhos para fora e contraindo os glúteos no topo.",
     "img": "",
@@ -2107,6 +2272,7 @@
   },
   {
     "id": "ponte-isometrica",
+    "codigo": 166,
     "nome": "Ponte de glúteo isométrica",
     "descricao": "Deitado com os joelhos flexionados, eleve o quadril e mantenha a posição contraindo os glúteos pelo tempo definido.",
     "img": "",
@@ -2121,6 +2287,7 @@
   },
   {
     "id": "pull-through",
+    "codigo": 167,
     "nome": "Pull-through na polia",
     "descricao": "De costas para a polia baixa com a corda entre as pernas, projete o quadril à frente contraindo os glúteos.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeuZfucBqWx86Wrs8UUmX7eUO2lBJbA8Hw7C3D_KLwU_efH0Wjh3GDDS4o&s=10",
@@ -2134,6 +2301,7 @@
   },
   {
     "id": "swing-kettlebell",
+    "codigo": 168,
     "nome": "Swing com kettlebell",
     "descricao": "Com o kettlebell entre as pernas, projete o quadril à frente para levá-lo à altura do peito e deixe-o voltar com controle.",
     "img": "https://www.repcountapp.com/images/exercises/kettlebell-swings.jpg",
@@ -2148,6 +2316,7 @@
   },
   {
     "id": "tibial-anterior",
+    "codigo": 169,
     "nome": "Elevação de ponta de pé (tibial)",
     "descricao": "Em pé com as costas na parede e os calcanhares à frente, eleve a ponta dos pés e desça devagar.",
     "img": "https://fitwill.app/api/image/6559?p=1&w=1920&h=1080",
@@ -2159,6 +2328,7 @@
   },
   {
     "id": "panturrilha-burrinho",
+    "codigo": 170,
     "nome": "Panturrilha burrinho",
     "descricao": "Com o tronco inclinado à frente e apoiado, suba na ponta dos pés o mais alto possível e desça alongando.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR13yX-g_rgHD0R_qY7rmSJJLdM5gcLkwpM6zLvwpdGXSwUU2SVL_YM4Heg&s=10",
@@ -2170,6 +2340,7 @@
   },
   {
     "id": "panturrilha-mochila",
+    "codigo": 171,
     "nome": "Panturrilha com mochila",
     "descricao": "Em pé na ponta de um degrau, com uma mochila com peso nas costas ou nas mãos, suba o mais alto possível e desça alongando.",
     "img": "",
@@ -2181,6 +2352,7 @@
   },
   {
     "id": "panturrilha-em-pe",
+    "codigo": 172,
     "nome": "Panturrilha em pé",
     "descricao": "Em pé, suba na ponta dos pés o mais alto que conseguir e desça alongando bem a panturrilha.",
     "img": "https://image.tuasaude.com/media/article/zj/ji/treino-de-perna_73984.gif?width=1372&height=974",
@@ -2193,6 +2365,7 @@
   },
   {
     "id": "panturrilha-leg-press",
+    "codigo": 173,
     "nome": "Panturrilha no leg press",
     "descricao": "Sentado no leg press, com a ponta dos pés na plataforma e as pernas estendidas, empurre com a ponta dos pés e retorne alongando.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIRlgt7OSFxGlfmshZC8ETN5yFxNhkFl8LL6AgrfkLZq8oWiZmGatQWHxT&s=10",
@@ -2204,6 +2377,7 @@
   },
   {
     "id": "panturrilha-smith",
+    "codigo": 174,
     "nome": "Panturrilha no Smith",
     "descricao": "Em pé sob a barra do Smith com a ponta dos pés em um degrau, suba o mais alto possível e desça alongando.",
     "img": "https://www.repcountapp.com/images/exercises/smith-machine-calf-raise.jpg",
@@ -2215,6 +2389,7 @@
   },
   {
     "id": "panturrilha-sentado",
+    "codigo": 175,
     "nome": "Panturrilha sentado",
     "descricao": "Sentado na máquina, com a carga sobre os joelhos, eleve os calcanhares e desça com controle.",
     "img": "https://treinoemalta.com.br/wp-content/uploads/2023/07/sentado.gif",
@@ -2226,6 +2401,7 @@
   },
   {
     "id": "panturrilha-unilateral",
+    "codigo": 176,
     "nome": "Panturrilha unilateral no degrau",
     "descricao": "Em pé na ponta de um degrau com um pé, suba o mais alto possível e desça alongando bem a panturrilha.",
     "img": "https://www.repcountapp.com/images/exercises/single-leg-calf-raise.jpg",
@@ -2238,6 +2414,7 @@
   },
   {
     "id": "abdominal-bicicleta",
+    "codigo": 177,
     "nome": "Abdominal bicicleta",
     "descricao": "Deitado, leve o cotovelo em direção ao joelho oposto alternando os lados enquanto pedala com as pernas.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPXVQML5kah6OV6MvCM-VAwXjxOpPbKbTEFB2yDq8ncw&s=10",
@@ -2252,6 +2429,7 @@
   },
   {
     "id": "abdominal-canivete",
+    "codigo": 178,
     "nome": "Abdominal canivete (V-up)",
     "descricao": "Deitado, eleve tronco e pernas ao mesmo tempo tocando as mãos nos pés e desça controlando.",
     "img": "https://i0.statig.com.br/bancodeimagens/3o/6l/2n/3o6l2nj2c5lpmsp2tza00tnaf.jpg",
@@ -2264,6 +2442,7 @@
   },
   {
     "id": "abdominal-roda",
+    "codigo": 179,
     "nome": "Abdominal com rodinha",
     "descricao": "De joelhos, role a rodinha para a frente estendendo o corpo e retorne contraindo o abdômen.",
     "img": "https://i.pinimg.com/736x/f2/07/20/f2072008f571a528cbe10ec9ddb721cd.jpg",
@@ -2276,6 +2455,7 @@
   },
   {
     "id": "abdominal-completo",
+    "codigo": 180,
     "nome": "Abdominal completo (sit-up)",
     "descricao": "Deitado com os joelhos flexionados, suba o tronco inteiro até a posição sentada contraindo o abdômen e desça devagar.",
     "img": "",
@@ -2287,6 +2467,7 @@
   },
   {
     "id": "abdominal-crunch",
+    "codigo": 181,
     "nome": "Abdominal crunch (máquina)",
     "descricao": "Sentado na máquina com as manoplas junto ao peito, flexione o tronco contraindo o abdômen e retorne devagar.",
     "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYWzxDMHIbDkNcUgp_hyAq0ZXOIUVCfMoIxp1lyvekKBj1ZYAmnRw6stje&s=10",
@@ -2298,6 +2479,7 @@
   },
   {
     "id": "elevacao-de-pernas",
+    "codigo": 182,
     "nome": "Abdominal infra",
     "descricao": "Deitado ou pendurado na barra, eleve as pernas até a altura do quadril com o abdômen contraído e desça devagar.",
     "img": "https://www.lyfta.app/_next/image?url=https%3A%2F%2Flyfta.app%2Fimages%2Fexercises%2F08261101.png&w=640&q=80",
@@ -2310,6 +2492,7 @@
   },
   {
     "id": "crunch-inverso",
+    "codigo": 183,
     "nome": "Abdominal inverso (crunch inverso)",
     "descricao": "Deitado com os joelhos flexionados, eleve o quadril do chão trazendo os joelhos em direção ao peito e desça devagar.",
     "img": "",
@@ -2321,6 +2504,7 @@
   },
   {
     "id": "abdominal-polia",
+    "codigo": 184,
     "nome": "Abdominal na polia",
     "descricao": "Ajoelhado de frente para a polia alta com a corda junto à cabeça, flexione o tronco levando os cotovelos em direção aos joelhos.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2017/09/abdominal-na-polia.gif",
@@ -2332,6 +2516,7 @@
   },
   {
     "id": "abdominal-obliquo",
+    "codigo": 185,
     "nome": "Abdominal oblíquo",
     "descricao": "Deitado com os joelhos flexionados, eleve o ombro em direção ao joelho oposto contraindo a lateral do abdômen.",
     "img": "https://i0.wp.com/meutreinador.com/wp-content/uploads/2023/11/41_Abdominal-obliquo-com-peso.jpg?w=1220&ssl=1",
@@ -2346,6 +2531,7 @@
   },
   {
     "id": "abdominal-supra",
+    "codigo": 186,
     "nome": "Abdominal supra",
     "descricao": "Deitado com os joelhos flexionados, eleve os ombros do chão contraindo o abdômen, sem puxar o pescoço.",
     "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2023/02/47271301-abdominal-supra.gif",
@@ -2358,6 +2544,7 @@
   },
   {
     "id": "bird-dog",
+    "codigo": 187,
     "nome": "Bird dog",
     "descricao": "Em quatro apoios, estenda um braço e a perna oposta mantendo o tronco estável e alterne os lados.",
     "img": "https://cdn.shopify.com/s/files/1/0269/5551/3900/files/Bird-Dog_600x600.png?v=1656401941",
@@ -2373,6 +2560,7 @@
   },
   {
     "id": "bear-crawl",
+    "codigo": 188,
     "nome": "Caminhada do urso (bear crawl)",
     "descricao": "Em quatro apoios com os joelhos levemente fora do chão, avance movendo mão e pé opostos ao mesmo tempo, mantendo as costas retas.",
     "img": "",
@@ -2388,6 +2576,7 @@
   },
   {
     "id": "dead-bug",
+    "codigo": 189,
     "nome": "Dead bug",
     "descricao": "Deitado de costas com braços e joelhos elevados, estenda um braço e a perna oposta mantendo a lombar no chão e alterne.",
     "img": "https://as1.ftcdn.net/jpg/03/61/76/42/1000_F_361764263_KNmrTqvo38vE70iFa8xacbJAP3wJ8aKI.jpg",
@@ -2400,6 +2589,7 @@
   },
   {
     "id": "elevacao-joelhos-barra",
+    "codigo": 190,
     "nome": "Elevação de joelhos na barra",
     "descricao": "Pendurado na barra, eleve os joelhos em direção ao peito contraindo o abdômen e desça devagar sem balançar.",
     "img": "https://www.repcountapp.com/images/exercises/captains-chair-knee-raise.jpg",
@@ -2411,6 +2601,7 @@
   },
   {
     "id": "elevacao-pernas-barra",
+    "codigo": 191,
     "nome": "Elevação de pernas na barra",
     "descricao": "Pendurado na barra, eleve as pernas estendidas até a altura do quadril ou mais e desça com controle.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2017/09/captains-chair-straight-leg-raise.gif",
@@ -2422,6 +2613,7 @@
   },
   {
     "id": "escalador",
+    "codigo": 192,
     "nome": "Escalador (mountain climber)",
     "descricao": "Em posição de prancha alta, leve os joelhos alternadamente em direção ao peito em ritmo constante.",
     "img": "https://st2.depositphotos.com/30450572/43995/v/1600/depositphotos_439956096-stock-illustration-mountain-climbers-exercise-women-workout.jpg",
@@ -2437,6 +2629,7 @@
   },
   {
     "id": "escalador-cruzado",
+    "codigo": 193,
     "nome": "Escalador cruzado",
     "descricao": "Em posição de prancha alta, leve um joelho em direção ao cotovelo oposto alternando os lados em ritmo constante.",
     "img": "",
@@ -2452,6 +2645,7 @@
   },
   {
     "id": "hollow-hold",
+    "codigo": 194,
     "nome": "Hollow hold",
     "descricao": "Deitado de costas, eleve ombros e pernas estendidas mantendo a lombar colada no chão pelo tempo definido.",
     "img": "https://www.repcountapp.com/images/exercises/hollow-body-hold.jpg",
@@ -2465,6 +2659,7 @@
   },
   {
     "id": "lenhador-polia",
+    "codigo": 195,
     "nome": "Lenhador na polia",
     "descricao": "Em pé ao lado da polia alta, puxe o cabo em diagonal até o lado oposto girando o tronco, sem mover o quadril.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2023/05/cable-wood-chop.gif",
@@ -2478,6 +2673,7 @@
   },
   {
     "id": "pallof-press",
+    "codigo": 196,
     "nome": "Pallof press",
     "descricao": "Em pé de lado para a polia, empurre a manopla à frente estendendo os braços e resista à rotação do tronco.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2023/05/pallof-press.gif",
@@ -2491,6 +2687,7 @@
   },
   {
     "id": "prancha",
+    "codigo": 197,
     "nome": "Prancha",
     "descricao": "Apoiado nos antebraços e nas pontas dos pés, mantenha o corpo reto e o abdômen contraído pelo tempo definido.",
     "img": "https://image.tuasaude.com/media/article/wh/eu/treino-costas_73941.gif?width=1372&height=974",
@@ -2504,6 +2701,7 @@
   },
   {
     "id": "prancha-alta",
+    "codigo": 198,
     "nome": "Prancha alta",
     "descricao": "Apoiado nas mãos e nas pontas dos pés, com os braços estendidos, mantenha o corpo reto e o abdômen contraído pelo tempo definido.",
     "img": "",
@@ -2518,6 +2716,7 @@
   },
   {
     "id": "prancha-elevacao-perna",
+    "codigo": 199,
     "nome": "Prancha com elevação de perna",
     "descricao": "Em posição de prancha, eleve uma perna estendida sem girar o quadril, volte e alterne os lados.",
     "img": "",
@@ -2531,6 +2730,7 @@
   },
   {
     "id": "prancha-toque-ombro",
+    "codigo": 200,
     "nome": "Prancha com toque no ombro",
     "descricao": "Em posição de prancha alta, toque um ombro com a mão oposta alternando os lados sem girar o quadril.",
     "img": "https://www.repcountapp.com/images/exercises/plank-shoulder-taps.jpg",
@@ -2545,6 +2745,7 @@
   },
   {
     "id": "prancha-lateral",
+    "codigo": 201,
     "nome": "Prancha lateral",
     "descricao": "Apoiado em um antebraço e na lateral do pé, mantenha o corpo alinhado e o quadril elevado.",
     "img": "https://www.repcountapp.com/images/exercises/side-plank.jpg",
@@ -2560,6 +2761,7 @@
   },
   {
     "id": "prancha-reversa",
+    "codigo": 202,
     "nome": "Prancha reversa",
     "descricao": "Sentado com as mãos atrás do corpo, eleve o quadril alinhando o corpo e mantenha a posição pelo tempo definido.",
     "img": "https://www.repcountapp.com/images/exercises/reverse-plank.jpg",
@@ -2575,6 +2777,7 @@
   },
   {
     "id": "rotacao-russa",
+    "codigo": 203,
     "nome": "Rotação russa",
     "descricao": "Sentado com o tronco inclinado para trás, gire o tronco de um lado para o outro, com ou sem peso.",
     "img": "https://www.lyfta.app/_next/image?url=%2Fthumbnails%2F12471201.jpg&w=3840&q=75",
@@ -2589,6 +2792,7 @@
   },
   {
     "id": "tesoura",
+    "codigo": 204,
     "nome": "Tesoura (flutter kick)",
     "descricao": "Deitado de costas com as pernas estendidas e elevadas, alterne movimentos curtos de sobe e desce com as pernas.",
     "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/09/abdominal-tesoura.gif",
@@ -2602,6 +2806,7 @@
   },
   {
     "id": "toque-calcanhar",
+    "codigo": 205,
     "nome": "Toque no calcanhar",
     "descricao": "Deitado com os joelhos flexionados, incline o tronco lateralmente tocando o calcanhar de cada lado, alternando.",
     "img": "https://www.repcountapp.com/images/exercises/heel-touches.jpg",
@@ -2616,6 +2821,7 @@
   },
   {
     "id": "agachamento-salto",
+    "codigo": 206,
     "nome": "Agachamento com salto",
     "descricao": "Desça em um agachamento e salte para cima com explosão, aterrissando com os joelhos flexionados.",
     "img": "",
@@ -2631,6 +2837,7 @@
   },
   {
     "id": "air-bike",
+    "codigo": 207,
     "nome": "Air bike",
     "descricao": "Pedale e empurre as alças ao mesmo tempo, com intensidade constante ou em tiros, pelo tempo definido.",
     "img": "",
@@ -2646,6 +2853,7 @@
   },
   {
     "id": "bicicleta-ergometrica",
+    "codigo": 208,
     "nome": "Bicicleta ergométrica",
     "descricao": "Pedale em ritmo constante com o banco na altura do quadril e as costas retas, pelo tempo definido.",
     "img": "",
@@ -2660,6 +2868,7 @@
   },
   {
     "id": "spinning",
+    "codigo": 209,
     "nome": "Bike spinning",
     "descricao": "Pedale acompanhando a aula, alternando ritmo sentado e em pé e ajustando a resistência conforme o comando.",
     "img": "",
@@ -2674,6 +2883,7 @@
   },
   {
     "id": "boxe-sombra",
+    "codigo": 210,
     "nome": "Boxe no ar (shadow boxing)",
     "descricao": "Em posição de guarda, solte socos alternados no ar, com giro leve do quadril e movimento constante das pernas.",
     "img": "",
@@ -2690,6 +2900,7 @@
   },
   {
     "id": "burpee",
+    "codigo": 211,
     "nome": "Burpee",
     "descricao": "Agache e apoie as mãos no chão, estenda as pernas para trás, volte e salte com os braços para cima.",
     "img": "",
@@ -2706,6 +2917,7 @@
   },
   {
     "id": "caminhada-rua",
+    "codigo": 212,
     "nome": "Caminhada ao ar livre",
     "descricao": "Caminhe em passo firme, com a postura ereta e os braços acompanhando o movimento, pelo tempo definido.",
     "img": "",
@@ -2720,6 +2932,7 @@
   },
   {
     "id": "esteira-inclinada",
+    "codigo": 213,
     "nome": "Caminhada inclinada na esteira",
     "descricao": "Aumente a inclinação da esteira e caminhe em passo firme, sem se apoiar nas barras, pelo tempo definido.",
     "img": "",
@@ -2735,6 +2948,7 @@
   },
   {
     "id": "esteira-caminhada",
+    "codigo": 214,
     "nome": "Caminhada na esteira",
     "descricao": "Caminhe em ritmo constante na esteira, com a postura ereta e os braços soltos, pelo tempo definido.",
     "img": "",
@@ -2749,6 +2963,7 @@
   },
   {
     "id": "ciclismo-rua",
+    "codigo": 215,
     "nome": "Ciclismo ao ar livre",
     "descricao": "Pedale em ritmo constante, com o corpo relaxado e atenção ao trânsito, pelo tempo definido.",
     "img": "",
@@ -2763,6 +2978,7 @@
   },
   {
     "id": "corda-naval",
+    "codigo": 216,
     "nome": "Corda naval (battle rope)",
     "descricao": "Com os joelhos levemente flexionados, faça ondas com as duas cordas alternando os braços pelo tempo definido.",
     "img": "",
@@ -2778,6 +2994,7 @@
   },
   {
     "id": "corrida-rua",
+    "codigo": 217,
     "nome": "Corrida ao ar livre",
     "descricao": "Corra em ritmo constante com passadas curtas e a postura ereta, pelo tempo definido.",
     "img": "",
@@ -2792,6 +3009,7 @@
   },
   {
     "id": "joelho-alto",
+    "codigo": 218,
     "nome": "Corrida com joelho alto",
     "descricao": "Corra no lugar elevando os joelhos até a altura do quadril, em ritmo rápido e com o tronco ereto.",
     "img": "",
@@ -2808,6 +3026,7 @@
   },
   {
     "id": "corrida-estacionaria",
+    "codigo": 219,
     "nome": "Corrida estacionária",
     "descricao": "Corra no lugar com passadas rápidas e os braços acompanhando o movimento, pelo tempo definido.",
     "img": "",
@@ -2823,6 +3042,7 @@
   },
   {
     "id": "esteira-corrida",
+    "codigo": 220,
     "nome": "Corrida na esteira",
     "descricao": "Corra em ritmo constante na esteira, com passadas curtas e a postura ereta, pelo tempo definido.",
     "img": "",
@@ -2837,6 +3057,7 @@
   },
   {
     "id": "danca-aerobica",
+    "codigo": 221,
     "nome": "Dança / aeróbica",
     "descricao": "Acompanhe uma música ou aula de aeróbica, mantendo o corpo em movimento contínuo pelo tempo definido.",
     "img": "",
@@ -2850,6 +3071,7 @@
   },
   {
     "id": "eliptico",
+    "codigo": 222,
     "nome": "Elíptico (transport)",
     "descricao": "Movimente pernas e braços em ritmo constante no aparelho, com a postura ereta, pelo tempo definido.",
     "img": "",
@@ -2864,6 +3086,7 @@
   },
   {
     "id": "escada-agilidade",
+    "codigo": 223,
     "nome": "Escada de agilidade",
     "descricao": "Percorra a escada no chão com passos rápidos e curtos, apoiando os pés dentro de cada quadrado.",
     "img": "",
@@ -2878,6 +3101,7 @@
   },
   {
     "id": "hidroginastica",
+    "codigo": 224,
     "nome": "Hidroginástica",
     "descricao": "Siga a aula na piscina com movimentos contínuos de braços e pernas, usando a resistência da água, pelo tempo definido.",
     "img": "",
@@ -2890,6 +3114,7 @@
   },
   {
     "id": "natacao",
+    "codigo": 225,
     "nome": "Natação",
     "descricao": "Nade em ritmo constante, coordenando respiração e braçadas, pelo tempo definido.",
     "img": "",
@@ -2905,6 +3130,7 @@
   },
   {
     "id": "polichinelo",
+    "codigo": 226,
     "nome": "Polichinelo",
     "descricao": "Salte abrindo pernas e braços ao mesmo tempo e volte à posição inicial em ritmo constante.",
     "img": "",
@@ -2921,6 +3147,7 @@
   },
   {
     "id": "pular-corda",
+    "codigo": 227,
     "nome": "Pular corda",
     "descricao": "Salte com os pés juntos girando a corda com os punhos, aterrissando suave na ponta dos pés.",
     "img": "",
@@ -2936,6 +3163,7 @@
   },
   {
     "id": "skater",
+    "codigo": 228,
     "nome": "Pulo lateral (skater)",
     "descricao": "Salte lateralmente de uma perna para a outra, aterrissando suave e cruzando a perna de trás, como um patinador.",
     "img": "",
@@ -2952,6 +3180,7 @@
   },
   {
     "id": "remo-ergometro",
+    "codigo": 229,
     "nome": "Remo ergométrico",
     "descricao": "Empurre com as pernas, incline o tronco e puxe a alça até o abdômen, voltando na ordem inversa, em ritmo constante.",
     "img": "",
@@ -2967,6 +3196,7 @@
   },
   {
     "id": "saco-pancada",
+    "codigo": 230,
     "nome": "Saco de pancada",
     "descricao": "Em posição de guarda, golpeie o saco com socos alternados e ritmo constante, mantendo os pés em movimento.",
     "img": "",
@@ -2982,6 +3212,7 @@
   },
   {
     "id": "tuck-jump",
+    "codigo": 231,
     "nome": "Salto com joelhos ao peito",
     "descricao": "Salte o mais alto que puder levando os joelhos em direção ao peito e aterrisse com os joelhos flexionados.",
     "img": "",
@@ -2996,6 +3227,7 @@
   },
   {
     "id": "box-jump",
+    "codigo": 232,
     "nome": "Salto na caixa (box jump)",
     "descricao": "De frente para a caixa, salte com os dois pés para cima dela, estenda o quadril e desça com controle, um pé de cada vez.",
     "img": "",
@@ -3010,6 +3242,7 @@
   },
   {
     "id": "simulador-escada",
+    "codigo": 233,
     "nome": "Simulador de escada",
     "descricao": "Suba os degraus do aparelho em ritmo constante, sem apoiar o peso do corpo nas barras, pelo tempo definido.",
     "img": "",
@@ -3025,6 +3258,7 @@
   },
   {
     "id": "ski-erg",
+    "codigo": 234,
     "nome": "Ski erg",
     "descricao": "Puxe as alças de cima para baixo flexionando levemente quadril e joelhos, em ritmo constante, pelo tempo definido.",
     "img": "",
@@ -3040,6 +3274,7 @@
   },
   {
     "id": "subir-escadas",
+    "codigo": 235,
     "nome": "Subir escadas",
     "descricao": "Suba e desça uma escada em ritmo constante, apoiando o pé inteiro em cada degrau, pelo tempo definido.",
     "img": "",
@@ -3056,6 +3291,7 @@
   },
   {
     "id": "esteira-tiros",
+    "codigo": 236,
     "nome": "Tiros na esteira",
     "descricao": "Alterne trechos curtos de corrida forte com trechos de caminhada para recuperar o fôlego, repetindo pelas séries definidas.",
     "img": "",

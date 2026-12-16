@@ -22,3 +22,10 @@ export type Conclusao = {
   data: string;
   nome: string;
 };
+
+// Mensagem que o usuário escreve em um dia do histórico.
+export type Nota = {
+  id: string;
+  data: string;
+  texto: string;
+};

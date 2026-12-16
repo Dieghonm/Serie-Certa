@@ -24,6 +24,7 @@ export default function RootLayout() {
         <Stack.Screen name="historico" options={{ title: "Histórico" }} />
         <Stack.Screen name="arquivadas" options={{ title: "Séries arquivadas" }} />
         <Stack.Screen name="contato" options={{ title: "Contato" }} />
+        <Stack.Screen name="compartilhar" options={{ title: "Compartilhar" }} />
         <Stack.Screen
           name="serie/[id]"
           options={{ title: "Série", headerRight: () => null }}

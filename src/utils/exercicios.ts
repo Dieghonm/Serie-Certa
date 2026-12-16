@@ -3,6 +3,11 @@ import { Exercicio, TipoExercicio } from "../types/exercicio";
 
 const lista = exercicios as Exercicio[];
 
+const porCodigo = new Map<number, Exercicio>();
+for (const e of lista) {
+  if (e.codigo !== undefined) porCodigo.set(e.codigo, e);
+}
+
 export const TIPOS: { id: TipoExercicio; rotulo: string }[] = [
   { id: "academia", rotulo: "Academia" },
   { id: "casa", rotulo: "Casa" },
@@ -29,6 +34,14 @@ export function buscarTodos(): Exercicio[] {
 
 export function buscarPorId(id: string): Exercicio | undefined {
   return lista.find((e) => e.id === id);
+}
+
+export function codigoDoExercicio(id: string): number | undefined {
+  return buscarPorId(id)?.codigo;
+}
+
+export function idDoCodigo(codigo: number): string | undefined {
+  return porCodigo.get(codigo)?.id;
 }
 
 export function tiposDoExercicio(e: Exercicio): TipoExercicio[] {

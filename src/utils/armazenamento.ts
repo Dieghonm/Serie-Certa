@@ -1,11 +1,12 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { criarSeriesIniciais } from "@/data/seriesIniciais";
-import { Conclusao, Treino } from "@/types/treino";
+import { Conclusao, Nota, Treino } from "@/types/treino";
 import { chaveHoje } from "@/utils/datas";
 
 const CHAVE = "serie-certa:treinos";
 const CHAVE_INICIAIS = "serie-certa:series-iniciais";
 const CHAVE_CONCLUSOES = "serie-certa:conclusoes";
+const CHAVE_NOTAS = "serie-certa:notas";
 
 export async function listarTreinos(): Promise<Treino[]> {
   const texto = await AsyncStorage.getItem(CHAVE);
@@ -67,5 +68,24 @@ export async function registrarConclusao(nome: string): Promise<void> {
   await AsyncStorage.setItem(
     CHAVE_CONCLUSOES,
     JSON.stringify([...conclusoes, nova]),
+  );
+}
+
+export async function listarNotas(): Promise<Nota[]> {
+  const texto = await AsyncStorage.getItem(CHAVE_NOTAS);
+  return texto === null ? [] : (JSON.parse(texto) as Nota[]);
+}
+
+export async function registrarNota(data: string, texto: string): Promise<void> {
+  const notas = await listarNotas();
+  const nova: Nota = { id: Date.now().toString(), data, texto };
+  await AsyncStorage.setItem(CHAVE_NOTAS, JSON.stringify([...notas, nova]));
+}
+
+export async function excluirNota(id: string): Promise<void> {
+  const notas = await listarNotas();
+  await AsyncStorage.setItem(
+    CHAVE_NOTAS,
+    JSON.stringify(notas.filter((n) => n.id !== id)),
   );
 }

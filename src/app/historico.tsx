@@ -1,13 +1,43 @@
 import { useCallback, useState } from "react";
 import { router, useFocusEffect } from "expo-router";
-import { FlatList, Modal, Pressable, Text, View } from "react-native";
+import {
+  Alert,
+  FlatList,
+  KeyboardAvoidingView,
+  Modal,
+  Platform,
+  Pressable,
+  ScrollView,
+  Text,
+  TextInput,
+  View,
+} from "react-native";
 import { Botao } from "@/components/Botao";
-import { listarConclusoes } from "@/utils/armazenamento";
+import {
+  excluirNota,
+  listarConclusoes,
+  listarNotas,
+  registrarNota,
+} from "@/utils/armazenamento";
 import { MESES, chaveDia, chaveHoje, formatarDia } from "@/utils/datas";
-import { Conclusao } from "@/types/treino";
-import { estilosCalendario } from "@/styles/telas/calendario";
+import { Conclusao, Nota } from "@/types/treino";
+import { estilosCalendario as estilos } from "@/styles/telas/calendario";
+import { cores } from "@/styles/tema";
 
 const SEMANA = ["D", "S", "T", "Q", "Q", "S", "S"];
+
+type Registro = {
+  tipo: "treino" | "nota";
+  id: string;
+  data: string;
+  texto: string;
+};
+
+// Data mais recente primeiro. No mesmo dia, o que foi criado por último vem antes.
+function maisRecentesPrimeiro(a: Registro, b: Registro): number {
+  if (a.data !== b.data) return a.data < b.data ? 1 : -1;
+  return (Number(b.id) || 0) - (Number(a.id) || 0);
+}
 
 export default function Historico() {
   const [mes, setMes] = useState(() => {
@@ -15,11 +45,17 @@ export default function Historico() {
     return new Date(hoje.getFullYear(), hoje.getMonth(), 1);
   });
   const [conclusoes, setConclusoes] = useState<Conclusao[]>([]);
+  const [notas, setNotas] = useState<Nota[]>([]);
   const [diaAberto, setDiaAberto] = useState<string | null>(null);
+  const [rascunho, setRascunho] = useState("");
 
   useFocusEffect(
     useCallback(() => {
-      listarConclusoes().then(setConclusoes);
+      async function carregar() {
+        setConclusoes(await listarConclusoes());
+        setNotas(await listarNotas());
+      }
+      carregar();
     }, [])
   );
 
@@ -33,88 +69,139 @@ export default function Historico() {
   ];
   while (celulas.length % 7 !== 0) celulas.push(null);
 
-  const diasConcluidos = new Set(conclusoes.map((c) => c.data));
+  const diasComTreino = new Set(conclusoes.map((c) => c.data));
+  const diasComNota = new Set(notas.map((n) => n.data));
   const hoje = chaveHoje();
-  const maisRecentesPrimeiro = [...conclusoes].reverse();
-  const nomesDoDia =
-    diaAberto === null
-      ? []
-      : conclusoes.filter((c) => c.data === diaAberto).map((c) => c.nome);
+
+  const registros: Registro[] = [
+    ...conclusoes.map((c) => ({
+      tipo: "treino" as const,
+      id: c.id,
+      data: c.data,
+      texto: c.nome,
+    })),
+    ...notas.map((n) => ({
+      tipo: "nota" as const,
+      id: n.id,
+      data: n.data,
+      texto: n.texto,
+    })),
+  ].sort(maisRecentesPrimeiro);
+
+  const treinosDoDia =
+    diaAberto === null ? [] : conclusoes.filter((c) => c.data === diaAberto);
+  const notasDoDia =
+    diaAberto === null ? [] : notas.filter((n) => n.data === diaAberto);
 
   function mudarMes(delta: number) {
     setMes(new Date(ano, numeroMes + delta, 1));
   }
 
+  function abrirDia(chave: string) {
+    setRascunho("");
+    setDiaAberto(chave);
+  }
+
+  async function salvarNota() {
+    const texto = rascunho.trim();
+    if (diaAberto === null || texto === "") return;
+    await registrarNota(diaAberto, texto);
+    setNotas(await listarNotas());
+    setRascunho("");
+  }
+
+  function apagarNota(id: string) {
+    Alert.alert("Apagar mensagem", "Quer mesmo apagar esta mensagem?", [
+      { text: "Cancelar", style: "cancel" },
+      {
+        text: "Apagar",
+        style: "destructive",
+        onPress: async () => {
+          await excluirNota(id);
+          setNotas(await listarNotas());
+        },
+      },
+    ]);
+  }
+
   return (
-    <View style={estilosCalendario.container}>
-      <View style={estilosCalendario.cabecalho}>
-        <Pressable style={estilosCalendario.botaoMes} onPress={() => mudarMes(-1)}>
-          <Text style={estilosCalendario.textoBotaoMes}>‹</Text>
+    <View style={estilos.container}>
+      <View style={estilos.cabecalho}>
+        <Pressable style={estilos.botaoMes} onPress={() => mudarMes(-1)}>
+          <Text style={estilos.textoBotaoMes}>‹</Text>
         </Pressable>
-        <Text style={estilosCalendario.tituloMes}>
+        <Text style={estilos.tituloMes}>
           {MESES[numeroMes]} {ano}
         </Text>
-        <Pressable style={estilosCalendario.botaoMes} onPress={() => mudarMes(1)}>
-          <Text style={estilosCalendario.textoBotaoMes}>›</Text>
+        <Pressable style={estilos.botaoMes} onPress={() => mudarMes(1)}>
+          <Text style={estilos.textoBotaoMes}>›</Text>
         </Pressable>
       </View>
 
-      <View style={estilosCalendario.linhaSemana}>
+      <View style={estilos.linhaSemana}>
         {SEMANA.map((letra, i) => (
-          <Text key={i} style={estilosCalendario.diaSemana}>
+          <Text key={i} style={estilos.diaSemana}>
             {letra}
           </Text>
         ))}
       </View>
 
-      <View style={estilosCalendario.grade}>
+      <View style={estilos.grade}>
         {celulas.map((dia, i) => {
           if (dia === null) {
-            return <View key={i} style={estilosCalendario.celula} />;
+            return <View key={i} style={estilos.celula} />;
           }
 
           const chave = chaveDia(ano, numeroMes, dia);
-          const concluido = diasConcluidos.has(chave);
+          const temTreino = diasComTreino.has(chave);
+          const temNota = diasComNota.has(chave);
 
           return (
             <Pressable
               key={i}
-              style={estilosCalendario.celula}
-              disabled={!concluido}
-              onPress={() => setDiaAberto(chave)}
+              style={estilos.celula}
+              onPress={() => abrirDia(chave)}
+              accessibilityRole="button"
             >
               <View
                 style={[
-                  estilosCalendario.dia,
-                  chave === hoje && estilosCalendario.diaHoje,
-                  concluido && estilosCalendario.diaConcluido,
+                  estilos.dia,
+                  chave === hoje && estilos.diaHoje,
+                  temNota && estilos.diaNota,
+                  temTreino && estilos.diaConcluido,
                 ]}
               >
-                <Text style={estilosCalendario.numeroDia}>{dia}</Text>
-                {concluido && <View style={estilosCalendario.marca} />}
+                <Text style={estilos.numeroDia}>{dia}</Text>
+                {(temTreino || temNota) && (
+                  <View style={estilos.marcas}>
+                    {temTreino && <View style={estilos.marca} />}
+                    {temNota && <View style={estilos.marcaNota} />}
+                  </View>
+                )}
               </View>
             </Pressable>
           );
         })}
       </View>
 
-      <Text style={estilosCalendario.tituloLista}>Treinos concluídos</Text>
+      <Text style={estilos.tituloLista}>Registros</Text>
 
       <FlatList
-        style={estilosCalendario.areaLista}
-        contentContainerStyle={estilosCalendario.lista}
-        data={maisRecentesPrimeiro}
-        keyExtractor={(c) => c.id}
+        style={estilos.areaLista}
+        contentContainerStyle={estilos.lista}
+        data={registros}
+        keyExtractor={(r) => `${r.tipo}-${r.id}`}
         renderItem={({ item }) => (
-          <View style={estilosCalendario.itemLista}>
-            <Text style={estilosCalendario.dataItem}>{formatarDia(item.data)}</Text>
-            <Text style={estilosCalendario.nomeItem}>{item.nome}</Text>
+          <View style={[estilos.itemLista, item.tipo === "nota" && estilos.itemNota]}>
+            {item.tipo === "nota" && <Text style={estilos.rotuloNota}>Mensagem</Text>}
+            <Text style={estilos.dataItem}>{formatarDia(item.data)}</Text>
+            <Text style={item.tipo === "nota" ? estilos.textoItemNota : estilos.nomeItem}>
+              {item.texto}
+            </Text>
           </View>
         )}
         ListEmptyComponent={
-          <Text style={estilosCalendario.vazio}>
-            Nenhum treino concluído ainda.
-          </Text>
+          <Text style={estilos.vazio}>Nenhum treino concluído ainda.</Text>
         }
       />
 
@@ -130,26 +217,66 @@ export default function Historico() {
         animationType="fade"
         onRequestClose={() => setDiaAberto(null)}
       >
-        <Pressable
-          style={estilosCalendario.fundoModal}
-          onPress={() => setDiaAberto(null)}
+        <KeyboardAvoidingView
+          style={estilos.fundoModal}
+          behavior={Platform.OS === "ios" ? "padding" : undefined}
         >
-          <Pressable style={estilosCalendario.cartaoModal} onPress={() => {}}>
-            <Text style={estilosCalendario.dataModal}>
+          <Pressable style={estilos.fundoToque} onPress={() => setDiaAberto(null)} />
+          <View style={estilos.cartaoModal}>
+            <Text style={estilos.dataModal}>
               {diaAberto === null ? "" : formatarDia(diaAberto)}
             </Text>
-            {nomesDoDia.map((nome, i) => (
-              <Text key={i} style={estilosCalendario.nomeModal}>
-                {nome}
-              </Text>
-            ))}
+
+            <ScrollView
+              style={estilos.listaDia}
+              contentContainerStyle={estilos.registrosDia}
+              keyboardShouldPersistTaps="handled"
+            >
+              {treinosDoDia.length === 0 && notasDoDia.length === 0 && (
+                <Text style={estilos.semRegistroDia}>Nenhum registro neste dia.</Text>
+              )}
+
+              {treinosDoDia.map((c) => (
+                <View key={c.id} style={estilos.linhaModal}>
+                  <View style={[estilos.pontoModal, estilos.pontoTreino]} />
+                  <Text style={estilos.nomeModal}>{c.nome}</Text>
+                </View>
+              ))}
+
+              {notasDoDia.map((n) => (
+                <View key={n.id} style={estilos.linhaModal}>
+                  <View style={[estilos.pontoModal, estilos.pontoNota]} />
+                  <Text style={estilos.textoNotaModal}>{n.texto}</Text>
+                  <Pressable
+                    style={estilos.botaoExcluirNota}
+                    onPress={() => apagarNota(n.id)}
+                    hitSlop={8}
+                    accessibilityRole="button"
+                    accessibilityLabel="Apagar mensagem"
+                  >
+                    <Text style={estilos.textoExcluirNota}>✕</Text>
+                  </Pressable>
+                </View>
+              ))}
+            </ScrollView>
+
+            <TextInput
+              style={estilos.campoNota}
+              value={rascunho}
+              onChangeText={setRascunho}
+              placeholder="Escreva uma mensagem para este dia"
+              placeholderTextColor={cores.textoSecundario}
+              multiline
+              maxLength={300}
+            />
+            <Botao titulo="Salvar mensagem" onPress={salvarNota} />
             <Botao
               titulo="Fechar"
               variante="secundario"
               onPress={() => setDiaAberto(null)}
             />
-          </Pressable>
-        </Pressable>
+          </View>
+        </KeyboardAvoidingView>
       </Modal>
     </View>
   );

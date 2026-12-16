@@ -22,6 +22,9 @@ export const cores = {
   perigo: "#F0566A",
   perigoClaro: "rgba(240, 86, 106, 0.14)",
   textoSobrePerigo: "#FFFFFF",
+  
+  azul: "#4DA8FF",
+  azulClaro: "rgba(77, 168, 255, 0.18)",
 } as const;
 
 export const espacamentos = {

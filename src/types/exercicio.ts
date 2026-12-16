@@ -2,6 +2,7 @@ export type TipoExercicio = "academia" | "casa" | "cardio";
 
 export type Exercicio = {
   id: string;
+  codigo?: number;
   nome: string;
   descricao: string;
   img: string;
