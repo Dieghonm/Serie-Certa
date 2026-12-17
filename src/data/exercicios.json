@@ -10,7 +10,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "crossover-baixo",
@@ -25,7 +25,7 @@
     "gruposSecundarios": [
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "crucifixo-inclinado",
@@ -41,7 +41,7 @@
       "biceps",
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "crucifixo-reto",
@@ -58,7 +58,7 @@
       "biceps",
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "flexao-joelhos",
@@ -74,7 +74,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "flexao-palmas",
@@ -90,7 +90,7 @@
       "triceps",
       "ombros"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "flexao-aberta",
@@ -106,7 +106,7 @@
       "triceps",
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "flexao-inclinada",
@@ -123,7 +123,7 @@
       "triceps",
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "flexao-de-braco",
@@ -139,7 +139,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "flexao-parede",
@@ -155,7 +155,7 @@
       "triceps",
       "ombros"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "supino-halteres",
@@ -172,7 +172,7 @@
       "triceps",
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "squeeze-press",
@@ -188,7 +188,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "supino-declinado",
@@ -203,7 +203,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "supino-declinado-halteres",
@@ -218,7 +218,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "supino-inclinado-barra",
@@ -234,7 +234,7 @@
       "triceps",
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "supino-inclinado-halteres",
@@ -250,7 +250,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "supino-inclinado-maquina",
@@ -266,7 +266,7 @@
       "triceps",
       "ombros"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "supino-maquina",
@@ -281,7 +281,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "supino-reto-barra",
@@ -296,7 +296,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "supino-smith",
@@ -311,7 +311,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "voador",
@@ -324,7 +324,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "barra-fixa",
@@ -340,7 +340,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "barra-fixa-supinada",
@@ -356,7 +356,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "encolhimento-barra",
@@ -369,7 +369,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "encolhimento-halteres",
@@ -383,7 +383,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "fly-inverso",
@@ -398,7 +398,7 @@
     "gruposSecundarios": [
       "ombros"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "hiperextensao-lombar",
@@ -413,7 +413,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "pulldown",
@@ -426,7 +426,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "pullover-halter",
@@ -442,7 +442,7 @@
     "gruposSecundarios": [
       "peito"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "pullover-polia",
@@ -455,7 +455,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "puxada-elastico",
@@ -470,7 +470,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "puxada-triangulo",
@@ -485,7 +485,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "puxada-frontal",
@@ -500,7 +500,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "puxada-graviton",
@@ -515,7 +515,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "puxada-supinada",
@@ -530,7 +530,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "puxada-unilateral",
@@ -545,7 +545,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-alta",
@@ -561,7 +561,7 @@
       "ombros",
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-baixa",
@@ -576,7 +576,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-cavalinho",
@@ -591,7 +591,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-elastico",
@@ -606,7 +606,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "remada-mochila",
@@ -621,7 +621,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "remada-curvada",
@@ -636,7 +636,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-curvada-halteres",
@@ -651,7 +651,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-curvada-supinada",
@@ -666,7 +666,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-invertida",
@@ -682,7 +682,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-maquina",
@@ -697,7 +697,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "remada-pendlay",
@@ -712,7 +712,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "remada-unilateral",
@@ -728,7 +728,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "remada-unilateral-polia",
@@ -743,7 +743,7 @@
     "gruposSecundarios": [
       "biceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "superman",
@@ -759,7 +759,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "superman-alternado",
@@ -774,7 +774,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "arnold-press",
@@ -790,7 +790,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "crucifixo-inverso",
@@ -806,7 +806,7 @@
     "gruposSecundarios": [
       "costas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "crucifixo-inverso-polia",
@@ -821,7 +821,7 @@
     "gruposSecundarios": [
       "costas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "desenvolvimento-elastico",
@@ -836,7 +836,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "desenvolvimento-halteres",
@@ -852,7 +852,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "desenvolvimento-barra",
@@ -867,7 +867,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "desenvolvimento-maquina",
@@ -882,7 +882,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "desenvolvimento-smith",
@@ -897,7 +897,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "elevacao-y",
@@ -913,7 +913,7 @@
     "gruposSecundarios": [
       "costas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "elevacao-frontal",
@@ -927,7 +927,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-frontal-anilha",
@@ -940,7 +940,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-frontal-polia",
@@ -953,7 +953,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-lateral",
@@ -967,7 +967,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-lateral-elastico",
@@ -980,7 +980,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-lateral-maquina",
@@ -993,7 +993,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-lateral-polia",
@@ -1006,7 +1006,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "face-pull",
@@ -1021,7 +1021,7 @@
     "gruposSecundarios": [
       "costas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "flexao-pike",
@@ -1036,7 +1036,7 @@
     "gruposSecundarios": [
       "triceps"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "pull-apart-elastico",
@@ -1051,7 +1051,7 @@
     "gruposSecundarios": [
       "costas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "pulley-articulado",
@@ -1064,7 +1064,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-alternada",
@@ -1078,7 +1078,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-arrastada",
@@ -1091,7 +1091,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-bayesiana",
@@ -1104,7 +1104,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-elastico",
@@ -1117,7 +1117,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "rosca-concentrada",
@@ -1131,7 +1131,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-direta",
@@ -1144,7 +1144,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-barra-w",
@@ -1157,7 +1157,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-inclinada",
@@ -1170,7 +1170,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-inversa",
@@ -1185,7 +1185,7 @@
     "gruposSecundarios": [
       "antebraco"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-martelo",
@@ -1201,7 +1201,7 @@
     "gruposSecundarios": [
       "antebraco"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-martelo-cruzada",
@@ -1217,7 +1217,7 @@
     "gruposSecundarios": [
       "antebraco"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-corda-polia",
@@ -1232,7 +1232,7 @@
     "gruposSecundarios": [
       "antebraco"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-maquina",
@@ -1245,7 +1245,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "rosca-polia",
@@ -1258,7 +1258,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-polia-dupla",
@@ -1271,7 +1271,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-scott",
@@ -1284,7 +1284,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-scott-halter",
@@ -1297,7 +1297,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-simultanea",
@@ -1310,7 +1310,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-spider",
@@ -1323,7 +1323,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-zottman",
@@ -1339,7 +1339,7 @@
     "gruposSecundarios": [
       "antebraco"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "flexao-diamante",
@@ -1355,7 +1355,7 @@
     "gruposSecundarios": [
       "peito"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "mergulho-maquina",
@@ -1370,7 +1370,7 @@
     "gruposSecundarios": [
       "peito"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "mergulho-paralelas",
@@ -1385,7 +1385,7 @@
     "gruposSecundarios": [
       "peito"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "mergulho-banco",
@@ -1399,7 +1399,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "supino-fechado",
@@ -1414,7 +1414,7 @@
     "gruposSecundarios": [
       "peito"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-coice",
@@ -1428,7 +1428,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-coice-polia",
@@ -1441,7 +1441,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-elastico",
@@ -1454,7 +1454,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "triceps-frances",
@@ -1468,7 +1468,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-frances-mochila",
@@ -1481,7 +1481,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "triceps-frances-polia",
@@ -1494,7 +1494,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-frances-unilateral",
@@ -1508,7 +1508,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-corda",
@@ -1521,7 +1521,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "triceps-maquina",
@@ -1534,7 +1534,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "triceps-pulley",
@@ -1547,7 +1547,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "triceps-pulley-invertido",
@@ -1560,7 +1560,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "triceps-testa",
@@ -1573,7 +1573,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-testa-halteres",
@@ -1587,7 +1587,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-testa-polia",
@@ -1600,7 +1600,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "triceps-unilateral-polia",
@@ -1613,7 +1613,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "caminhada-fazendeiro",
@@ -1630,7 +1630,7 @@
     "gruposSecundarios": [
       "core"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rolo-punho",
@@ -1645,7 +1645,7 @@
     "gruposSecundarios": [
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rosca-punho",
@@ -1658,7 +1658,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "rosca-punho-inversa",
@@ -1671,7 +1671,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "suspensao-barra",
@@ -1688,7 +1688,7 @@
     "gruposSecundarios": [
       "costas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "afundo",
@@ -1704,7 +1704,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "afundo-andando",
@@ -1720,7 +1720,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "afundo-salto",
@@ -1735,7 +1735,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "afundo-lateral",
@@ -1751,7 +1751,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "afundo-reverso",
@@ -1767,7 +1767,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "agachamento-bulgaro",
@@ -1783,7 +1783,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "agachamento-mochila",
@@ -1799,7 +1799,7 @@
       "gluteos",
       "core"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "agachamento-pausa",
@@ -1814,7 +1814,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "agachamento-peso-corpo",
@@ -1829,7 +1829,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "agachamento-frontal",
@@ -1845,7 +1845,7 @@
       "gluteos",
       "core"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "agachamento-goblet",
@@ -1862,7 +1862,7 @@
       "gluteos",
       "core"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "agachamento-hack",
@@ -1877,7 +1877,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "agachamento-parede",
@@ -1894,7 +1894,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "agachamento-livre",
@@ -1910,7 +1910,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "agachamento-smith",
@@ -1925,7 +1925,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "agachamento-pistol-assistido",
@@ -1941,7 +1941,7 @@
       "gluteos",
       "core"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "agachamento-sumo",
@@ -1957,7 +1957,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "agachamento-sumo-peso-corpo",
@@ -1972,7 +1972,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "good-morning",
@@ -1988,7 +1988,7 @@
       "gluteos",
       "costas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "cadeira-abdutora",
@@ -2003,7 +2003,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "cadeira-adutora",
@@ -2016,7 +2016,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "cadeira-extensora",
@@ -2029,7 +2029,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "extensora-unilateral",
@@ -2042,7 +2042,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "cadeira-flexora",
@@ -2055,7 +2055,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "nordic-curl",
@@ -2068,7 +2068,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "flexora-em-pe",
@@ -2081,7 +2081,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "leg-press",
@@ -2096,7 +2096,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "leg-press-horizontal",
@@ -2111,7 +2111,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "levantamento-terra",
@@ -2127,7 +2127,7 @@
       "gluteos",
       "costas"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "levantamento-terra-sumo",
@@ -2143,7 +2143,7 @@
       "gluteos",
       "costas"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "mesa-flexora",
@@ -2156,7 +2156,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "stiff",
@@ -2172,7 +2172,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "stiff-unilateral",
@@ -2188,7 +2188,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "step-up",
@@ -2204,7 +2204,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "abducao-polia",
@@ -2219,7 +2219,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "abducao-quadril-chao",
@@ -2235,7 +2235,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "abducao-pe-elastico",
@@ -2250,7 +2250,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "caminhada-lateral-elastico",
@@ -2266,7 +2266,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "coice-gluteo",
@@ -2282,7 +2282,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "coice-maquina",
@@ -2297,7 +2297,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "coice-polia",
@@ -2312,7 +2312,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "concha",
@@ -2326,7 +2326,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-pelvica",
@@ -2342,7 +2342,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "elevacao-pelvica-mochila",
@@ -2357,7 +2357,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "elevacao-pelvica-unilateral",
@@ -2373,7 +2373,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "hidrante",
@@ -2387,7 +2387,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "hip-thrust-maquina",
@@ -2402,7 +2402,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "ponte-gluteo",
@@ -2418,7 +2418,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "ponte-gluteo-elastico",
@@ -2433,7 +2433,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "ponte-isometrica",
@@ -2449,7 +2449,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "pull-through",
@@ -2464,7 +2464,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "swing-kettlebell",
@@ -2480,7 +2480,7 @@
       "pernas",
       "costas"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "tibial-anterior",
@@ -2493,7 +2493,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "panturrilha-burrinho",
@@ -2506,7 +2506,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "panturrilha-mochila",
@@ -2519,7 +2519,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "panturrilha-em-pe",
@@ -2533,7 +2533,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "panturrilha-leg-press",
@@ -2546,7 +2546,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "panturrilha-smith",
@@ -2559,7 +2559,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "panturrilha-sentado",
@@ -2572,7 +2572,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "panturrilha-unilateral",
@@ -2586,7 +2586,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "abdominal-bicicleta",
@@ -2602,7 +2602,7 @@
     "gruposSecundarios": [
       "obliquos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "abdominal-canivete",
@@ -2616,7 +2616,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "abdominal-roda",
@@ -2630,7 +2630,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "abdominal-completo",
@@ -2643,7 +2643,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "abdominal-crunch",
@@ -2656,7 +2656,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-de-pernas",
@@ -2670,7 +2670,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "crunch-inverso",
@@ -2683,7 +2683,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "abdominal-polia",
@@ -2696,7 +2696,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "abdominal-obliquo",
@@ -2712,7 +2712,7 @@
     "gruposSecundarios": [
       "obliquos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "abdominal-supra",
@@ -2726,7 +2726,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "bird-dog",
@@ -2743,7 +2743,7 @@
       "costas",
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "bear-crawl",
@@ -2760,7 +2760,7 @@
       "ombros",
       "pernas"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "dead-bug",
@@ -2774,7 +2774,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "elevacao-joelhos-barra",
@@ -2787,7 +2787,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "elevacao-pernas-barra",
@@ -2800,7 +2800,7 @@
       "academia"
     ],
     "gruposSecundarios": [],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "escalador",
@@ -2817,7 +2817,7 @@
     "gruposSecundarios": [
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "escalador-cruzado",
@@ -2834,7 +2834,7 @@
       "obliquos",
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "hollow-hold",
@@ -2849,7 +2849,7 @@
     ],
     "emSegundos": true,
     "gruposSecundarios": [],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "lenhador-polia",
@@ -2864,7 +2864,7 @@
     "gruposSecundarios": [
       "obliquos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "pallof-press",
@@ -2879,7 +2879,7 @@
     "gruposSecundarios": [
       "obliquos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "prancha",
@@ -2894,7 +2894,7 @@
     ],
     "emSegundos": true,
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "prancha-alta",
@@ -2910,7 +2910,7 @@
     "gruposSecundarios": [
       "ombros"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "prancha-elevacao-perna",
@@ -2925,7 +2925,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "prancha-toque-ombro",
@@ -2941,7 +2941,7 @@
     "gruposSecundarios": [
       "ombros"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "prancha-lateral",
@@ -2958,7 +2958,7 @@
     "gruposSecundarios": [
       "obliquos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "prancha-reversa",
@@ -2975,7 +2975,7 @@
     "gruposSecundarios": [
       "gluteos"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "rotacao-russa",
@@ -2991,7 +2991,7 @@
     "gruposSecundarios": [
       "obliquos"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "tesoura",
@@ -3006,7 +3006,7 @@
     ],
     "emSegundos": true,
     "gruposSecundarios": [],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "toque-calcanhar",
@@ -3022,7 +3022,7 @@
     "gruposSecundarios": [
       "obliquos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "agachamento-salto",
@@ -3039,7 +3039,7 @@
       "pernas",
       "gluteos"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "air-bike",
@@ -3056,7 +3056,7 @@
       "pernas",
       "ombros"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "bicicleta-ergometrica",
@@ -3072,7 +3072,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "spinning",
@@ -3088,7 +3088,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "boxe-sombra",
@@ -3106,7 +3106,7 @@
       "ombros",
       "core"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "burpee",
@@ -3124,7 +3124,7 @@
       "pernas",
       "core"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "caminhada-rua",
@@ -3140,7 +3140,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "esteira-inclinada",
@@ -3157,7 +3157,7 @@
       "pernas",
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "esteira-caminhada",
@@ -3173,7 +3173,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "ciclismo-rua",
@@ -3189,7 +3189,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "corda-naval",
@@ -3206,7 +3206,7 @@
       "ombros",
       "core"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "corrida-rua",
@@ -3222,7 +3222,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "joelho-alto",
@@ -3240,7 +3240,7 @@
       "pernas",
       "core"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "corrida-estacionaria",
@@ -3257,7 +3257,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "esteira-corrida",
@@ -3273,7 +3273,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "danca-aerobica",
@@ -3288,7 +3288,7 @@
     ],
     "emMinutos": true,
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "eliptico",
@@ -3304,7 +3304,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "escada-agilidade",
@@ -3320,7 +3320,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "hidroginastica",
@@ -3334,7 +3334,7 @@
     ],
     "emMinutos": true,
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "natacao",
@@ -3351,7 +3351,7 @@
       "costas",
       "ombros"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "polichinelo",
@@ -3369,7 +3369,7 @@
       "pernas",
       "ombros"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "pular-corda",
@@ -3386,7 +3386,7 @@
     "gruposSecundarios": [
       "panturrilha"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "skater",
@@ -3404,7 +3404,7 @@
       "pernas",
       "gluteos"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "remo-ergometro",
@@ -3421,7 +3421,7 @@
       "costas",
       "pernas"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "saco-pancada",
@@ -3438,7 +3438,7 @@
       "ombros",
       "core"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "tuck-jump",
@@ -3454,7 +3454,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "box-jump",
@@ -3470,7 +3470,7 @@
       "pernas",
       "gluteos"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
   {
     "id": "simulador-escada",
@@ -3487,7 +3487,7 @@
       "pernas",
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "ski-erg",
@@ -3504,7 +3504,7 @@
       "costas",
       "core"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   },
   {
     "id": "subir-escadas",
@@ -3522,7 +3522,7 @@
       "pernas",
       "gluteos"
     ],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "esteira-tiros",
@@ -3538,7 +3538,7 @@
     "gruposSecundarios": [
       "pernas"
     ],
-    "nivel": "avancado"
+    "dificuldade": "avancado"
   },
     {
     "id": "rotacao-externa-elastico",
@@ -3551,7 +3551,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "rotacao-interna-elastico",
@@ -3564,7 +3564,7 @@
       "casa"
     ],
     "gruposSecundarios": [],
-    "nivel": "iniciante"
+    "dificuldade": "iniciante"
   },
   {
     "id": "face-pull-elastico",
@@ -3579,6 +3579,6 @@
     "gruposSecundarios": [
       "costas"
     ],
-    "nivel": "intermediario"
+    "dificuldade": "intermediario"
   }
 ]

@@ -1,4 +1,5 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import type { Slug } from "react-native-body-highlighter";
 import { criarSeriesIniciais } from "@/data/seriesIniciais";
 import { Conclusao, Nota, Treino } from "@/types/treino";
 import { chaveHoje } from "@/utils/datas";
@@ -58,12 +59,18 @@ export async function listarConclusoes(): Promise<Conclusao[]> {
   return texto === null ? [] : (JSON.parse(texto) as Conclusao[]);
 }
 
-export async function registrarConclusao(nome: string): Promise<void> {
+export async function registrarConclusao(
+  nome: string,
+  musculos: Slug[] = [],
+): Promise<void> {
   const conclusoes = await listarConclusoes();
+  const agora = Date.now();
   const nova: Conclusao = {
-    id: Date.now().toString(),
+    id: agora.toString(),
     data: chaveHoje(),
     nome,
+    musculos,
+    momento: agora,
   };
   await AsyncStorage.setItem(
     CHAVE_CONCLUSOES,

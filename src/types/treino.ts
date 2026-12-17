@@ -25,6 +25,7 @@ export type Conclusao = {
   nome: string;
   musculos?: Slug[];
   momento?: number;
+  
 };
 
 export type Nota = {

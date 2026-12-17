@@ -7,6 +7,7 @@ import { CartaoExercicio } from "@/components/CartaoExercicio";
 import { Celebracao } from "@/components/Celebracao";
 import { Cronometro } from "@/components/cronometro";
 import { EditarExercicio } from "@/components/EditarExercicio";
+import { concluirTreinoComXp } from "@/gamificacao/progresso";
 import {
   atualizarTreino,
   buscarTreino,
@@ -55,6 +56,8 @@ export default function DetalheSerie() {
   const [concluidos, setConcluidos] = useState<string[]>([]);
   const [celebracao, setCelebracao] = useState<string | null>(null);
   const estilosSerie = useEstilosSerie();
+  const [textoXp, setTextoXp] = useState("");
+
 
   useFocusEffect(
     useCallback(() => {
@@ -92,7 +95,10 @@ export default function DetalheSerie() {
 
   async function concluir() {
     if (treino === undefined || celebracao !== null) return;
-    await registrarConclusao(treino.nome);
+    const { ganho } = await concluirTreinoComXp(treino.nome, concluidos);
+    setTextoXp(
+      ganho.jaTreinouHoje ? "XP do dia já contabilizado" : `+${ganho.total} XP`
+    );
     setCelebracao(FRASES[Math.floor(Math.random() * FRASES.length)]);
   }
 
@@ -249,7 +255,12 @@ export default function DetalheSerie() {
         />
       )}
 
-      {celebracao !== null && <Celebracao frase={celebracao} subtitulo={nome} />}
+      {celebracao !== null && (
+        <Celebracao
+          frase={celebracao}
+          subtitulo={textoXp === "" ? nome : `${nome} · ${textoXp}`}
+        />
+      )}
     </View>
   );
 }
