@@ -9,21 +9,23 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "crossover-baixo",
     "codigo": 2,
     "nome": "Crossover na polia baixa",
     "descricao": "Em pé entre as polias baixas, leve as mãos em arco de baixo para cima até a altura do queixo, apertando a parte alta do peito.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXNy8kwwwrvTYaf7zvPDaLsPS3cHokaDWR_UqElqyp&s",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "crucifixo-inclinado",
@@ -38,7 +40,8 @@
     "gruposSecundarios": [
       "biceps",
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "crucifixo-reto",
@@ -54,14 +57,15 @@
     "gruposSecundarios": [
       "biceps",
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "flexao-joelhos",
     "codigo": 5,
     "nome": "Flexão com apoio nos joelhos",
     "descricao": "Com os joelhos apoiados no chão e o corpo alinhado do quadril à cabeça, desça o peito e empurre de volta.",
-    "img": "",
+    "img": "https://i0.wp.com/meutreinador.com/wp-content/uploads/2023/12/61_Flexao-de-braco-opcao-com-joelhos-apoiados.gif?fit=1080%2C1080&ssl=1",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia",
@@ -69,14 +73,15 @@
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "flexao-palmas",
     "codigo": 6,
     "nome": "Flexão com palmas",
     "descricao": "Desça em uma flexão e empurre com força para tirar as mãos do chão e bater palmas, aterrissando com os cotovelos flexionados.",
-    "img": "",
+    "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/8573055-dynamic-clap-push-ups-exercise-push-ups-variation-flat-vector-illustration-isolated-on-white-background-workout-character-vetor.jpg",
     "grupoPrincipal": "peito",
     "tipos": [
       "casa"
@@ -84,14 +89,15 @@
     "gruposSecundarios": [
       "triceps",
       "ombros"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "flexao-aberta",
     "codigo": 7,
     "nome": "Flexão com pegada aberta",
     "descricao": "Em posição de flexão com as mãos mais afastadas que os ombros, desça o peito até quase tocar o chão e empurre de volta.",
-    "img": "",
+    "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2021/12/flexao-pegada-aberta.png",
     "grupoPrincipal": "peito",
     "tipos": [
       "casa"
@@ -99,14 +105,15 @@
     "gruposSecundarios": [
       "triceps",
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "flexao-inclinada",
     "codigo": 8,
     "nome": "Flexão com pés elevados",
     "descricao": "Com os pés apoiados em um banco, desça o peito até quase tocar o chão e empurre de volta com o corpo alinhado.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTZ9cO1mE56lKnyj8fZKJwCyfTg-Amyv2EDs8l7uAPh8cyGBVvgkQYQldE&s=10",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia",
@@ -115,7 +122,8 @@
     "gruposSecundarios": [
       "triceps",
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "flexao-de-braco",
@@ -130,14 +138,15 @@
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "flexao-parede",
     "codigo": 10,
     "nome": "Flexão na parede",
     "descricao": "De frente para a parede, com as mãos apoiadas na altura dos ombros, flexione os cotovelos aproximando o peito e empurre de volta.",
-    "img": "",
+    "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/5178321-mulher-fazendo-flexoes-de-parede-de-pe-press-up-exercicio-plano-ilustracao-isolado-em-fundo-branco-treino-conjunto-de-caracteres-vetor.jpg",
     "grupoPrincipal": "peito",
     "tipos": [
       "casa"
@@ -145,7 +154,8 @@
     "gruposSecundarios": [
       "triceps",
       "ombros"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "supino-halteres",
@@ -161,14 +171,15 @@
     "gruposSecundarios": [
       "triceps",
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "squeeze-press",
     "codigo": 12,
     "nome": "Supino com halteres pegada neutra",
     "descricao": "Deitado, com os halteres juntos acima do peito, empurre para cima mantendo-os encostados um no outro durante todo o movimento.",
-    "img": "",
+    "img": "https://burnfit.io/en/wp-content/uploads/sites/3/2026/01/DB_SQUEEZE_PRESS.gif",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia",
@@ -176,7 +187,8 @@
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "supino-declinado",
@@ -190,28 +202,30 @@
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "supino-declinado-halteres",
     "codigo": 14,
     "nome": "Supino declinado com halteres",
     "descricao": "No banco declinado, empurre os halteres para cima e desça até a parte baixa do peito com controle.",
-    "img": "",
+    "img": "https://static.wixstatic.com/media/2edbed_d6d73dcf9b034e2db954b5bc4f294925~mv2.png/v1/fill/w_308,h_308,al_c,q_85,enc_avif,quality_auto/2edbed_d6d73dcf9b034e2db954b5bc4f294925~mv2.png",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "supino-inclinado-barra",
     "codigo": 15,
     "nome": "Supino inclinado com barra",
     "descricao": "No banco inclinado, desça a barra até a parte alta do peito e empurre para cima estendendo os braços.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNifR9yoIf-fd9npY7oLvp0UdJB_TrsEw1NdDbfZLVaq6BXb7BX1CBq6M&s=10",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia"
@@ -219,7 +233,8 @@
     "gruposSecundarios": [
       "triceps",
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "supino-inclinado-halteres",
@@ -234,14 +249,15 @@
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "supino-inclinado-maquina",
     "codigo": 17,
     "nome": "Supino inclinado na máquina",
     "descricao": "Sentado na máquina inclinada, empurre as manoplas para cima e à frente e retorne controlando a volta.",
-    "img": "",
+    "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/07/lever-incline-chest-press.gif",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia"
@@ -249,21 +265,23 @@
     "gruposSecundarios": [
       "triceps",
       "ombros"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "supino-maquina",
     "codigo": 18,
     "nome": "Supino na máquina",
     "descricao": "Sentado com as costas apoiadas, empurre as manoplas à frente estendendo os braços e retorne devagar.",
-    "img": "",
+    "img": "https://befit.nyc3.cdn.digitaloceanspaces.com/uploads/thumbnail_05771201_Lever_Chest_Press_Chest_FIX_5fb7719fed.png",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "supino-reto-barra",
@@ -277,21 +295,23 @@
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "supino-smith",
     "codigo": 20,
     "nome": "Supino reto no Smith",
     "descricao": "Deitado sob a barra do Smith, desça até o meio do peito e empurre para cima estendendo os braços.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaez27ch2NYrwG9n2MWkh_9-ApIKLkwFMfQ-qp3A8h1M7c-HW8D9M1Pgw&s=10",
     "grupoPrincipal": "peito",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "voador",
@@ -303,7 +323,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "barra-fixa",
@@ -318,7 +339,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "barra-fixa-supinada",
@@ -333,7 +355,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "encolhimento-barra",
@@ -345,7 +368,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "encolhimento-halteres",
@@ -358,7 +382,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "fly-inverso",
@@ -372,7 +397,8 @@
     ],
     "gruposSecundarios": [
       "ombros"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "hiperextensao-lombar",
@@ -386,7 +412,8 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "pulldown",
@@ -398,7 +425,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "pullover-halter",
@@ -413,7 +441,8 @@
     ],
     "gruposSecundarios": [
       "peito"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "pullover-polia",
@@ -425,21 +454,23 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "puxada-elastico",
     "codigo": 31,
     "nome": "Puxada com elástico",
     "descricao": "Com o elástico preso no alto, ajoelhado ou em pé, puxe as pontas até a altura do peito levando os cotovelos para baixo.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy1dEq8qI0JjfKJI6fyggygKJF6owKkLf5r6JRo-NVwD4upnzzCnrPWsc&s=10",
     "grupoPrincipal": "costas",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "puxada-triangulo",
@@ -453,7 +484,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "puxada-frontal",
@@ -467,7 +499,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "puxada-graviton",
@@ -481,7 +514,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "puxada-supinada",
@@ -495,7 +529,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "puxada-unilateral",
@@ -509,7 +544,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-alta",
@@ -524,7 +560,8 @@
     "gruposSecundarios": [
       "ombros",
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-baixa",
@@ -538,7 +575,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-cavalinho",
@@ -552,21 +590,23 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-elastico",
     "codigo": 40,
     "nome": "Remada com elástico",
     "descricao": "Sentado com as pernas estendidas e o elástico nos pés, puxe as pontas em direção ao abdômen aproximando as escápulas.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1x7Wqaccerk0cxa7fio2cYZxAkaqoXAWp-RyOJQrDHiDNJz8EsfLHIXeV&s=10",
     "grupoPrincipal": "costas",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "remada-mochila",
@@ -580,7 +620,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "remada-curvada",
@@ -594,21 +635,23 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-curvada-halteres",
     "codigo": 43,
     "nome": "Remada curvada com halteres",
     "descricao": "Com o tronco inclinado e as costas retas, puxe os halteres em direção ao quadril aproximando as escápulas e desça devagar.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3dgsDWcw8pOtsDC1FStNrFAKvt7K9tB80ZQXoz_40B6qm1lDSUOeYFVOS&s=10",
     "grupoPrincipal": "costas",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-curvada-supinada",
@@ -622,7 +665,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-invertida",
@@ -637,7 +681,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-maquina",
@@ -651,7 +696,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "remada-pendlay",
@@ -665,7 +711,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "remada-unilateral",
@@ -680,7 +727,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "remada-unilateral-polia",
@@ -694,7 +742,8 @@
     ],
     "gruposSecundarios": [
       "biceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "superman",
@@ -709,21 +758,23 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "superman-alternado",
     "codigo": 51,
     "nome": "Superman alternado",
     "descricao": "Deitado de bruços, eleve o braço de um lado e a perna do lado oposto ao mesmo tempo, volte e alterne.",
-    "img": "",
+    "img": "https://thumbs.dreamstime.com/b/mulher-fazer-exerc%C3%ADcio-superman-alternado-ilustra%C3%A7%C3%A3o-plana-do-vetor-de-isolada-em-fundo-branco-217091931.jpg",
     "grupoPrincipal": "costas",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "arnold-press",
@@ -738,7 +789,8 @@
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "crucifixo-inverso",
@@ -753,35 +805,38 @@
     ],
     "gruposSecundarios": [
       "costas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "crucifixo-inverso-polia",
     "codigo": 54,
     "nome": "Crucifixo inverso na polia",
     "descricao": "Em pé entre as polias altas, com os cabos cruzados, abra os braços para trás até a altura dos ombros.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaF0z42EedciSySlc4yK4p8uWmpS6DrDWvr2WXpCrPttCvxmQQd_eWojBj&s=10",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "costas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "desenvolvimento-elastico",
     "codigo": 55,
     "nome": "Desenvolvimento com elástico",
     "descricao": "Pise no elástico e, com as mãos na altura dos ombros, empurre as pontas para cima estendendo os braços e retorne devagar.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/band-overhead-press.jpg",
     "grupoPrincipal": "ombros",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "desenvolvimento-halteres",
@@ -796,56 +851,60 @@
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "desenvolvimento-barra",
     "codigo": 57,
     "nome": "Desenvolvimento militar com barra",
     "descricao": "Em pé ou sentado com a barra na altura dos ombros, empurre para cima até estender os braços e desça com controle.",
-    "img": "",
+    "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2020/10/barbell-military-press-2.jpg",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "desenvolvimento-maquina",
     "codigo": 58,
     "nome": "Desenvolvimento na máquina",
     "descricao": "Sentado com as costas apoiadas, empurre as manoplas para cima estendendo os braços e retorne devagar.",
-    "img": "",
+    "img": "https://s3.amazonaws.com/prod.skimble/assets/2958384/image_iphone.jpg",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "desenvolvimento-smith",
     "codigo": 59,
     "nome": "Desenvolvimento no Smith",
     "descricao": "Sentado sob a barra do Smith, desça a barra até a altura do queixo e empurre para cima estendendo os braços.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/smith-machine-overhead-press.jpg",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "elevacao-y",
     "codigo": 60,
     "nome": "Elevação em Y",
     "descricao": "Com o peito apoiado no banco inclinado, eleve os braços com halteres formando um Y acima da cabeça e desça devagar.",
-    "img": "",
+    "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2018/03/elevacao-em-y-com-halteres-banco-inclinado.gif",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia",
@@ -853,7 +912,8 @@
     ],
     "gruposSecundarios": [
       "costas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "elevacao-frontal",
@@ -866,31 +926,34 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-frontal-anilha",
     "codigo": 62,
     "nome": "Elevação frontal com anilha",
     "descricao": "Em pé segurando uma anilha com as duas mãos, eleve-a à frente até a altura dos olhos e desça devagar.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/plate-front-raise.jpg",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-frontal-polia",
     "codigo": 63,
     "nome": "Elevação frontal na polia",
     "descricao": "De costas para a polia baixa, eleve o braço à frente até a altura do ombro e desça devagar.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkDQn-YzbTE8bueuQn5LnJe6fzG8XWxdOozo_6P2rzAigFBQHeD4aNeKY&s=10",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-lateral",
@@ -903,85 +966,92 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-lateral-elastico",
     "codigo": 65,
     "nome": "Elevação lateral com elástico",
     "descricao": "Pise no elástico e, segurando as pontas, eleve os braços lateralmente até a altura dos ombros e desça devagar.",
-    "img": "",
+    "img": "https://i0.wp.com/meutreinador.com/wp-content/uploads/2023/11/135_Elevacao-lateral-com-elastico.jpg?fit=464%2C392&ssl=1",
     "grupoPrincipal": "ombros",
     "tipos": [
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-lateral-maquina",
     "codigo": 66,
     "nome": "Elevação lateral na máquina",
     "descricao": "Sentado na máquina, eleve os braços lateralmente até a altura dos ombros e retorne com controle.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/machine-lateral-raise.jpg",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-lateral-polia",
     "codigo": 67,
     "nome": "Elevação lateral na polia",
     "descricao": "Ao lado da polia baixa, eleve o braço lateralmente até a altura do ombro e desça devagar.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRGbr7383AyVKVvBMAdM_n3o5dXVid8ecyP4vBsUNqpZTGXqQLPAAy-KE&s=10",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "face-pull",
     "codigo": 68,
     "nome": "Face pull",
     "descricao": "Na polia alta com a corda, puxe em direção ao rosto abrindo os cotovelos para os lados e apertando as escápulas.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/face-pulls.jpg",
     "grupoPrincipal": "ombros",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "costas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "flexao-pike",
     "codigo": 69,
     "nome": "Flexão pike",
     "descricao": "Com o quadril elevado formando um V invertido, flexione os cotovelos levando a cabeça em direção ao chão e empurre de volta.",
-    "img": "",
+    "img": "https://static.strengthlevel.com/images/exercises/pike-push-up/pike-push-up-800.jpg",
     "grupoPrincipal": "ombros",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "triceps"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "pull-apart-elastico",
     "codigo": 70,
     "nome": "Pull-apart com elástico",
     "descricao": "Segure o elástico à frente do peito com os braços estendidos e abra os braços para os lados apertando as escápulas.",
-    "img": "",
+    "img": "https://fitwill.app/api/image/1503?w=1024&h=576",
     "grupoPrincipal": "ombros",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "costas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "pulley-articulado",
@@ -993,7 +1063,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-alternada",
@@ -1006,7 +1077,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-arrastada",
@@ -1018,7 +1090,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-bayesiana",
@@ -1030,19 +1103,21 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-elastico",
     "codigo": 75,
     "nome": "Rosca com elástico",
     "descricao": "Pise no elástico e, segurando as pontas, flexione os cotovelos até a altura dos ombros e desça com controle.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/band-biceps-curl.jpg",
     "grupoPrincipal": "biceps",
     "tipos": [
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "rosca-concentrada",
@@ -1055,7 +1130,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-direta",
@@ -1067,7 +1143,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-barra-w",
@@ -1079,7 +1156,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-inclinada",
@@ -1091,7 +1169,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-inversa",
@@ -1105,7 +1184,8 @@
     ],
     "gruposSecundarios": [
       "antebraco"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-martelo",
@@ -1120,7 +1200,8 @@
     ],
     "gruposSecundarios": [
       "antebraco"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-martelo-cruzada",
@@ -1135,7 +1216,8 @@
     ],
     "gruposSecundarios": [
       "antebraco"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-corda-polia",
@@ -1149,7 +1231,8 @@
     ],
     "gruposSecundarios": [
       "antebraco"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-maquina",
@@ -1161,7 +1244,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "rosca-polia",
@@ -1173,7 +1257,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-polia-dupla",
@@ -1185,7 +1270,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-scott",
@@ -1197,7 +1283,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-scott-halter",
@@ -1209,19 +1296,21 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-simultanea",
     "codigo": 89,
     "nome": "Rosca simultânea com halteres",
     "descricao": "Em pé com um halter em cada mão, flexione os dois cotovelos ao mesmo tempo até a altura dos ombros e desça com controle.",
-    "img": "",
+    "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2019/05/rosca-simultanea-com-halteres-em-pe.gif",
     "grupoPrincipal": "biceps",
     "tipos": [
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-spider",
@@ -1233,7 +1322,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-zottman",
@@ -1248,7 +1338,8 @@
     ],
     "gruposSecundarios": [
       "antebraco"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "flexao-diamante",
@@ -1263,7 +1354,8 @@
     ],
     "gruposSecundarios": [
       "peito"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "mergulho-maquina",
@@ -1277,7 +1369,8 @@
     ],
     "gruposSecundarios": [
       "peito"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "mergulho-paralelas",
@@ -1291,7 +1384,8 @@
     ],
     "gruposSecundarios": [
       "peito"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "mergulho-banco",
@@ -1304,7 +1398,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "supino-fechado",
@@ -1318,7 +1413,8 @@
     ],
     "gruposSecundarios": [
       "peito"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-coice",
@@ -1331,7 +1427,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-coice-polia",
@@ -1343,19 +1440,21 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-elastico",
     "codigo": 99,
     "nome": "Tríceps com elástico",
     "descricao": "Com o elástico preso no alto e os cotovelos junto ao corpo, estenda os braços para baixo e retorne devagar.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/band-triceps-pushdown.jpg",
     "grupoPrincipal": "triceps",
     "tipos": [
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "triceps-frances",
@@ -1368,7 +1467,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-frances-mochila",
@@ -1380,7 +1480,8 @@
     "tipos": [
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "triceps-frances-polia",
@@ -1392,7 +1493,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-frances-unilateral",
@@ -1405,7 +1507,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-corda",
@@ -1417,7 +1520,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "triceps-maquina",
@@ -1429,7 +1533,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "triceps-pulley",
@@ -1441,7 +1546,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "triceps-pulley-invertido",
@@ -1453,7 +1559,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "triceps-testa",
@@ -1465,7 +1572,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-testa-halteres",
@@ -1478,7 +1586,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-testa-polia",
@@ -1490,7 +1599,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "triceps-unilateral-polia",
@@ -1502,7 +1612,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "caminhada-fazendeiro",
@@ -1518,7 +1629,8 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "core"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "rolo-punho",
@@ -1532,7 +1644,8 @@
     ],
     "gruposSecundarios": [
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "rosca-punho",
@@ -1544,7 +1657,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "rosca-punho-inversa",
@@ -1556,7 +1670,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "suspensao-barra",
@@ -1572,7 +1687,8 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "costas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "afundo",
@@ -1587,14 +1703,15 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "afundo-andando",
     "codigo": 118,
     "nome": "Afundo caminhando",
     "descricao": "Dê um passo longo à frente, desça até o joelho de trás quase tocar o chão e avance com a outra perna, alternando.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2E2NmyxQ49qj3CIMceRNvw-yAw2NNHcgfXQF7aPG2uERYoOq1u-Oa4jOm&s=10",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia",
@@ -1602,28 +1719,30 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "afundo-salto",
     "codigo": 119,
     "nome": "Afundo com salto",
     "descricao": "Em posição de afundo, salte trocando as pernas no ar e aterrisse já flexionando os joelhos, de forma controlada.",
-    "img": "",
+    "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2024/10/lunge-with-jump.gif",
     "grupoPrincipal": "pernas",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "afundo-lateral",
     "codigo": 120,
     "nome": "Afundo lateral",
     "descricao": "Dê um passo para o lado e flexione o joelho dessa perna mantendo a outra estendida, depois volte ao centro.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6BaaWvGahmOtTBkiLuCToBrYg6u43aQ5JzGsavRDP2MHx6QnuWFPMwEFy&s=10",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia",
@@ -1631,14 +1750,15 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "afundo-reverso",
     "codigo": 121,
     "nome": "Afundo reverso",
     "descricao": "Dê um passo para trás e desça flexionando os dois joelhos, depois volte à posição inicial.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/reverse-lunges-dumbbell.jpg",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia",
@@ -1646,7 +1766,8 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "agachamento-bulgaro",
@@ -1661,7 +1782,8 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "agachamento-mochila",
@@ -1676,42 +1798,45 @@
     "gruposSecundarios": [
       "gluteos",
       "core"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "agachamento-pausa",
     "codigo": 124,
     "nome": "Agachamento com pausa",
     "descricao": "Desça em um agachamento, mantenha a posição mais baixa por 2 a 3 segundos e suba com controle.",
-    "img": "",
+    "img": "https://static.wixstatic.com/media/79fb38_08aaf3b2e83f4cbea47888beae2ddfef~mv2.png/v1/fill/w_980,h_980,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/79fb38_08aaf3b2e83f4cbea47888beae2ddfef~mv2.png",
     "grupoPrincipal": "pernas",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "agachamento-peso-corpo",
     "codigo": 125,
     "nome": "Agachamento com peso do corpo",
     "descricao": "Com os pés na largura dos ombros, desça flexionando joelhos e quadril como se fosse sentar e suba empurrando o chão.",
-    "img": "",
+    "img": "https://static.wixstatic.com/media/79fb38_08aaf3b2e83f4cbea47888beae2ddfef~mv2.png/v1/fill/w_980,h_980,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/79fb38_08aaf3b2e83f4cbea47888beae2ddfef~mv2.png",
     "grupoPrincipal": "pernas",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "agachamento-frontal",
     "codigo": 126,
     "nome": "Agachamento frontal",
     "descricao": "Com a barra apoiada na frente dos ombros e o tronco ereto, desça flexionando joelhos e quadril e suba.",
-    "img": "",
+    "img": "https://meutreinador.com/wp-content/uploads/2025/08/Agachamento-Frontal-com-Halter.gif",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
@@ -1719,14 +1844,15 @@
     "gruposSecundarios": [
       "gluteos",
       "core"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "agachamento-goblet",
     "codigo": 127,
     "nome": "Agachamento goblet",
     "descricao": "Segurando um halter junto ao peito, desça flexionando joelhos e quadril com o tronco ereto e suba.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT38fJPjOjOgZImvPclMyEDJrmcuhQmpBhVk3ebONi0t9mKYiE9RqdUK1Hn&s=10",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia",
@@ -1735,28 +1861,30 @@
     "gruposSecundarios": [
       "gluteos",
       "core"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "agachamento-hack",
     "codigo": 128,
     "nome": "Agachamento hack",
     "descricao": "Apoiado na máquina hack, desça flexionando os joelhos até as coxas ficarem paralelas ao apoio e empurre de volta.",
-    "img": "",
+    "img": "https://static.strengthlevel.com/images/exercises/hack-squat/hack-squat-800.jpg",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "agachamento-parede",
     "codigo": 129,
     "nome": "Agachamento isométrico na parede",
     "descricao": "Com as costas apoiadas na parede, desça até as coxas ficarem paralelas ao chão e mantenha a posição pelo tempo definido.",
-    "img": "",
+    "img": "https://i0.wp.com/meutreinador.com/wp-content/uploads/2025/08/Agachamento-na-Parede-com-Calcanhares-Elevados.gif?ssl=1",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia",
@@ -1765,7 +1893,8 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "agachamento-livre",
@@ -1780,28 +1909,30 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "agachamento-smith",
     "codigo": 131,
     "nome": "Agachamento no Smith",
     "descricao": "Com a barra do Smith apoiada nas costas e os pés levemente à frente, desça flexionando joelhos e quadril e suba.",
-    "img": "",
+    "img": "https://videos.eresfitness.com/thumbnails/07501205-Smith-Chair-Squat_Thighs-flat_0.webp",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "agachamento-pistol-assistido",
     "codigo": 132,
     "nome": "Agachamento pistol assistido",
     "descricao": "Em uma perna só, com a outra estendida à frente, desça segurando em um apoio para ajudar e suba com controle.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/pistol-squat.jpg",
     "grupoPrincipal": "pernas",
     "tipos": [
       "casa"
@@ -1809,7 +1940,8 @@
     "gruposSecundarios": [
       "gluteos",
       "core"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "agachamento-sumo",
@@ -1824,28 +1956,30 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "agachamento-sumo-peso-corpo",
     "codigo": 134,
     "nome": "Agachamento sumô com peso do corpo",
     "descricao": "Com os pés bem afastados e as pontas voltadas para fora, desça flexionando joelhos e quadril e suba contraindo os glúteos.",
-    "img": "",
+    "img": "https://st5.depositphotos.com/80218270/67049/v/1600/depositphotos_670497940-stock-illustration-woman-doing-bodyweight-sumo-wide.jpg",
     "grupoPrincipal": "pernas",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "good-morning",
     "codigo": 135,
     "nome": "Bom dia (good morning)",
     "descricao": "Com a barra apoiada nas costas, incline o tronco à frente com as costas retas e os joelhos levemente flexionados, e volte contraindo posteriores e lombar.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRul1xjgDq8LHrZOSDBuAo9AkGfFnn0y4BmlXO9MUrbKh5jZvB0Lf0uDPM&s=10",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
@@ -1853,7 +1987,8 @@
     "gruposSecundarios": [
       "gluteos",
       "costas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "cadeira-abdutora",
@@ -1867,7 +2002,8 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "cadeira-adutora",
@@ -1879,7 +2015,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "cadeira-extensora",
@@ -1891,19 +2028,21 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "extensora-unilateral",
     "codigo": 139,
     "nome": "Cadeira extensora unilateral",
     "descricao": "Sentado na máquina, estenda um joelho de cada vez elevando a carga e desça devagar.",
-    "img": "",
+    "img": "https://treinomestre.com.br/wp-content/uploads/2016/08/cadeira-extensora-cp.jpg",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "cadeira-flexora",
@@ -1915,31 +2054,34 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "nordic-curl",
     "codigo": 141,
     "nome": "Flexão nórdica",
     "descricao": "De joelhos com os calcanhares presos, incline o corpo à frente descendo o mais lentamente possível e retorne.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkczk3dS6uzY1zXY9DBw9MH_F3BU5Cw9bXDMvYMy58Aahtj0lZsQdRdtid&s=10",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "avancado"
   },
   {
     "id": "flexora-em-pe",
     "codigo": 142,
     "nome": "Flexora em pé",
     "descricao": "Em pé na máquina, flexione um joelho levando o calcanhar em direção ao glúteo e retorne devagar.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfWdmtGLR6JzjfiYJHZmqpxf5CobOh6dvMyFs2pzYdCw&s=10",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "leg-press",
@@ -1953,21 +2095,23 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "leg-press-horizontal",
     "codigo": 144,
     "nome": "Leg press horizontal",
     "descricao": "Sentado na máquina horizontal, empurre a plataforma estendendo as pernas e retorne controlando.",
-    "img": "",
+    "img": "https://treinomestre.com.br/wp-content/uploads/2021/12/leg-press-horizontal-para-que-serve-como-fazer.jpg",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "levantamento-terra",
@@ -1982,14 +2126,15 @@
     "gruposSecundarios": [
       "gluteos",
       "costas"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "levantamento-terra-sumo",
     "codigo": 146,
     "nome": "Levantamento terra sumô",
     "descricao": "Com os pés bem afastados e a pegada entre as pernas, estenda quadril e joelhos para ficar em pé e desça controlando.",
-    "img": "",
+    "img": "https://i0.wp.com/meutreinador.com/wp-content/uploads/2025/04/19_Levantamento-Terra-Sumo.png?ssl=1",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia"
@@ -1997,7 +2142,8 @@
     "gruposSecundarios": [
       "gluteos",
       "costas"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "mesa-flexora",
@@ -2009,7 +2155,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "stiff",
@@ -2024,14 +2171,15 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "stiff-unilateral",
     "codigo": 149,
     "nome": "Stiff unilateral",
     "descricao": "Em pé sobre uma perna com halter na mão, incline o tronco à frente levando a outra perna para trás e volte.",
-    "img": "",
+    "img": "https://img.drogaraia.com.br/uploads/2024/04/stiff-unilateral-1.jpg",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia",
@@ -2039,14 +2187,15 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "step-up",
     "codigo": 150,
     "nome": "Subida no banco (step-up)",
     "descricao": "De frente para um banco, suba com uma perna estendendo quadril e joelho e desça com controle.",
-    "img": "",
+    "img": "https://i0.wp.com/meutreinador.com/wp-content/uploads/2023/12/66_Step-up-com-halteres.gif?fit=720%2C720&ssl=1",
     "grupoPrincipal": "pernas",
     "tipos": [
       "academia",
@@ -2054,7 +2203,8 @@
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "abducao-polia",
@@ -2068,7 +2218,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "abducao-quadril-chao",
@@ -2083,21 +2234,23 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "abducao-pe-elastico",
     "codigo": 153,
     "nome": "Abdução em pé com elástico",
     "descricao": "Em pé com um elástico acima dos tornozelos, leve uma perna lateralmente para fora sem inclinar o tronco e retorne devagar.",
-    "img": "",
+    "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/6417735-mulher-fazendo-treino-de-bunda-ou-gluteos-com-faixas-de-resistencia-perna-lado-abducao-conceito-lateral-perna-levanta-ilustracao-plana-isolada-em-fundo-branco-vetor.jpg",
     "grupoPrincipal": "gluteos",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "caminhada-lateral-elastico",
@@ -2112,7 +2265,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "coice-gluteo",
@@ -2127,7 +2281,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "coice-maquina",
@@ -2141,7 +2296,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "coice-polia",
@@ -2155,7 +2311,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "concha",
@@ -2168,7 +2325,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-pelvica",
@@ -2183,7 +2341,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "elevacao-pelvica-mochila",
@@ -2197,7 +2356,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "elevacao-pelvica-unilateral",
@@ -2212,7 +2372,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "hidrante",
@@ -2225,7 +2386,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "hip-thrust-maquina",
@@ -2239,7 +2401,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "ponte-gluteo",
@@ -2254,28 +2417,30 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "ponte-gluteo-elastico",
     "codigo": 165,
     "nome": "Ponte de glúteo com elástico",
     "descricao": "Deitado com um elástico acima dos joelhos, eleve o quadril empurrando os joelhos para fora e contraindo os glúteos no topo.",
-    "img": "",
+    "img": "https://img.magnific.com/vetores-premium/mulher-fazendo-ponte-de-gluteos-com-mini-faixa-de-resistencia-para-elevacao-e-abducao-de-quadril-em-treino-domestico_477760-330.jpg",
     "grupoPrincipal": "gluteos",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "ponte-isometrica",
     "codigo": 166,
     "nome": "Ponte de glúteo isométrica",
     "descricao": "Deitado com os joelhos flexionados, eleve o quadril e mantenha a posição contraindo os glúteos pelo tempo definido.",
-    "img": "",
+    "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2020/11/ponte-para-gluteos-1.gif",
     "grupoPrincipal": "gluteos",
     "tipos": [
       "casa"
@@ -2283,7 +2448,8 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "pull-through",
@@ -2297,7 +2463,8 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "swing-kettlebell",
@@ -2312,7 +2479,8 @@
     "gruposSecundarios": [
       "pernas",
       "costas"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "tibial-anterior",
@@ -2324,7 +2492,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "panturrilha-burrinho",
@@ -2336,7 +2505,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "panturrilha-mochila",
@@ -2348,7 +2518,8 @@
     "tipos": [
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "panturrilha-em-pe",
@@ -2361,7 +2532,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "panturrilha-leg-press",
@@ -2373,7 +2545,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "panturrilha-smith",
@@ -2385,7 +2558,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "panturrilha-sentado",
@@ -2397,7 +2571,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "panturrilha-unilateral",
@@ -2410,7 +2585,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "abdominal-bicicleta",
@@ -2425,7 +2601,8 @@
     ],
     "gruposSecundarios": [
       "obliquos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "abdominal-canivete",
@@ -2438,7 +2615,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "avancado"
   },
   {
     "id": "abdominal-roda",
@@ -2451,19 +2629,21 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "avancado"
   },
   {
     "id": "abdominal-completo",
     "codigo": 180,
     "nome": "Abdominal completo (sit-up)",
     "descricao": "Deitado com os joelhos flexionados, suba o tronco inteiro até a posição sentada contraindo o abdômen e desça devagar.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLmRv2IntnoMjgC460Iiat3axHRJBgwvVZlIn_Q0chVUf80G1Bpww_LyZe&s=10",
     "grupoPrincipal": "core",
     "tipos": [
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "abdominal-crunch",
@@ -2475,7 +2655,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-de-pernas",
@@ -2488,19 +2669,21 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "crunch-inverso",
     "codigo": 183,
     "nome": "Abdominal inverso (crunch inverso)",
     "descricao": "Deitado com os joelhos flexionados, eleve o quadril do chão trazendo os joelhos em direção ao peito e desça devagar.",
-    "img": "",
+    "img": "https://www.repcountapp.com/images/exercises/reverse-crunch.jpg",
     "grupoPrincipal": "core",
     "tipos": [
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "abdominal-polia",
@@ -2512,7 +2695,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "abdominal-obliquo",
@@ -2527,7 +2711,8 @@
     ],
     "gruposSecundarios": [
       "obliquos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "abdominal-supra",
@@ -2540,7 +2725,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "bird-dog",
@@ -2556,14 +2742,15 @@
     "gruposSecundarios": [
       "costas",
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "bear-crawl",
     "codigo": 188,
     "nome": "Caminhada do urso (bear crawl)",
     "descricao": "Em quatro apoios com os joelhos levemente fora do chão, avance movendo mão e pé opostos ao mesmo tempo, mantendo as costas retas.",
-    "img": "",
+    "img": "https://www.shutterstock.com/image-vector/woman-doing-bear-crawl-exercise-260nw-1551020408.jpg",
     "grupoPrincipal": "core",
     "tipos": [
       "casa"
@@ -2572,7 +2759,8 @@
     "gruposSecundarios": [
       "ombros",
       "pernas"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "dead-bug",
@@ -2585,7 +2773,8 @@
       "academia",
       "casa"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "elevacao-joelhos-barra",
@@ -2597,7 +2786,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "avancado"
   },
   {
     "id": "elevacao-pernas-barra",
@@ -2609,7 +2799,8 @@
     "tipos": [
       "academia"
     ],
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "avancado"
   },
   {
     "id": "escalador",
@@ -2625,14 +2816,15 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "escalador-cruzado",
     "codigo": 193,
     "nome": "Escalador cruzado",
     "descricao": "Em posição de prancha alta, leve um joelho em direção ao cotovelo oposto alternando os lados em ritmo constante.",
-    "img": "",
+    "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/6417750-mulher-fazendo-corpo-transversal-montanha-alpinistas-exercicio-plano-ilustracao-isolado-em-fundo-branco-vetor.jpg",
     "grupoPrincipal": "core",
     "tipos": [
       "casa"
@@ -2641,7 +2833,8 @@
     "gruposSecundarios": [
       "obliquos",
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "hollow-hold",
@@ -2655,7 +2848,8 @@
       "casa"
     ],
     "emSegundos": true,
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "avancado"
   },
   {
     "id": "lenhador-polia",
@@ -2669,7 +2863,8 @@
     ],
     "gruposSecundarios": [
       "obliquos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "pallof-press",
@@ -2683,7 +2878,8 @@
     ],
     "gruposSecundarios": [
       "obliquos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "prancha",
@@ -2697,14 +2893,15 @@
       "casa"
     ],
     "emSegundos": true,
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "prancha-alta",
     "codigo": 198,
     "nome": "Prancha alta",
     "descricao": "Apoiado nas mãos e nas pontas dos pés, com os braços estendidos, mantenha o corpo reto e o abdômen contraído pelo tempo definido.",
-    "img": "",
+    "img": "https://befit.nyc3.cdn.digitaloceanspaces.com/uploads/thumbnail_51041201_Alternate_Single_Leg_Raise_Plank_Hips_83ee10687b.png",
     "grupoPrincipal": "core",
     "tipos": [
       "casa"
@@ -2712,21 +2909,23 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "ombros"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "prancha-elevacao-perna",
     "codigo": 199,
     "nome": "Prancha com elevação de perna",
     "descricao": "Em posição de prancha, eleve uma perna estendida sem girar o quadril, volte e alterne os lados.",
-    "img": "",
+    "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/5906678-mulher-fazendo-alternando-prancha-linha-perna-levantar-exercicio-plano-ilustracao-isolado-em-fundo-branco-vetor.jpg",
     "grupoPrincipal": "core",
     "tipos": [
       "casa"
     ],
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "prancha-toque-ombro",
@@ -2741,7 +2940,8 @@
     ],
     "gruposSecundarios": [
       "ombros"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "prancha-lateral",
@@ -2757,7 +2957,8 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "obliquos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "prancha-reversa",
@@ -2773,7 +2974,8 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "gluteos"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "rotacao-russa",
@@ -2788,7 +2990,8 @@
     ],
     "gruposSecundarios": [
       "obliquos"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "tesoura",
@@ -2802,7 +3005,8 @@
       "casa"
     ],
     "emSegundos": true,
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "intermediario"
   },
   {
     "id": "toque-calcanhar",
@@ -2817,14 +3021,15 @@
     ],
     "gruposSecundarios": [
       "obliquos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "agachamento-salto",
     "codigo": 206,
     "nome": "Agachamento com salto",
     "descricao": "Desça em um agachamento e salte para cima com explosão, aterrissando com os joelhos flexionados.",
-    "img": "",
+    "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2021/11/agachamento-com-salto-tradicional.gif",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -2833,14 +3038,15 @@
     "gruposSecundarios": [
       "pernas",
       "gluteos"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "air-bike",
     "codigo": 207,
     "nome": "Air bike",
     "descricao": "Pedale e empurre as alças ao mesmo tempo, com intensidade constante ou em tiros, pelo tempo definido.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDxTRXktJIAW9tNYTLDfeDrf8KtYK6ZxfQjpJYpPLFATK1Ow2WKDRs_88v&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -2849,14 +3055,15 @@
     "gruposSecundarios": [
       "pernas",
       "ombros"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "bicicleta-ergometrica",
     "codigo": 208,
     "nome": "Bicicleta ergométrica",
     "descricao": "Pedale em ritmo constante com o banco na altura do quadril e as costas retas, pelo tempo definido.",
-    "img": "",
+    "img": "https://m.media-amazon.com/images/I/61e-Y4AgNzL._AC_UF350,350_QL80_.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -2864,14 +3071,15 @@
     "emMinutos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "spinning",
     "codigo": 209,
     "nome": "Bike spinning",
     "descricao": "Pedale acompanhando a aula, alternando ritmo sentado e em pé e ajustando a resistência conforme o comando.",
-    "img": "",
+    "img": "https://m.media-amazon.com/images/I/61e-Y4AgNzL._AC_UF350,350_QL80_.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -2879,14 +3087,15 @@
     "emMinutos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "boxe-sombra",
     "codigo": 210,
     "nome": "Boxe no ar (shadow boxing)",
     "descricao": "Em posição de guarda, solte socos alternados no ar, com giro leve do quadril e movimento constante das pernas.",
-    "img": "",
+    "img": "https://previews.123rf.com/images/lioputra/lioputra2112/lioputra211200214/178831240-man-doing-shadow-boxing-exercise-flat-vector-illustration-isolated-on-different-layers-workout.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -2896,14 +3105,15 @@
     "gruposSecundarios": [
       "ombros",
       "core"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "burpee",
     "codigo": 211,
     "nome": "Burpee",
     "descricao": "Agache e apoie as mãos no chão, estenda as pernas para trás, volte e salte com os braços para cima.",
-    "img": "",
+    "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/8631417-guia-exercicio-com-mulher-fazendo-o-agachamento-impulso-burpee-posicao-em-3-passos-ilustracao-sobre-treino-diagrama-vetor.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -2913,14 +3123,15 @@
       "peito",
       "pernas",
       "core"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "caminhada-rua",
     "codigo": 212,
     "nome": "Caminhada ao ar livre",
     "descricao": "Caminhe em passo firme, com a postura ereta e os braços acompanhando o movimento, pelo tempo definido.",
-    "img": "",
+    "img": "https://png.pngtree.com/png-vector/20260120/ourlarge/pngtree-happy-stick-figure-running-with-dynamic-motion-lines-in-simple-black-vector-png-image_18571223.webp",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -2928,14 +3139,15 @@
     "emMinutos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "esteira-inclinada",
     "codigo": 213,
     "nome": "Caminhada inclinada na esteira",
     "descricao": "Aumente a inclinação da esteira e caminhe em passo firme, sem se apoiar nas barras, pelo tempo definido.",
-    "img": "",
+    "img": "https://static.exercisedb.dev/media/rjiM4L3.gif",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -2944,14 +3156,15 @@
     "gruposSecundarios": [
       "pernas",
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "esteira-caminhada",
     "codigo": 214,
     "nome": "Caminhada na esteira",
     "descricao": "Caminhe em ritmo constante na esteira, com a postura ereta e os braços soltos, pelo tempo definido.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRghv6vT_5Ohq7KkHFkQsnDeisxqT_lGg-YHlJdIIFTDGrz6dSMVrlF8z8&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -2959,14 +3172,15 @@
     "emMinutos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "ciclismo-rua",
     "codigo": 215,
     "nome": "Ciclismo ao ar livre",
     "descricao": "Pedale em ritmo constante, com o corpo relaxado e atenção ao trânsito, pelo tempo definido.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTImqRe1d5boB9EgpN5Rsq2rZyEV_8tFv2iMa5z-i_qd_u9B0gZCHlOojU&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -2974,14 +3188,15 @@
     "emMinutos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "corda-naval",
     "codigo": 216,
     "nome": "Corda naval (battle rope)",
     "descricao": "Com os joelhos levemente flexionados, faça ondas com as duas cordas alternando os braços pelo tempo definido.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToelj2MaBBoQiRXjaklQ91LrV4DOEeQ72T7npIQ0wOlQ&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -2990,14 +3205,15 @@
     "gruposSecundarios": [
       "ombros",
       "core"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "corrida-rua",
     "codigo": 217,
     "nome": "Corrida ao ar livre",
     "descricao": "Corra em ritmo constante com passadas curtas e a postura ereta, pelo tempo definido.",
-    "img": "",
+    "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/68381187-corrida-figura-dentro-movimento-para-ginastica-e-atividade-desenhos-vetor.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3005,14 +3221,15 @@
     "emMinutos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "joelho-alto",
     "codigo": 218,
     "nome": "Corrida com joelho alto",
     "descricao": "Corra no lugar elevando os joelhos até a altura do quadril, em ritmo rápido e com o tronco ereto.",
-    "img": "",
+    "img": "https://lyfta.app/images/exercises/35561101.png",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -3022,14 +3239,15 @@
     "gruposSecundarios": [
       "pernas",
       "core"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "corrida-estacionaria",
     "codigo": 219,
     "nome": "Corrida estacionária",
     "descricao": "Corra no lugar com passadas rápidas e os braços acompanhando o movimento, pelo tempo definido.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9ozVkr6gDrEtpjv9Szn7a7CJ5UYMUFbClITffsVLxXoyHyecQIx9eEQ&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -3038,14 +3256,15 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "esteira-corrida",
     "codigo": 220,
     "nome": "Corrida na esteira",
     "descricao": "Corra em ritmo constante na esteira, com passadas curtas e a postura ereta, pelo tempo definido.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRghv6vT_5Ohq7KkHFkQsnDeisxqT_lGg-YHlJdIIFTDGrz6dSMVrlF8z8&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3053,28 +3272,30 @@
     "emMinutos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "danca-aerobica",
     "codigo": 221,
     "nome": "Dança / aeróbica",
     "descricao": "Acompanhe uma música ou aula de aeróbica, mantendo o corpo em movimento contínuo pelo tempo definido.",
-    "img": "",
+    "img": "https://img.magnific.com/vetores-gratis/ilustracao-de-aula-de-fitness-de-danca-desenhada-a-mao-plana_23-2148863976.jpg?semt=ais_hybrid&w=740&q=80",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
       "casa"
     ],
     "emMinutos": true,
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "eliptico",
     "codigo": 222,
     "nome": "Elíptico (transport)",
     "descricao": "Movimente pernas e braços em ritmo constante no aparelho, com a postura ereta, pelo tempo definido.",
-    "img": "",
+    "img": "https://blog.dream.com.br/wp-content/uploads/2023/03/aparelho-e-liptico.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3082,14 +3303,15 @@
     "emMinutos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "escada-agilidade",
     "codigo": 223,
     "nome": "Escada de agilidade",
     "descricao": "Percorra a escada no chão com passos rápidos e curtos, apoiando os pés dentro de cada quadrado.",
-    "img": "",
+    "img": "https://fitwill.app/api/image/5972?w=1024&h=576",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3097,7 +3319,8 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "hidroginastica",
@@ -3110,7 +3333,8 @@
       "cardio"
     ],
     "emMinutos": true,
-    "gruposSecundarios": []
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
   },
   {
     "id": "natacao",
@@ -3126,14 +3350,15 @@
     "gruposSecundarios": [
       "costas",
       "ombros"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "polichinelo",
     "codigo": 226,
     "nome": "Polichinelo",
     "descricao": "Salte abrindo pernas e braços ao mesmo tempo e volte à posição inicial em ritmo constante.",
-    "img": "",
+    "img": "https://www.hipertrofia.org/blog/wp-content/uploads/2023/11/polichinelo.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -3143,14 +3368,15 @@
     "gruposSecundarios": [
       "pernas",
       "ombros"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "pular-corda",
     "codigo": 227,
     "nome": "Pular corda",
     "descricao": "Salte com os pés juntos girando a corda com os punhos, aterrissando suave na ponta dos pés.",
-    "img": "",
+    "img": "https://static.vecteezy.com/ti/vetor-gratis/p1/25338984-mulher-fazendo-saltar-pular-corda-cardio-exercicio-vetor.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -3159,7 +3385,8 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "panturrilha"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "skater",
@@ -3176,14 +3403,15 @@
     "gruposSecundarios": [
       "pernas",
       "gluteos"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "remo-ergometro",
     "codigo": 229,
     "nome": "Remo ergométrico",
     "descricao": "Empurre com as pernas, incline o tronco e puxe a alça até o abdômen, voltando na ordem inversa, em ritmo constante.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq1s_qUO_tfmPFK1SOMQyaFjgEqUecIozhTWLJ6mhNHg&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3192,14 +3420,15 @@
     "gruposSecundarios": [
       "costas",
       "pernas"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "saco-pancada",
     "codigo": 230,
     "nome": "Saco de pancada",
     "descricao": "Em posição de guarda, golpeie o saco com socos alternados e ritmo constante, mantendo os pés em movimento.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeP-q6JduuNWP1z37fpVX2magbXETplm-hGB58PlRsPQ&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3208,14 +3437,15 @@
     "gruposSecundarios": [
       "ombros",
       "core"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "tuck-jump",
     "codigo": 231,
     "nome": "Salto com joelhos ao peito",
     "descricao": "Salte o mais alto que puder levando os joelhos em direção ao peito e aterrisse com os joelhos flexionados.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhQrq8ZCgdeCs0HUu_NqqxB803bd5CmXAxU9-RdXMbldXVY_P2U9ROX8_8&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -3223,14 +3453,15 @@
     ],
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "box-jump",
     "codigo": 232,
     "nome": "Salto na caixa (box jump)",
     "descricao": "De frente para a caixa, salte com os dois pés para cima dela, estenda o quadril e desça com controle, um pé de cada vez.",
-    "img": "",
+    "img": "https://www.mundoboaforma.com.br/wp-content/uploads/2021/04/jump-box.gif",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3238,14 +3469,15 @@
     "gruposSecundarios": [
       "pernas",
       "gluteos"
-    ]
+    ],
+    "nivel": "avancado"
   },
   {
     "id": "simulador-escada",
     "codigo": 233,
     "nome": "Simulador de escada",
     "descricao": "Suba os degraus do aparelho em ritmo constante, sem apoiar o peso do corpo nas barras, pelo tempo definido.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ21Q1P7se0WkTdRwCrB3AFZ7iM6TW9n6Z1kKNuYrlxA&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3254,14 +3486,15 @@
     "gruposSecundarios": [
       "pernas",
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "ski-erg",
     "codigo": 234,
     "nome": "Ski erg",
     "descricao": "Puxe as alças de cima para baixo flexionando levemente quadril e joelhos, em ritmo constante, pelo tempo definido.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdVB5kvdRWALBloA3FYNgB00_oD5h5kEBefzk9y99T0j4ZvUIKO_vg9-M&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3270,14 +3503,15 @@
     "gruposSecundarios": [
       "costas",
       "core"
-    ]
+    ],
+    "nivel": "intermediario"
   },
   {
     "id": "subir-escadas",
     "codigo": 235,
     "nome": "Subir escadas",
     "descricao": "Suba e desça uma escada em ritmo constante, apoiando o pé inteiro em cada degrau, pelo tempo definido.",
-    "img": "",
+    "img": "https://thumbs.dreamstime.com/b/%C3%ADcone-pictograma-de-pessoa-minimalista-caminhar-escadas-483657601.jpg",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio",
@@ -3287,14 +3521,15 @@
     "gruposSecundarios": [
       "pernas",
       "gluteos"
-    ]
+    ],
+    "nivel": "iniciante"
   },
   {
     "id": "esteira-tiros",
     "codigo": 236,
     "nome": "Tiros na esteira",
     "descricao": "Alterne trechos curtos de corrida forte com trechos de caminhada para recuperar o fôlego, repetindo pelas séries definidas.",
-    "img": "",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRghv6vT_5Ohq7KkHFkQsnDeisxqT_lGg-YHlJdIIFTDGrz6dSMVrlF8z8&s=10",
     "grupoPrincipal": "cardio",
     "tipos": [
       "cardio"
@@ -3302,6 +3537,48 @@
     "emSegundos": true,
     "gruposSecundarios": [
       "pernas"
-    ]
+    ],
+    "nivel": "avancado"
+  },
+    {
+    "id": "rotacao-externa-elastico",
+    "codigo": 237,
+    "nome": "Rotação externa de ombro com elástico",
+    "descricao": "Com o cotovelo flexionado a 90 graus e junto ao tronco, segure o elástico preso lateralmente e gire o antebraço para fora, mantendo o cotovelo imóvel. Retorne devagar.",
+    "img": "",
+    "grupoPrincipal": "ombros",
+    "tipos": [
+      "casa"
+    ],
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
+  },
+  {
+    "id": "rotacao-interna-elastico",
+    "codigo": 238,
+    "nome": "Rotação interna de ombro com elástico",
+    "descricao": "Com o cotovelo flexionado a 90 graus e junto ao tronco, segure o elástico preso lateralmente e gire o antebraço em direção ao abdômen. Retorne devagar.",
+    "img": "",
+    "grupoPrincipal": "ombros",
+    "tipos": [
+      "casa"
+    ],
+    "gruposSecundarios": [],
+    "nivel": "iniciante"
+  },
+  {
+    "id": "face-pull-elastico",
+    "codigo": 239,
+    "nome": "Face pull com elástico",
+    "descricao": "Prenda o elástico na altura do rosto, segure as pontas e puxe em direção à face, afastando as mãos e mantendo os cotovelos elevados. Retorne com controle.",
+    "img": "",
+    "grupoPrincipal": "ombros",
+    "tipos": [
+      "casa"
+    ],
+    "gruposSecundarios": [
+      "costas"
+    ],
+    "nivel": "intermediario"
   }
 ]
