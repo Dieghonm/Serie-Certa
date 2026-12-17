@@ -22,6 +22,7 @@ export default function RootLayout() {
         }}
       >
         <Stack.Screen name="index" options={{ title: "Série Certa" }} />
+        <Stack.Screen name="perfil" options={{ title: "Perfil" }} />
         <Stack.Screen name="montar" options={{ title: "Montar série" }} />
         <Stack.Screen name="historico" options={{ title: "Histórico" }} />
         <Stack.Screen name="arquivadas" options={{ title: "Séries arquivadas" }} />

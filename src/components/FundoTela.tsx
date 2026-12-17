@@ -1,25 +1,40 @@
 import { ReactNode } from "react";
 import { View } from "react-native";
 import { Image } from "expo-image";
+import { LinearGradient } from "expo-linear-gradient";
 import { useEstilosFundoTela } from "@/styles/components/fundoTela";
+import { useFundo } from "@/styles/fundos";
 import { useTema } from "@/styles/tema";
 
-const fundoEscuro = require("../../assets/images/fundo.jpg");
-const fundoRoxo = require("../../assets/images/fundo-roxo.jpg");
+const VEU_FORTE_ESCURO = "rgba(11, 15, 20, 0.72)";
+const VEU_FORTE_CLARO = "rgba(233, 229, 243, 0.72)";
 
 export function FundoTela({ children }: { children: ReactNode }) {
   const estilos = useEstilosFundoTela();
-  const { nome } = useTema();
+  const { cores, tom } = useTema();
+  const fundo = useFundo();
+
+  const veu =
+    fundo.tom === tom
+      ? cores.veu
+      : tom === "escuro"
+        ? VEU_FORTE_ESCURO
+        : VEU_FORTE_CLARO;
 
   return (
     <View style={estilos.raiz}>
-      <Image
-        source={nome === "roxo" ? fundoRoxo : fundoEscuro}
-        style={estilos.imagem}
-        contentFit="cover"
-        transition={200}
-      />
-      <View style={estilos.veu} />
+      {fundo.imagem !== undefined && (
+        <Image
+          source={fundo.imagem}
+          style={estilos.imagem}
+          contentFit="cover"
+          transition={200}
+        />
+      )}
+      {fundo.degrade !== undefined && (
+        <LinearGradient colors={fundo.degrade} style={estilos.imagem} />
+      )}
+      <View style={[estilos.veu, { backgroundColor: veu }]} />
       {children}
     </View>
   );

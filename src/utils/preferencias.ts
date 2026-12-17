@@ -2,10 +2,13 @@ import { useSyncExternalStore } from "react";
 import { gravar, ler } from "@/utils/chaveValor";
 
 export type Genero = "male" | "female";
-export type NomeTema = "escuro" | "roxo";
+
+export const NOMES_TEMA = ["escuro", "roxo", "azul", "verde", "rosa", "dourado"] as const;
+export type NomeTema = (typeof NOMES_TEMA)[number];
 
 const CHAVE_GENERO = "serie-certa:genero";
 const CHAVE_TEMA = "serie-certa:tema";
+const CHAVE_FUNDO = "serie-certa:fundo";
 
 const ouvintes = new Set<() => void>();
 
@@ -33,11 +36,16 @@ export function useGenero(): Genero {
   return useSyncExternalStore(assinar, lerGenero, lerGenero);
 }
 
+function ehTema(valor: string | null): valor is NomeTema {
+  return valor !== null && (NOMES_TEMA as readonly string[]).includes(valor);
+}
+
 let temaAtual: NomeTema | null = null;
 
 export function lerTema(): NomeTema {
   if (temaAtual === null) {
-    temaAtual = ler(CHAVE_TEMA) === "roxo" ? "roxo" : "escuro";
+    const salvo = ler(CHAVE_TEMA);
+    temaAtual = ehTema(salvo) ? salvo : "escuro";
   }
   return temaAtual;
 }
@@ -50,4 +58,23 @@ export function salvarTema(tema: NomeTema): void {
 
 export function useNomeTema(): NomeTema {
   return useSyncExternalStore(assinar, lerTema, lerTema);
+}
+
+let fundoAtual: string | null | undefined = undefined;
+
+export function lerFundoSalvo(): string | null {
+  if (fundoAtual === undefined) {
+    fundoAtual = ler(CHAVE_FUNDO);
+  }
+  return fundoAtual;
+}
+
+export function salvarFundo(id: string): void {
+  fundoAtual = id;
+  gravar(CHAVE_FUNDO, id);
+  avisar();
+}
+
+export function useFundoSalvo(): string | null {
+  return useSyncExternalStore(assinar, lerFundoSalvo, lerFundoSalvo);
 }

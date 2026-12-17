@@ -1,0 +1,53 @@
+export type TipoRecompensa = "paleta" | "fundo";
+
+export type Recompensa = {
+  tipo: TipoRecompensa;
+  id: string;
+  nome: string;
+  nivel: number;
+};
+
+export type Marco = {
+  nivel: number;
+  recompensas: Recompensa[];
+};
+
+export const RECOMPENSAS: Recompensa[] = [
+  { tipo: "paleta", id: "escuro", nome: "Paleta Laranja", nivel: 1 },
+  { tipo: "paleta", id: "roxo", nome: "Paleta Lilás", nivel: 1 },
+  { tipo: "fundo", id: "escuro", nome: "Fundo Academia", nivel: 1 },
+  { tipo: "fundo", id: "roxo", nome: "Fundo Lilás", nivel: 1 },
+  { tipo: "fundo", id: "grafite", nome: "Fundo Grafite", nivel: 3 },
+  { tipo: "paleta", id: "azul", nome: "Paleta Oceano", nivel: 5 },
+  { tipo: "fundo", id: "oceano", nome: "Fundo Oceano", nivel: 8 },
+  { tipo: "paleta", id: "verde", nome: "Paleta Floresta", nivel: 10 },
+  { tipo: "fundo", id: "floresta", nome: "Fundo Floresta", nivel: 13 },
+  { tipo: "fundo", id: "entardecer", nome: "Fundo Entardecer", nivel: 15 },
+  { tipo: "paleta", id: "rosa", nome: "Paleta Rosa", nivel: 20 },
+  { tipo: "fundo", id: "aurora", nome: "Fundo Aurora", nivel: 25 },
+  { tipo: "paleta", id: "dourado", nome: "Paleta Dourado", nivel: 30 },
+  { tipo: "fundo", id: "ouro", nome: "Fundo Ouro", nivel: 40 },
+  { tipo: "fundo", id: "lenda", nome: "Fundo Lenda", nivel: 50 },
+];
+
+export function nivelDaRecompensa(tipo: TipoRecompensa, id: string): number {
+  const recompensa = RECOMPENSAS.find((r) => r.tipo === tipo && r.id === id);
+  return recompensa === undefined ? Number.POSITIVE_INFINITY : recompensa.nivel;
+}
+
+export function estaDesbloqueada(
+  tipo: TipoRecompensa,
+  id: string,
+  nivelAtual: number,
+): boolean {
+  return nivelDaRecompensa(tipo, id) <= nivelAtual;
+}
+
+export function proximoMarco(nivelAtual: number): Marco | null {
+  const primeira = RECOMPENSAS.find((r) => r.nivel > nivelAtual);
+  if (primeira === undefined) return null;
+  return {
+    nivel: primeira.nivel,
+    recompensas: RECOMPENSAS.filter((r) => r.nivel === primeira.nivel),
+  };
+}

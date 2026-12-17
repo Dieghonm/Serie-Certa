@@ -52,7 +52,11 @@ export default function Inicio() {
 
   return (
     <View style={estilosInicio.container}>
-      <BarraNivel info={nivel} semana={semana} />
+      <BarraNivel
+        info={nivel}
+        semana={semana}
+        onPress={() => router.push("/perfil")}
+      />
 
       <FlatList
         style={estilosInicio.areaLista}

@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { ImageStyle, StyleSheet, TextStyle, ViewStyle } from "react-native";
-import { NomeTema, useNomeTema } from "@/utils/preferencias";
+import { NOMES_TEMA, type NomeTema, useNomeTema } from "@/utils/preferencias";
 
 const escuro = {
   primaria: "#FF7A45",
@@ -72,24 +72,85 @@ const roxo: Cores = {
   textoSobreDestaqueHeader: "#2A1760",
 };
 
+function comAlfa(hex: string, alfa: number): string {
+  const n = parseInt(hex.slice(1), 16);
+  return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${alfa})`;
+}
+
+function paletaEscura(primaria: string, notas: string = escuro.azul): Cores {
+  return {
+    ...escuro,
+    primaria,
+    primariaClara: comAlfa(primaria, 0.18),
+    azul: notas,
+    azulClaro: comAlfa(notas, 0.18),
+    destaqueHeader: primaria,
+  };
+}
+
+export type TomTema = "escuro" | "claro";
+
 type Tema = {
   nome: NomeTema;
+  tom: TomTema;
   cores: Cores;
   coresBoneco: { corpo: string; cabelo: string };
 };
 
+const BONECO_ESCURO = { corpo: "#3F3F3F", cabelo: "#BEBEBE" };
+const BONECO_ROXO = { corpo: "#9C8FBC", cabelo: "#6F5F99" };
+
 const temas: Record<NomeTema, Tema> = {
   escuro: {
     nome: "escuro",
+    tom: "escuro",
     cores: escuro,
-    coresBoneco: { corpo: "#3F3F3F", cabelo: "#BEBEBE" },
+    coresBoneco: BONECO_ESCURO,
   },
   roxo: {
     nome: "roxo",
+    tom: "claro",
     cores: roxo,
-    coresBoneco: { corpo: "#9C8FBC", cabelo: "#6F5F99" },
+    coresBoneco: BONECO_ROXO,
+  },
+  azul: {
+    nome: "azul",
+    tom: "escuro",
+    cores: paletaEscura("#4C9AFF", "#FF7A45"),
+    coresBoneco: BONECO_ESCURO,
+  },
+  verde: {
+    nome: "verde",
+    tom: "escuro",
+    cores: paletaEscura("#2FB56A"),
+    coresBoneco: BONECO_ESCURO,
+  },
+  rosa: {
+    nome: "rosa",
+    tom: "escuro",
+    cores: paletaEscura("#EC4899"),
+    coresBoneco: BONECO_ESCURO,
+  },
+  dourado: {
+    nome: "dourado",
+    tom: "escuro",
+    cores: paletaEscura("#F5B82E"),
+    coresBoneco: BONECO_ESCURO,
   },
 };
+
+const NOME_PALETA: Record<NomeTema, string> = {
+  escuro: "Laranja",
+  roxo: "Lilás",
+  azul: "Oceano",
+  verde: "Floresta",
+  rosa: "Rosa",
+  dourado: "Dourado",
+};
+
+export const PALETAS: { id: NomeTema; nome: string; cores: Cores }[] = NOMES_TEMA.map(
+  (id) => ({ id, nome: NOME_PALETA[id], cores: temas[id].cores }),
+);
 
 export function useTema(): Tema {
   return temas[useNomeTema()];
