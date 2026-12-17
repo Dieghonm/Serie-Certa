@@ -1,5 +1,5 @@
 import { Pressable, Text, View } from "react-native";
-import { estilosAcoesTreino as estilos } from "@/styles/components/acoesTreino";
+import { useEstilosAcoesTreino } from "@/styles/components/acoesTreino";
 
 type Props = {
   feitos: number;
@@ -23,6 +23,7 @@ export function AcoesTreino({
   const minimo = Math.floor(total / 2) + 1;
   const faltam = Math.max(0, minimo - feitos);
   const progresso = total === 0 ? 0 : Math.min(1, feitos / total);
+  const estilos = useEstilosAcoesTreino();
 
   return (
     <View style={estilos.container}>

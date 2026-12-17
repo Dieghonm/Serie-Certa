@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosMontar = StyleSheet.create({
+export const useEstilosMontar = criarEstilos((cores) => ({
   container: {
     flex: 1,
     paddingTop: 10,
@@ -52,7 +51,11 @@ export const estilosMontar = StyleSheet.create({
     borderWidth: 1,
     borderColor: cores.primaria,
   },
-  textoChipSelecionado: { color: cores.primaria, fontWeight: "700", fontSize: 13 },
+  textoChipSelecionado: {
+    color: cores.primaria,
+    fontWeight: "700",
+    fontSize: 13,
+  },
 
   filtros: { flexGrow: 0 },
   filtrosLinha: { flexDirection: "row", gap: espacamentos.pequeno },
@@ -96,7 +99,12 @@ export const estilosMontar = StyleSheet.create({
     alignItems: "center",
     gap: 12,
   },
-  nomeExercicio: { flex: 1, fontSize: 17, fontWeight: "700", color: cores.texto },
+  nomeExercicio: {
+    flex: 1,
+    fontSize: 17,
+    fontWeight: "700",
+    color: cores.texto,
+  },
   marcador: { fontSize: 22, color: cores.primaria },
   descricao: { color: cores.textoSecundario, lineHeight: 21 },
   grupo: {
@@ -125,4 +133,4 @@ export const estilosMontar = StyleSheet.create({
     justifyContent: "center",
   },
   textoExpandir: { color: cores.primaria, fontSize: 12 },
-});
+}));

@@ -1,5 +1,5 @@
 import { Pressable, Text } from "react-native";
-import { estilosBotao } from "@/styles/components/botao";
+import { useEstilosBotao } from "@/styles/components/botao";
 
 type Props = {
   titulo: string;
@@ -10,7 +10,7 @@ type Props = {
 export function Botao({ titulo, onPress, variante = "primario" }: Props) {
   const secundario = variante === "secundario";
   const perigo = variante === "perigo";
-
+  const estilosBotao = useEstilosBotao();
   return (
     <Pressable
       style={({ pressed }) => [

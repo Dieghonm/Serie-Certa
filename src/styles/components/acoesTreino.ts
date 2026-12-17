@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosAcoesTreino = StyleSheet.create({
+export const useEstilosAcoesTreino = criarEstilos((cores) => ({
   container: {
     gap: 12,
     marginTop: espacamentos.medio,
@@ -99,4 +98,4 @@ export const estilosAcoesTreino = StyleSheet.create({
   },
   iconeSecundario: { color: cores.primaria, fontSize: 14 },
   textoSecundario: { color: cores.texto, fontSize: 14, fontWeight: "500" },
-});
+}));

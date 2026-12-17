@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Pressable, Text, View } from "react-native";
 import { ImagemExercicio } from "@/components/ImagemExercicio";
-import { estilosCartaoExercicio as estilos } from "@/styles/components/cartaoExercicio";
+import { useEstilosCartaoExercicio } from "@/styles/components/cartaoExercicio";
 import { Exercicio } from "@/types/exercicio";
 import { ExercicioDoTreino } from "@/types/treino";
 
@@ -16,6 +16,8 @@ type Props = {
 };
 
 function Estatistica({ rotulo, valor }: { rotulo: string; valor: string }) {
+  const estilos = useEstilosCartaoExercicio();
+
   return (
     <View style={estilos.estatistica}>
       <Text style={estilos.valorEstatistica}>{valor}</Text>
@@ -33,6 +35,7 @@ export function CartaoExercicio({
   onEditar,
   onAlternarConcluido,
 }: Props) {
+  const estilos = useEstilosCartaoExercicio();
   const [aberto, setAberto] = useState(false);
 
   const carga = String(item.carga).replace(".", ",");
@@ -102,20 +105,20 @@ export function CartaoExercicio({
           <Text style={estilos.descricao}>{exercicio.descricao}</Text>
 
           <View style={estilos.estatisticas}>
-             <Estatistica rotulo="Séries" valor={String(item.series)} />
-              <Estatistica
-                rotulo={
-                  exercicio.emMinutos
-                    ? "Minutos"
-                    : exercicio.emSegundos
-                      ? "Segundos"
-                      : "Repetições"
-                }
-                valor={String(item.repeticoes)}
-              />
-              {!exercicio.emMinutos && (
-                <Estatistica rotulo="Carga" valor={`${carga} kg`} />
-              )}
+            <Estatistica rotulo="Séries" valor={String(item.series)} />
+            <Estatistica
+              rotulo={
+                exercicio.emMinutos
+                  ? "Minutos"
+                  : exercicio.emSegundos
+                    ? "Segundos"
+                    : "Repetições"
+              }
+              valor={String(item.repeticoes)}
+            />
+            {!exercicio.emMinutos && (
+              <Estatistica rotulo="Carga" valor={`${carga} kg`} />
+            )}
             {editavel && (
               <Pressable
                 style={estilos.botaoEditar}

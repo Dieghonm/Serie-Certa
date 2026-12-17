@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosCompartilhar = StyleSheet.create({
+export const useEstilosCompartilhar = criarEstilos((cores) => ({
   area: { flex: 1, backgroundColor: cores.fundo },
   conteudo: {
     flexGrow: 1,
@@ -67,4 +66,4 @@ export const estilosCompartilhar = StyleSheet.create({
     maxHeight: 180,
   },
   textoCodigo: { color: cores.texto, fontSize: 13, lineHeight: 18 },
-});
+}));

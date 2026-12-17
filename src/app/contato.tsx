@@ -2,13 +2,15 @@ import { useRef, useState } from "react";
 import { Alert, Linking, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { Botao } from "@/components/Botao";
 import { EMAIL_CONTATO, enviarContato } from "@/utils/contato";
-import { estilosContato as estilos } from "@/styles/telas/contato";
-import { cores } from "@/styles/tema";
+import { useEstilosContato } from "@/styles/telas/contato";
+import { useTema } from "@/styles/tema";
 
 const ESPERA_MS = 30000;
 const MAX_MENSAGEM = 1500;
 
 export default function Contato() {
+  const estilos = useEstilosContato();
+  const { cores } = useTema();
   const [nome, setNome] = useState("");
   const [titulo, setTitulo] = useState("");
   const [mensagem, setMensagem] = useState("");

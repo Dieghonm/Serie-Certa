@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosMenuCabecalho = StyleSheet.create({
+export const useEstilosMenuCabecalho = criarEstilos((cores) => ({
   botao: {
     width: 35,
     height: 35,
@@ -48,4 +47,4 @@ export const estilosMenuCabecalho = StyleSheet.create({
   icone: { fontSize: 18 },
   textoItem: { color: cores.texto, fontSize: 16, fontWeight: "700" },
   textoItemAtivo: { color: cores.primaria },
-});
+}));

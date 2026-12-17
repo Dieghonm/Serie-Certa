@@ -2,9 +2,11 @@ import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 import { FundoTela } from "@/components/FundoTela";
 import { MenuCabecalho } from "@/components/MenuCabecalho";
-import { cores } from "@/styles/tema";
+import { useTema } from "@/styles/tema";
 
 export default function RootLayout() {
+  const { cores } = useTema();
+
   return (
     <>
       <StatusBar style="light" />

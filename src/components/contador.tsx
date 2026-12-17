@@ -1,5 +1,5 @@
 import { Pressable, Text, View } from "react-native";
-import { estilosContador } from "@/styles/components/contador";
+import { useEstilosContador } from "@/styles/components/contador";
 
 type Props = {
   rotulo: string;
@@ -10,6 +10,7 @@ type Props = {
 };
 
 export function Contador({ rotulo, valor, unidade = "", onMenos, onMais }: Props) {
+  const estilosContador = useEstilosContador();
   return (
     <View style={estilosContador.linha}>
       <Text style={estilosContador.rotulo}>{rotulo}</Text>

@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosCartaoExercicio = StyleSheet.create({
+export const useEstilosCartaoExercicio = criarEstilos((cores) => ({
   cartao: {
     backgroundColor: cores.cartao,
     borderWidth: 1,
@@ -66,7 +65,11 @@ export const estilosCartaoExercicio = StyleSheet.create({
     backgroundColor: cores.primaria,
     borderColor: cores.primaria,
   },
-  textoConcluir: { color: cores.textoSecundario, fontSize: 16, fontWeight: "700" },
+  textoConcluir: {
+    color: cores.textoSecundario,
+    fontSize: 16,
+    fontWeight: "700",
+  },
   textoConcluirAtivo: { color: cores.textoSobrePrimaria },
 
   botaoExpandir: {
@@ -145,4 +148,4 @@ export const estilosCartaoExercicio = StyleSheet.create({
     textTransform: "uppercase",
   },
   textoComentario: { color: cores.texto, lineHeight: 20 },
-});
+}));

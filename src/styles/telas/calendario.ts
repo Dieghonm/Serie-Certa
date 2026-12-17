@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosCalendario = StyleSheet.create({
+export const useEstilosCalendario = criarEstilos((cores) => ({
   container: {
     flex: 1,
     padding: espacamentos.medio,
@@ -26,7 +25,12 @@ export const estilosCalendario = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  textoBotaoMes: { color: cores.primaria, fontSize: 24, lineHeight: 26, fontWeight: "700" },
+  textoBotaoMes: {
+    color: cores.primaria,
+    fontSize: 24,
+    lineHeight: 26,
+    fontWeight: "700",
+  },
   linhaSemana: { flexDirection: "row" },
   diaSemana: {
     width: "14.2857%",
@@ -103,7 +107,11 @@ export const estilosCalendario = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  textoExcluirNota: { color: cores.textoSecundario, fontSize: 13, fontWeight: "700" },
+  textoExcluirNota: {
+    color: cores.textoSecundario,
+    fontSize: 13,
+    fontWeight: "700",
+  },
   campoNota: {
     backgroundColor: cores.superficie,
     borderWidth: 1,
@@ -151,4 +159,4 @@ export const estilosCalendario = StyleSheet.create({
     textAlign: "center",
     marginTop: espacamentos.medio,
   },
-});
+}));

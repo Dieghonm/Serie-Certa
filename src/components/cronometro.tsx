@@ -10,8 +10,8 @@ import {
   View,
 } from "react-native";
 import { Botao } from "@/components/Botao";
-import { estilosCronometro } from "@/styles/components/cronometro";
-import { cores } from "@/styles/tema";
+import { useEstilosCronometro } from "@/styles/components/cronometro";
+import { useTema } from "@/styles/tema";
 
 const PASSO = 10;
 
@@ -31,6 +31,8 @@ function apenasDigitos(texto: string): string {
 }
 
 export function Cronometro({ duracao, onMudarDuracao }: Props) {
+  const estilosCronometro = useEstilosCronometro();
+  const { cores } = useTema();
   const [restante, setRestante] = useState(duracao);
   const [rodando, setRodando] = useState(false);
   const [editando, setEditando] = useState(false);
@@ -139,7 +141,7 @@ export function Cronometro({ duracao, onMudarDuracao }: Props) {
           onPress={alternar}
           hitSlop={4}
           accessibilityRole="button"
-          accessibilityLabel={rodando ? "Parar descanso" : "Iniciar descanso"}  
+          accessibilityLabel={rodando ? "Parar descanso" : "Iniciar descanso"}
         >
           <Text style={estilosCronometro.textoPlay}>{rodando ? "■" : "▶"}</Text>
         </Pressable>

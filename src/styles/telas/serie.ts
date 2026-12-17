@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos } from "@/styles/tema";
+import { criarEstilos, espacamentos } from "@/styles/tema";
 
-export const estilosSerie = StyleSheet.create({
+export const useEstilosSerie = criarEstilos((cores) => ({
   container: {
     flex: 1,
     padding: espacamentos.medio,
@@ -26,4 +25,4 @@ export const estilosSerie = StyleSheet.create({
     textAlign: "center",
     marginTop: espacamentos.grande,
   },
-});
+}));

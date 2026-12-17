@@ -1,5 +1,4 @@
-import { StyleSheet } from "react-native";
-import { cores } from "@/styles/tema";
+import { criarEstilos } from "@/styles/tema";
 
 const cobrir = {
   position: "absolute",
@@ -9,9 +8,9 @@ const cobrir = {
   left: 0,
 } as const;
 
-export const estilosFundoTela = StyleSheet.create({
+export const useEstilosFundoTela = criarEstilos((cores) => ({
   raiz: { flex: 1, backgroundColor: cores.fundoBase },
   imagem: cobrir,
 
   veu: { ...cobrir, backgroundColor: cores.veu },
-});
+}));

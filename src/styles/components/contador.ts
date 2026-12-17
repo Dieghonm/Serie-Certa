@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosContador = StyleSheet.create({
+export const useEstilosContador = criarEstilos((cores) => ({
   linha: {
     flexDirection: "row",
     alignItems: "center",
@@ -32,4 +31,4 @@ export const estilosContador = StyleSheet.create({
     color: cores.texto,
     fontVariant: ["tabular-nums"],
   },
-});
+}));

@@ -5,7 +5,7 @@ import { Botao } from "@/components/Botao";
 import { listarConclusoes } from "@/utils/armazenamento";
 import { MESES, chaveDia, chaveHoje, formatarDia } from "@/utils/datas";
 import { Conclusao } from "@/types/treino";
-import { estilosCalendario } from "@/styles/telas/calendario";
+import { useEstilosCalendario } from "@/styles/telas/calendario";
 
 const SEMANA = ["D", "S", "T", "Q", "Q", "S", "S"];
 
@@ -16,6 +16,7 @@ export default function Calendario() {
   });
   const [conclusoes, setConclusoes] = useState<Conclusao[]>([]);
   const [diaAberto, setDiaAberto] = useState<string | null>(null);
+  const estilosCalendario = useEstilosCalendario(); 
 
   useFocusEffect(
     useCallback(() => {

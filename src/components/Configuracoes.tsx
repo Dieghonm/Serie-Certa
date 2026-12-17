@@ -1,9 +1,7 @@
-import { useState } from "react";
 import { Modal, Pressable, Switch, Text, View } from "react-native";
-import { reloadAppAsync } from "expo";
 import { Botao } from "@/components/Botao";
-import { estilosConfiguracoes as estilos } from "@/styles/components/configuracoes";
-import { cores, temaRoxo } from "@/styles/tema";
+import { useEstilosConfiguracoes } from "@/styles/components/configuracoes";
+import { useTema } from "@/styles/tema";
 import { salvarGenero, salvarTema, useGenero } from "@/utils/preferencias";
 
 type PropsOpcao = {
@@ -15,6 +13,9 @@ type PropsOpcao = {
 };
 
 function Opcao({ titulo, esquerda, direita, ligado, onMudar }: PropsOpcao) {
+  const estilos = useEstilosConfiguracoes();
+  const { cores } = useTema();
+
   return (
     <View style={estilos.opcao}>
       <Text style={estilos.rotulo}>{titulo}</Text>
@@ -39,15 +40,9 @@ type Props = {
 };
 
 export function Configuracoes({ visivel, onFechar }: Props) {
+  const estilos = useEstilosConfiguracoes();
   const genero = useGenero();
-  const [roxo, setRoxo] = useState(temaRoxo);
-
-  function mudarTema(valor: boolean) {
-    setRoxo(valor);
-    salvarTema(valor ? "roxo" : "escuro");
-    // Os estilos são criados na abertura, então o app recarrega.
-    setTimeout(() => reloadAppAsync(), 300);
-  }
+  const { nome } = useTema();
 
   return (
     <Modal
@@ -72,8 +67,8 @@ export function Configuracoes({ visivel, onFechar }: Props) {
             titulo="Cores"
             esquerda="Laranja"
             direita="Roxo"
-            ligado={roxo}
-            onMudar={mudarTema}
+            ligado={nome === "roxo"}
+            onMudar={(v) => salvarTema(v ? "roxo" : "escuro")}
           />
 
           <Botao titulo="Fechar" variante="secundario" onPress={onFechar} />

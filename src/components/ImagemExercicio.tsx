@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Text, View } from "react-native";
 import { Image } from "expo-image";
-import { estilosImagemExercicio } from "@/styles/components/imagemExercicio";
+import { useEstilosImagemExercicio } from "@/styles/components/imagemExercicio";
 
 type Props = {
   uri: string;
@@ -10,7 +10,7 @@ type Props = {
 
 export function ImagemExercicio({ uri, animar = true }: Props) {
   const [erro, setErro] = useState(false);
-
+  const estilosImagemExercicio = useEstilosImagemExercicio();
   if (uri === "" || erro) {
     return (
       <View style={estilosImagemExercicio.vazio}>

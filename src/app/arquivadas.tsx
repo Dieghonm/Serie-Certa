@@ -4,10 +4,11 @@ import { FlatList, Text, View } from "react-native";
 import { CartaoTreino } from "@/components/cartaoTreino";
 import { listarTreinos } from "@/utils/armazenamento";
 import { Treino } from "@/types/treino";
-import { estilosHistorico } from "@/styles/telas/historico";
+import { useEstilosHistorico } from "@/styles/telas/historico";
 
 export default function Arquivadas() {
   const [treinos, setTreinos] = useState<Treino[]>([]);
+  const estilosHistorico = useEstilosHistorico();
 
   useFocusEffect(
     useCallback(() => {

@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosContato = StyleSheet.create({
+export const useEstilosContato = criarEstilos((cores) => ({
   area: { flex: 1, backgroundColor: cores.fundo },
   conteudo: {
     flexGrow: 1,
@@ -59,4 +58,4 @@ export const estilosContato = StyleSheet.create({
     fontWeight: "700",
     textDecorationLine: "underline",
   },
-});
+}));

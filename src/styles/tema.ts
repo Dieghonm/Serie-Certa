@@ -1,9 +1,14 @@
-import { lerTema } from "@/utils/preferencias";
+import { useMemo } from "react";
+import { ImageStyle, StyleSheet, TextStyle, ViewStyle } from "react-native";
+import { NomeTema, useNomeTema } from "@/utils/preferencias";
 
 const escuro = {
   primaria: "#FF7A45",
   primariaClara: "rgba(255, 122, 69, 0.18)",
   textoSobrePrimaria: "#0B0F14",
+
+  azul: "#4C9AFF",
+  azulClaro: "rgba(76, 154, 255, 0.18)",
 
   fundo: "transparent",
   fundoBase: "#0B0F14",
@@ -31,12 +36,15 @@ const escuro = {
   textoSobreDestaqueHeader: "#0B0F14",
 };
 
-const bonecoEscuro = { corpo: "#3F3F3F", cabelo: "#BEBEBE" };
+export type Cores = typeof escuro;
 
-const roxo: typeof escuro = {
+const roxo: Cores = {
   primaria: "#4E2C99",
   primariaClara: "rgba(78, 44, 153, 0.14)",
   textoSobrePrimaria: "#FFFFFF",
+
+  azul: "#2B6CB0",
+  azulClaro: "rgba(43, 108, 176, 0.14)",
 
   fundo: "transparent",
   fundoBase: "#D8D2E6",
@@ -64,13 +72,39 @@ const roxo: typeof escuro = {
   textoSobreDestaqueHeader: "#2A1760",
 };
 
-export const temaRoxo = lerTema() === "roxo";
+type Tema = {
+  nome: NomeTema;
+  cores: Cores;
+  coresBoneco: { corpo: string; cabelo: string };
+};
 
-export const cores = temaRoxo ? roxo : escuro;
+const temas: Record<NomeTema, Tema> = {
+  escuro: {
+    nome: "escuro",
+    cores: escuro,
+    coresBoneco: { corpo: "#3F3F3F", cabelo: "#BEBEBE" },
+  },
+  roxo: {
+    nome: "roxo",
+    cores: roxo,
+    coresBoneco: { corpo: "#9C8FBC", cabelo: "#6F5F99" },
+  },
+};
 
-export const coresBoneco = temaRoxo
-  ? { corpo: "#9C8FBC", cabelo: "#6F5F99" }
-  : bonecoEscuro;
+export function useTema(): Tema {
+  return temas[useNomeTema()];
+}
+
+type EstiloBase = ViewStyle | TextStyle | ImageStyle;
+
+export function criarEstilos<T extends Record<string, EstiloBase>>(
+  fabrica: (cores: Cores) => T,
+) {
+  return function useEstilos(): T {
+    const { cores } = useTema();
+    return useMemo(() => StyleSheet.create(fabrica(cores)) as T, [cores]);
+  };
+}
 
 export const espacamentos = {
   pequeno: 8,

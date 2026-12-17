@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores } from "@/styles/tema";
+import { criarEstilos } from "@/styles/tema";
 
-export const estilosCelebracao = StyleSheet.create({
+export const useEstilosCelebracao = criarEstilos((cores) => ({
   fundo: {
     position: "absolute",
     top: 0,
@@ -38,4 +37,4 @@ export const estilosCelebracao = StyleSheet.create({
     position: "absolute",
     borderRadius: 999,
   },
-});
+}));

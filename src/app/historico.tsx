@@ -21,8 +21,8 @@ import {
 } from "@/utils/armazenamento";
 import { MESES, chaveDia, chaveHoje, formatarDia } from "@/utils/datas";
 import { Conclusao, Nota } from "@/types/treino";
-import { estilosCalendario as estilos } from "@/styles/telas/calendario";
-import { cores } from "@/styles/tema";
+import { useEstilosCalendario } from "@/styles/telas/calendario";
+import { useTema } from "@/styles/tema";
 
 const SEMANA = ["D", "S", "T", "Q", "Q", "S", "S"];
 
@@ -40,6 +40,8 @@ function maisRecentesPrimeiro(a: Registro, b: Registro): number {
 }
 
 export default function Historico() {
+  const estilos = useEstilosCalendario();
+  const { cores } = useTema();
   const [mes, setMes] = useState(() => {
     const hoje = new Date();
     return new Date(hoje.getFullYear(), hoje.getMonth(), 1);
@@ -190,6 +192,7 @@ export default function Historico() {
         style={estilos.areaLista}
         contentContainerStyle={estilos.lista}
         data={registros}
+        extraData={estilos}
         keyExtractor={(r) => `${r.tipo}-${r.id}`}
         renderItem={({ item }) => (
           <View style={[estilos.itemLista, item.tipo === "nota" && estilos.itemNota]}>

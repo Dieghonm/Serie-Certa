@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosCronometro = StyleSheet.create({
+export const useEstilosCronometro = criarEstilos((cores) => ({
   linha: {
     flexDirection: "row",
     alignItems: "center",
@@ -17,7 +16,12 @@ export const estilosCronometro = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  textoBotao: { color: cores.destaqueHeader, fontSize: 20, lineHeight: 22, fontWeight: "700" },
+  textoBotao: {
+    color: cores.destaqueHeader,
+    fontSize: 20,
+    lineHeight: 22,
+    fontWeight: "700",
+  },
   tempo: {
     minWidth: 52,
     textAlign: "center",
@@ -34,7 +38,11 @@ export const estilosCronometro = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  textoPlay: { color: cores.textoSobreDestaqueHeader, fontSize: 12, fontWeight: "800" },
+  textoPlay: {
+    color: cores.textoSobreDestaqueHeader,
+    fontSize: 12,
+    fontWeight: "800",
+  },
 
   container: {
     alignItems: "center",
@@ -100,6 +108,11 @@ export const estilosCronometro = StyleSheet.create({
     letterSpacing: 0.8,
     textTransform: "uppercase",
   },
-  separador: { color: cores.textoSecundario, fontSize: 24, fontWeight: "700", marginBottom: 18 },
+  separador: {
+    color: cores.textoSecundario,
+    fontSize: 24,
+    fontWeight: "700",
+    marginBottom: 18,
+  },
   acoes: { gap: espacamentos.pequeno },
-});
+}));

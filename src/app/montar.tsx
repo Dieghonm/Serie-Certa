@@ -19,8 +19,8 @@ import {
 import { TIPOS, buscarPorId, buscarPorTipo, nomeDoGrupo } from "@/utils/exercicios";
 import { Exercicio, TipoExercicio } from "@/types/exercicio";
 import { ExercicioDoTreino, Treino } from "@/types/treino";
-import { estilosMontar } from "@/styles/telas/montar";
-import { cores } from "@/styles/tema";
+import { useEstilosMontar } from "@/styles/telas/montar";
+import { useTema } from "@/styles/tema";
 
 function prepararAba(tipo: TipoExercicio) {
   const doTipo = buscarPorTipo(tipo);
@@ -50,6 +50,8 @@ function novoItem(exercicioId: string): ExercicioDoTreino {
 }
 
 export default function Montar() {
+  const estilosMontar = useEstilosMontar();
+  const { cores } = useTema();
   const { id } = useLocalSearchParams<{ id?: string }>();
   const editando = id !== undefined;
 
@@ -303,7 +305,7 @@ export default function Montar() {
         style={estilosMontar.lista}
         contentContainerStyle={estilosMontar.listaConteudo}
         data={exerciciosFiltrados}
-        extraData={selecionados}
+        extraData={[selecionados, expandidos, estilosMontar]}
         keyExtractor={(e) => e.id}
         renderItem={renderizarExercicio}
         ListHeaderComponent={cabecalho}

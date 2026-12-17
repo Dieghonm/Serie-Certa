@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosConfiguracoes = StyleSheet.create({
+export const useEstilosConfiguracoes = criarEstilos((cores) => ({
   fundo: {
     flex: 1,
     backgroundColor: "rgba(0, 0, 0, 0.55)",
@@ -29,4 +28,4 @@ export const estilosConfiguracoes = StyleSheet.create({
   },
   lado: { flex: 1, color: cores.textoSecundario, fontSize: 15, textAlign: "center" },
   ladoAtivo: { color: cores.texto, fontWeight: "700" },
-});
+}));

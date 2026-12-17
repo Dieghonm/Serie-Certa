@@ -1,4 +1,4 @@
-import { estilosCartaoTreino } from "@/styles/components/cartaoTreino";
+import { useEstilosCartaoTreino } from "@/styles/components/cartaoTreino";
 import { Treino } from "@/types/treino";
 import { Pressable, Text, View } from "react-native";
 
@@ -9,7 +9,7 @@ type Props = {
 
 export function CartaoTreino({ treino, onPress }: Props) {
   const total = treino.exercicios.length;
-
+  const estilosCartaoTreino = useEstilosCartaoTreino();
   return (
     <Pressable
       style={({ pressed }) => [

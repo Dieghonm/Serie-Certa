@@ -7,7 +7,7 @@ import {
   prepararSeriesIniciais,
 } from "@/utils/armazenamento";
 import { Conclusao, Treino } from "@/types/treino";
-import { estilosInicio } from "@/styles/telas/inicio";
+import { useEstilosInicio } from "@/styles/telas/inicio";
 import { Botao } from "@/components/Botao";
 import { CartaoTreino } from "@/components/cartaoTreino";
 import { MapaMuscular } from "@/components/MapaMuscular";
@@ -15,6 +15,7 @@ import { MapaMuscular } from "@/components/MapaMuscular";
 export default function Inicio() {
   const [treinos, setTreinos] = useState<Treino[]>([]);
   const [conclusoes, setConclusoes] = useState<Conclusao[]>([]);
+  const estilosInicio = useEstilosInicio();
 
   useFocusEffect(
     useCallback(() => {

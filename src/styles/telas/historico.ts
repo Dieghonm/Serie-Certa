@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos } from "@/styles/tema";
+import { criarEstilos, espacamentos } from "@/styles/tema";
 
-export const estilosHistorico = StyleSheet.create({
+export const useEstilosHistorico = criarEstilos((cores) => ({
   container: {
     flex: 1,
     paddingTop: 10,
@@ -17,4 +16,4 @@ export const estilosHistorico = StyleSheet.create({
     marginTop: espacamentos.grande,
     lineHeight: 22,
   },
-});
+}));

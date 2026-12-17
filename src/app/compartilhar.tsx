@@ -8,12 +8,14 @@ import { criarTreino, listarTreinos } from "@/utils/armazenamento";
 import { gerarCodigo, lerCodigo } from "@/utils/codigoSerie";
 import { codigoDoExercicio, idDoCodigo } from "@/utils/exercicios";
 import { Treino } from "@/types/treino";
-import { estilosCompartilhar as estilos } from "@/styles/telas/compartilhar";
-import { cores } from "@/styles/tema";
+import { useEstilosCompartilhar } from "@/styles/telas/compartilhar";
+import { useTema } from "@/styles/tema";
 
 type CodigoAberto = { nome: string; codigo: string };
 
 export default function Compartilhar() {
+  const estilos = useEstilosCompartilhar();
+  const { cores } = useTema();
   const [treinos, setTreinos] = useState<Treino[]>([]);
   const [aberto, setAberto] = useState<CodigoAberto | null>(null);
   const [copiado, setCopiado] = useState(false);

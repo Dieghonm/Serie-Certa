@@ -1,3 +1,5 @@
+import type { Slug } from "react-native-body-highlighter";
+
 export type ExercicioDoTreino = {
   exercicioId: string;
   series: number;
@@ -21,9 +23,10 @@ export type Conclusao = {
   id: string;
   data: string;
   nome: string;
+  musculos?: Slug[];
+  momento?: number;
 };
 
-// Mensagem que o usuário escreve em um dia do histórico.
 export type Nota = {
   id: string;
   data: string;

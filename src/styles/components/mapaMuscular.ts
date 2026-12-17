@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosMapaMuscular = StyleSheet.create({
+export const useEstilosMapaMuscular = criarEstilos((cores) => ({
   cartao: {
     backgroundColor: cores.cartao,
     borderWidth: 1,
@@ -23,4 +22,4 @@ export const estilosMapaMuscular = StyleSheet.create({
   item: { flexDirection: "row", alignItems: "center", gap: 6 },
   ponto: { width: 8, height: 8, borderRadius: raios.pilula },
   texto: { color: cores.textoSecundario, fontSize: 12 },
-});
+}));

@@ -12,9 +12,9 @@ import {
 } from "react-native";
 import { Botao } from "@/components/Botao";
 import { Contador } from "@/components/contador";
-import { estilosEditarExercicio as estilos } from "@/styles/components/editarExercicio";
+import { useEstilosEditarExercicio } from "@/styles/components/editarExercicio";
 import { ExercicioDoTreino } from "@/types/treino";
-import { cores } from "@/styles/tema";
+import { useTema } from "@/styles/tema";
 
 type Props = {
   nome: string;
@@ -37,6 +37,8 @@ type PropsBotaoOrdem = {
 };
 
 function BotaoOrdem({ simbolo, rotulo, desativado, onPress }: PropsBotaoOrdem) {
+  const estilos = useEstilosEditarExercicio();
+
   return (
     <Pressable
       onPress={onPress}
@@ -62,6 +64,8 @@ export function EditarExercicio({
   onSalvar,
   onFechar,
 }: Props) {
+  const estilos = useEstilosEditarExercicio();
+  const { cores } = useTema();
   const cargaOriginal = String(item.carga).replace(".", ",");
 
   const [series, setSeries] = useState(item.series);

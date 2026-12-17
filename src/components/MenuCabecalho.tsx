@@ -3,7 +3,7 @@ import { Modal, Platform, Pressable, Text, View } from "react-native";
 import { router, usePathname } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Configuracoes } from "@/components/Configuracoes";
-import { estilosMenuCabecalho as estilos } from "@/styles/components/menuCabecalho";
+import { useEstilosMenuCabecalho } from "@/styles/components/menuCabecalho";
 
 const ITENS = [
   { rotulo: "Treinos", icone: "🏋️", rota: "/" },
@@ -15,6 +15,7 @@ const ITENS = [
 type Rota = (typeof ITENS)[number]["rota"];
 
 export function MenuCabecalho() {
+  const estilos = useEstilosMenuCabecalho();
   const [aberto, setAberto] = useState(false);
   const [config, setConfig] = useState(false);
   const caminho = usePathname();
@@ -28,7 +29,6 @@ export function MenuCabecalho() {
 
   function abrirConfiguracoes() {
     setAberto(false);
-    // O iOS precisa que um popup feche antes de abrir outro.
     setTimeout(() => setConfig(true), Platform.OS === "ios" ? 350 : 0);
   }
 

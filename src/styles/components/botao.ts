@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosBotao = StyleSheet.create({
+export const useEstilosBotao = criarEstilos((cores) => ({
   base: {
     minHeight: 46,
     paddingVertical: 11,
@@ -29,4 +28,4 @@ export const estilosBotao = StyleSheet.create({
   },
   textoSecundario: { color: cores.texto },
   textoPerigo: { color: cores.perigo },
-});
+}));

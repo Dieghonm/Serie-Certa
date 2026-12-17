@@ -1,13 +1,12 @@
 import { useEffect, useState } from "react";
 import { Animated, Easing, Text, useWindowDimensions } from "react-native";
-import { estilosCelebracao as estilos } from "@/styles/components/celebracao";
+import { useEstilosCelebracao } from "@/styles/components/celebracao";
 
 type Props = {
   frase: string;
   subtitulo: string;
 };
 
-// x e y em fração da tela. Tudo termina antes dos 2 segundos.
 const EXPLOSOES = [
   { x: 0.25, y: 0.28, atraso: 0, cor: "#FF7A45", raio: 90 },
   { x: 0.75, y: 0.22, atraso: 200, cor: "#FFD166", raio: 100 },
@@ -27,6 +26,7 @@ type PropsExplosao = {
 };
 
 function Explosao({ x, y, atraso, cor, raio }: PropsExplosao) {
+  const estilos = useEstilosCelebracao();
   const [t] = useState(() => new Animated.Value(0));
 
   useEffect(() => {
@@ -74,7 +74,6 @@ function Explosao({ x, y, atraso, cor, raio }: PropsExplosao) {
                     }),
                   },
                   {
-                    // a última parte "cai" um pouco, como a gravidade
                     translateY: t.interpolate({
                       inputRange: [0, 0.6, 1],
                       outputRange: [0, dy * 0.85, dy + 28],
@@ -97,6 +96,7 @@ function Explosao({ x, y, atraso, cor, raio }: PropsExplosao) {
 }
 
 export function Celebracao({ frase, subtitulo }: Props) {
+  const estilos = useEstilosCelebracao();
   const { width, height } = useWindowDimensions();
   const [aparecer] = useState(() => new Animated.Value(0));
   const [pulo] = useState(() => new Animated.Value(0));

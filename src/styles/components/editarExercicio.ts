@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, espacamentos, raios } from "@/styles/tema";
+import { criarEstilos, espacamentos, raios } from "@/styles/tema";
 
-export const estilosEditarExercicio = StyleSheet.create({
+export const useEstilosEditarExercicio = criarEstilos((cores) => ({
   fundo: {
     flex: 1,
     backgroundColor: "rgba(0, 0, 0, 0.6)",
@@ -109,4 +108,4 @@ export const estilosEditarExercicio = StyleSheet.create({
   },
 
   acoes: { gap: espacamentos.pequeno, marginTop: espacamentos.medio },
-});
+}));

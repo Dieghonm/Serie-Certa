@@ -1,7 +1,6 @@
-import { StyleSheet } from "react-native";
-import { cores, raios } from "@/styles/tema";
+import { criarEstilos, raios } from "@/styles/tema";
 
-export const estilosImagemExercicio = StyleSheet.create({
+export const useEstilosImagemExercicio = criarEstilos((cores) => ({
   imagem: {
     width: "100%",
     aspectRatio: 1.4,
@@ -19,5 +18,9 @@ export const estilosImagemExercicio = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  textoVazio: { color: cores.textoSecundario, fontSize: 12, textAlign: "center" },
-});
+  textoVazio: {
+    color: cores.textoSecundario,
+    fontSize: 12,
+    textAlign: "center",
+  },
+}));

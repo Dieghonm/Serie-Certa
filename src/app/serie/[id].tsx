@@ -14,7 +14,7 @@ import {
   registrarConclusao,
 } from "@/utils/armazenamento";
 import { buscarPorId } from "@/utils/exercicios";
-import { estilosSerie } from "@/styles/telas/serie";
+import { useEstilosSerie } from "@/styles/telas/serie";
 import { DESCANSO_PADRAO, ExercicioDoTreino, Treino } from "@/types/treino";
 
 const DURACAO_CELEBRACAO = 2000;
@@ -54,6 +54,7 @@ export default function DetalheSerie() {
   const [editandoId, setEditandoId] = useState<string | null>(null);
   const [concluidos, setConcluidos] = useState<string[]>([]);
   const [celebracao, setCelebracao] = useState<string | null>(null);
+  const estilosSerie = useEstilosSerie();
 
   useFocusEffect(
     useCallback(() => {
