@@ -17,6 +17,7 @@ export const useEstilosCelebracao = criarEstilos((cores) => ({
     paddingHorizontal: 24,
   },
   emoji: { fontSize: 56 },
+  iconeNivel: { marginBottom: 6 },
   frase: {
     color: "#FFFFFF",
     fontSize: 40,
@@ -32,6 +33,13 @@ export const useEstilosCelebracao = criarEstilos((cores) => ({
     fontSize: 16,
     fontWeight: "700",
     textAlign: "center",
+  },
+  semana: {
+    color: "#FFD166",
+    fontSize: 17,
+    fontWeight: "800",
+    textAlign: "center",
+    marginTop: 4,
   },
   particula: {
     position: "absolute",

@@ -38,6 +38,15 @@ async function marcarPrimeiro() {
   await fireEvent.press(botoes[0]);
 }
 
+async function concluirTreinoDeTeste() {
+  await criarTreino(treino);
+  await render(<DetalheSerie />);
+  await screen.findByText("Treino de teste");
+  await marcarPrimeiro();
+  await marcarPrimeiro();
+  await fireEvent.press(screen.getByText(/Concluir treino/));
+}
+
 it("mostra 'Série não encontrada' para um id inexistente", async () => {
   await render(<DetalheSerie />);
   expect(await screen.findByText("Série não encontrada.")).toBeTruthy();
@@ -50,31 +59,35 @@ it("só permite concluir quando mais da metade dos exercícios está marcada", a
 
   expect(screen.getByText("Sair sem concluir")).toBeTruthy();
 
-  await marcarPrimeiro(); // 1 de 3
+  await marcarPrimeiro();
   expect(screen.getByText("Sair sem concluir")).toBeTruthy();
   expect(screen.queryByText(/Concluir treino/)).toBeNull();
 
-  await marcarPrimeiro(); // 2 de 3
+  await marcarPrimeiro();
   expect(screen.getByText(/Concluir treino/)).toBeTruthy();
 });
 
 it("registra a conclusão e volta para o início", async () => {
-  await criarTreino(treino);
-  await render(<DetalheSerie />);
-  await screen.findByText("Treino de teste");
-
-  await marcarPrimeiro();
-  await marcarPrimeiro();
-  await fireEvent.press(screen.getByText(/Concluir treino/));
+  await concluirTreinoDeTeste();
 
   await waitFor(
     () => expect(jest.mocked(router.replace)).toHaveBeenCalledWith("/"),
-    { timeout: 3000 }
+    { timeout: 5000 }
   );
 
   const conclusoes = await listarConclusoes();
   expect(conclusoes).toHaveLength(1);
   expect(conclusoes[0].nome).toBe("Treino de teste");
+});
+
+it("mostra a celebração de subida de nível no primeiro treino", async () => {
+  await concluirTreinoDeTeste();
+  expect(await screen.findByText("Subiu de nível!")).toBeTruthy();
+});
+
+it("mostra o andamento da semana na celebração", async () => {
+  await concluirTreinoDeTeste();
+  expect(await screen.findByText("1 de 3 esta semana")).toBeTruthy();
 });
 
 it("'Sair sem concluir' volta ao início sem registrar nada", async () => {

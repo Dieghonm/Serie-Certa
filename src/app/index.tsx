@@ -6,15 +6,27 @@ import {
   listarTreinos,
   prepararSeriesIniciais,
 } from "@/utils/armazenamento";
+import { chaveHoje } from "@/utils/datas";
+import { lerXpTotal } from "@/gamificacao/armazenamento";
+import { calcularNivel, type InfoNivel } from "@/gamificacao/nivel";
+import {
+  calcularProgressoSemana,
+  type ProgressoSemana,
+} from "@/gamificacao/progressoSemana";
 import { Conclusao, Treino } from "@/types/treino";
 import { useEstilosInicio } from "@/styles/telas/inicio";
 import { Botao } from "@/components/Botao";
+import { BarraNivel } from "@/components/BarraNivel";
 import { CartaoTreino } from "@/components/cartaoTreino";
 import { MapaMuscular } from "@/components/MapaMuscular";
 
 export default function Inicio() {
   const [treinos, setTreinos] = useState<Treino[]>([]);
   const [conclusoes, setConclusoes] = useState<Conclusao[]>([]);
+  const [nivel, setNivel] = useState<InfoNivel>(() => calcularNivel(0));
+  const [semana, setSemana] = useState<ProgressoSemana>(() =>
+    calcularProgressoSemana([], chaveHoje())
+  );
   const estilosInicio = useEstilosInicio();
 
   useFocusEffect(
@@ -23,7 +35,16 @@ export default function Inicio() {
         await prepararSeriesIniciais();
         const todos = await listarTreinos();
         setTreinos(todos.filter((t) => !t.arquivado));
-        setConclusoes(await listarConclusoes());
+
+        const lista = await listarConclusoes();
+        setConclusoes(lista);
+        setSemana(
+          calcularProgressoSemana(
+            lista.map((c) => c.data),
+            chaveHoje()
+          )
+        );
+        setNivel(calcularNivel(await lerXpTotal()));
       }
       carregar();
     }, [])
@@ -31,6 +52,8 @@ export default function Inicio() {
 
   return (
     <View style={estilosInicio.container}>
+      <BarraNivel info={nivel} semana={semana} />
+
       <FlatList
         style={estilosInicio.areaLista}
         contentContainerStyle={estilosInicio.lista}

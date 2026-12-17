@@ -1,0 +1,105 @@
+import { criarEstilos, raios } from "@/styles/tema";
+
+export const useEstilosBarraNivel = criarEstilos((cores) => ({
+  container: {
+    borderRadius: raios.grande,
+    borderWidth: 1,
+    overflow: "hidden",
+    paddingVertical: 14,
+    paddingHorizontal: 14,
+    gap: 12,
+  },
+  linhaTopo: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 14,
+  },
+  iconeCaixa: {
+    width: 76,
+    height: 76,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  halo: {
+    position: "absolute",
+    width: 76,
+    height: 76,
+    borderRadius: raios.pilula,
+  },
+  lado: {
+    flex: 1,
+    gap: 8,
+  },
+  cabecalho: {
+    flexDirection: "row",
+    alignItems: "flex-end",
+    justifyContent: "space-between",
+  },
+  nivel: {
+    color: cores.texto,
+    fontSize: 22,
+    fontWeight: "800",
+    letterSpacing: 0.3,
+  },
+  xp: {
+    color: cores.textoSecundario,
+    fontSize: 12,
+    fontWeight: "700",
+    fontVariant: ["tabular-nums"],
+    marginBottom: 3,
+  },
+  barra: {
+    height: 14,
+    borderRadius: raios.pilula,
+    backgroundColor: cores.superficie,
+    borderWidth: 1,
+    borderColor: cores.borda,
+    overflow: "hidden",
+  },
+  preenchida: {
+    height: "100%",
+    borderRadius: raios.pilula,
+    overflow: "hidden",
+  },
+  cobrir: {
+    position: "absolute",
+    top: 0,
+    right: 0,
+    bottom: 0,
+    left: 0,
+  },
+  brilho: {
+    position: "absolute",
+    top: 2,
+    left: 6,
+    right: 6,
+    height: 3,
+    borderRadius: raios.pilula,
+    backgroundColor: "rgba(255, 255, 255, 0.35)",
+  },
+  rodape: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 8,
+    borderTopWidth: 1,
+    borderTopColor: cores.borda,
+    paddingTop: 10,
+  },
+  pontos: {
+    flexDirection: "row",
+    gap: 4,
+  },
+  ponto: {
+    width: 8,
+    height: 8,
+    borderRadius: raios.pilula,
+    borderWidth: 1,
+    borderColor: cores.textoSecundario,
+  },
+  legenda: {
+    flex: 1,
+    color: cores.textoSecundario,
+    fontSize: 12,
+    fontWeight: "600",
+  },
+}));

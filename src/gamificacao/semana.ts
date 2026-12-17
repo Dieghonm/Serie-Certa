@@ -20,3 +20,12 @@ export function semanaAnterior(inicioSemana: string): string {
   data.setDate(data.getDate() - 7);
   return paraChave(data);
 }
+
+export function diasPorSemana(datas: string[]): Map<string, number> {
+  const porSemana = new Map<string, number>();
+  for (const dia of new Set(datas)) {
+    const semana = inicioDaSemana(dia);
+    porSemana.set(semana, (porSemana.get(semana) ?? 0) + 1);
+  }
+  return porSemana;
+}

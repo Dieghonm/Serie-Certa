@@ -11,7 +11,7 @@ import {
   XP_TREINO_CONCLUIDO,
 } from "@/gamificacao/balanceamento";
 import { calcularNivel, type InfoNivel } from "@/gamificacao/nivel";
-import { inicioDaSemana, semanaAnterior } from "@/gamificacao/semana";
+import { diasPorSemana, inicioDaSemana, semanaAnterior } from "@/gamificacao/semana";
 import type { Dificuldade } from "@/types/exercicio";
 
 export type ExercicioParaXp = {
@@ -49,15 +49,6 @@ function pisoDoTreino(info: InfoNivel): number {
   if (faixa === undefined) return 0;
   if (faixa.divisor === 1) return info.xpNecessario - info.xpNoNivel;
   return Math.ceil(info.xpNecessario / faixa.divisor);
-}
-
-function diasPorSemana(datas: string[]): Map<string, number> {
-  const porSemana = new Map<string, number>();
-  for (const dia of new Set(datas)) {
-    const semana = inicioDaSemana(dia);
-    porSemana.set(semana, (porSemana.get(semana) ?? 0) + 1);
-  }
-  return porSemana;
 }
 
 export function calcularGanhoTreino({

@@ -12,13 +12,13 @@ import {
   atualizarTreino,
   buscarTreino,
   excluirTreino,
-  registrarConclusao,
 } from "@/utils/armazenamento";
 import { buscarPorId } from "@/utils/exercicios";
 import { useEstilosSerie } from "@/styles/telas/serie";
 import { DESCANSO_PADRAO, ExercicioDoTreino, Treino } from "@/types/treino";
 
 const DURACAO_CELEBRACAO = 2000;
+const DURACAO_SUBIDA_NIVEL = 3200;
 
 const FRASES = [
   "Parabéns!!",
@@ -30,6 +30,11 @@ const FRASES = [
   "Foco total!",
   "É isso aí!",
 ];
+
+type SubidaDeNivel = {
+  anterior: number;
+  novo: number;
+};
 
 function confirmar(
   titulo: string,
@@ -55,9 +60,10 @@ export default function DetalheSerie() {
   const [editandoId, setEditandoId] = useState<string | null>(null);
   const [concluidos, setConcluidos] = useState<string[]>([]);
   const [celebracao, setCelebracao] = useState<string | null>(null);
+  const [subida, setSubida] = useState<SubidaDeNivel | null>(null);
   const estilosSerie = useEstilosSerie();
   const [textoXp, setTextoXp] = useState("");
-
+  const [textoSemana, setTextoSemana] = useState("");
 
   useFocusEffect(
     useCallback(() => {
@@ -69,12 +75,12 @@ export default function DetalheSerie() {
     }, [id])
   );
 
-  // Depois da celebração, volta para o início.
   useEffect(() => {
     if (celebracao === null) return;
-    const temporizador = setTimeout(() => router.replace("/"), DURACAO_CELEBRACAO);
+    const duracao = subida === null ? DURACAO_CELEBRACAO : DURACAO_SUBIDA_NIVEL;
+    const temporizador = setTimeout(() => router.replace("/"), duracao);
     return () => clearTimeout(temporizador);
-  }, [celebracao]);
+  }, [celebracao, subida]);
 
   async function atualizar(alteracoes: Partial<Treino>) {
     if (treino === undefined) return;
@@ -95,11 +101,20 @@ export default function DetalheSerie() {
 
   async function concluir() {
     if (treino === undefined || celebracao !== null) return;
-    const { ganho } = await concluirTreinoComXp(treino.nome, concluidos);
+    const { ganho, antes, depois, subiuDeNivel, mensagemSemana } =
+      await concluirTreinoComXp(treino.nome, concluidos);
     setTextoXp(
       ganho.jaTreinouHoje ? "XP do dia já contabilizado" : `+${ganho.total} XP`
     );
-    setCelebracao(FRASES[Math.floor(Math.random() * FRASES.length)]);
+    setTextoSemana(mensagemSemana ?? "");
+    setSubida(
+      subiuDeNivel ? { anterior: antes.nivel, novo: depois.nivel } : null
+    );
+    setCelebracao(
+      subiuDeNivel
+        ? "Subiu de nível!"
+        : FRASES[Math.floor(Math.random() * FRASES.length)]
+    );
   }
 
   function alternarConcluido(exercicioId: string) {
@@ -259,6 +274,9 @@ export default function DetalheSerie() {
         <Celebracao
           frase={celebracao}
           subtitulo={textoXp === "" ? nome : `${nome} · ${textoXp}`}
+          linhaSemana={textoSemana === "" ? undefined : textoSemana}
+          nivel={subida?.novo}
+          nivelAnterior={subida?.anterior}
         />
       )}
     </View>

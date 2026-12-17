@@ -1,0 +1,184 @@
+import { useEffect, useState } from "react";
+import { Animated, Easing, Text, View } from "react-native";
+import Svg, {
+  Circle,
+  Defs,
+  LinearGradient,
+  Path,
+  Polygon,
+  Rect,
+  Stop,
+} from "react-native-svg";
+import {
+  corDoNivel,
+  formatoDoNivel,
+  nivelBrilhante,
+  type FormatoNivel,
+} from "@/gamificacao/icone";
+import { useEstilosIconeNivel } from "@/styles/components/iconeNivel";
+
+const ID_DEGRADE = "degradeIcone";
+const COR_BRILHO = "#FFD966";
+
+const AJUSTE_TEXTO: Record<FormatoNivel, number> = {
+  circulo: 0,
+  quadrado: 0,
+  hexagono: 0,
+  escudo: -0.02,
+  estrela: 0.05,
+  losango: 0,
+  octogono: 0,
+  coroa: 0.07,
+  chama: 0.12,
+  raio: 0,
+};
+
+function pontosEstrela(pontas: number, externo: number, interno: number): string {
+  const pontos: string[] = [];
+  for (let i = 0; i < pontas * 2; i += 1) {
+    const raio = i % 2 === 0 ? externo : interno;
+    const angulo = (Math.PI * i) / pontas - Math.PI / 2;
+    const x = 50 + raio * Math.cos(angulo);
+    const y = 52 + raio * Math.sin(angulo);
+    pontos.push(`${x.toFixed(2)},${y.toFixed(2)}`);
+  }
+  return pontos.join(" ");
+}
+
+const PONTOS_ESTRELA = pontosEstrela(5, 48, 21);
+
+type PropsForma = {
+  formato: FormatoNivel;
+  preenchimento: string;
+};
+
+function Forma({ formato, preenchimento }: PropsForma) {
+  switch (formato) {
+    case "circulo":
+      return <Circle cx={50} cy={50} r={46} fill={preenchimento} />;
+    case "quadrado":
+      return <Rect x={6} y={6} width={88} height={88} rx={22} fill={preenchimento} />;
+    case "hexagono":
+      return <Polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill={preenchimento} />;
+    case "escudo":
+      return (
+        <Path
+          d="M50 4 L88 18 V50 C88 74 70 90 50 97 C30 90 12 74 12 50 V18 Z"
+          fill={preenchimento}
+        />
+      );
+    case "estrela":
+      return <Polygon points={PONTOS_ESTRELA} fill={preenchimento} />;
+    case "losango":
+      return <Polygon points="50,3 95,50 50,97 5,50" fill={preenchimento} />;
+    case "octogono":
+      return (
+        <Polygon points="31,4 69,4 96,31 96,69 69,96 31,96 4,69 4,31" fill={preenchimento} />
+      );
+    case "coroa":
+      return (
+        <Path d="M6 84 L6 28 L29 50 L50 12 L71 50 L94 28 L94 84 Z" fill={preenchimento} />
+      );
+    case "chama":
+      return (
+        <Path
+          d="M50 4 C58 26 82 38 82 62 C82 82 68 96 50 96 C32 96 18 82 18 62 C18 48 26 40 32 32 C34 42 40 46 44 46 C44 30 44 16 50 4 Z"
+          fill={preenchimento}
+        />
+      );
+    case "raio":
+      return <Polygon points="58,2 20,54 45,54 38,98 82,42 56,42" fill={preenchimento} />;
+  }
+}
+
+type Props = {
+  nivel: number;
+  tamanho?: number;
+};
+
+export function IconeNivel({ nivel, tamanho = 52 }: Props) {
+  const estilos = useEstilosIconeNivel();
+  const [pulso] = useState(() => new Animated.Value(0));
+
+  const cor = corDoNivel(nivel);
+  const formato = formatoDoNivel(nivel);
+  const brilhante = nivelBrilhante(nivel);
+  const degrade = cor.degrade;
+  const texto = String(nivel);
+  const tamanhoFonte = tamanho * (texto.length >= 3 ? 0.3 : 0.4);
+
+  useEffect(() => {
+    if (!brilhante) return;
+    const animacao = Animated.loop(
+      Animated.timing(pulso, {
+        toValue: 1,
+        duration: 1600,
+        easing: Easing.out(Easing.quad),
+        useNativeDriver: true,
+      })
+    );
+    animacao.start();
+    return () => animacao.stop();
+  }, [brilhante, pulso]);
+
+  return (
+    <View style={[estilos.centro, { width: tamanho, height: tamanho }]}>
+      {brilhante && (
+        <Animated.View
+          style={[
+            estilos.halo,
+            {
+              width: tamanho,
+              height: tamanho,
+              backgroundColor: COR_BRILHO,
+              opacity: pulso.interpolate({
+                inputRange: [0, 1],
+                outputRange: [0.55, 0],
+              }),
+              transform: [
+                {
+                  scale: pulso.interpolate({
+                    inputRange: [0, 1],
+                    outputRange: [1, 1.5],
+                  }),
+                },
+              ],
+            },
+          ]}
+        />
+      )}
+
+      <Svg width={tamanho} height={tamanho} viewBox="0 0 100 100">
+        {degrade !== undefined && (
+          <Defs>
+            <LinearGradient id={ID_DEGRADE} x1="0" y1="0" x2="1" y2="1">
+              {degrade.map((c, i) => (
+                <Stop key={c} offset={i / (degrade.length - 1)} stopColor={c} />
+              ))}
+            </LinearGradient>
+          </Defs>
+        )}
+        <Forma
+          formato={formato}
+          preenchimento={degrade === undefined ? cor.principal : `url(#${ID_DEGRADE})`}
+        />
+      </Svg>
+
+      <View style={estilos.sobreposicao}>
+        <Text
+          style={[
+            estilos.numero,
+            {
+              fontSize: tamanhoFonte,
+              color: cor.textoSobre,
+              marginTop: tamanho * AJUSTE_TEXTO[formato],
+            },
+            degrade !== undefined && estilos.sombraTexto,
+          ]}
+        >
+          {texto}
+        </Text>
+      </View>
+    </View>
+  );
+}

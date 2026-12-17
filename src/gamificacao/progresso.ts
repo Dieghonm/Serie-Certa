@@ -1,6 +1,11 @@
 import { lerXpTotal, registrarGanho } from "@/gamificacao/armazenamento";
 import { calcularNivel, type InfoNivel } from "@/gamificacao/nivel";
 import {
+  calcularProgressoSemana,
+  mensagemDaSemana,
+  type ProgressoSemana,
+} from "@/gamificacao/progressoSemana";
+import {
   calcularGanhoTreino,
   type ExercicioParaXp,
   type GanhoXp,
@@ -15,6 +20,8 @@ export type ResultadoConclusao = {
   antes: InfoNivel;
   depois: InfoNivel;
   subiuDeNivel: boolean;
+  semana: ProgressoSemana;
+  mensagemSemana: string | null;
 };
 
 export async function concluirTreinoComXp(
@@ -37,11 +44,14 @@ export async function concluirTreinoComXp(
     ];
   });
 
+  const hoje = chaveHoje();
+  const datasAnteriores = conclusoes.map((c) => c.data);
+
   const ganho = calcularGanhoTreino({
     exercicios,
     xpTotalAtual: xpAntes,
-    datasAnteriores: conclusoes.map((c) => c.data),
-    hoje: chaveHoje(),
+    datasAnteriores,
+    hoje,
   });
 
   await registrarConclusao(nome, musculosDosExercicios(exercicioIds));
@@ -50,5 +60,15 @@ export async function concluirTreinoComXp(
   const antes = calcularNivel(xpAntes);
   const depois = calcularNivel(xpDepois);
 
-  return { ganho, antes, depois, subiuDeNivel: depois.nivel > antes.nivel };
+  const semana = calcularProgressoSemana([...datasAnteriores, hoje], hoje);
+  const mensagemSemana = mensagemDaSemana(ganho, semana);
+
+  return {
+    ganho,
+    antes,
+    depois,
+    subiuDeNivel: depois.nivel > antes.nivel,
+    semana,
+    mensagemSemana,
+  };
 }

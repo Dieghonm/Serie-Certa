@@ -1,11 +1,17 @@
 import { useEffect, useState } from "react";
 import { Animated, Easing, Text, useWindowDimensions } from "react-native";
+import { IconeNivel } from "@/components/IconeNivel";
 import { useEstilosCelebracao } from "@/styles/components/celebracao";
 
 type Props = {
   frase: string;
   subtitulo: string;
+  linhaSemana?: string;
+  nivel?: number;
+  nivelAnterior?: number;
 };
+
+const TROCA_ICONE_MS = 700;
 
 const EXPLOSOES = [
   { x: 0.25, y: 0.28, atraso: 0, cor: "#FF7A45", raio: 90 },
@@ -95,11 +101,19 @@ function Explosao({ x, y, atraso, cor, raio }: PropsExplosao) {
   );
 }
 
-export function Celebracao({ frase, subtitulo }: Props) {
+export function Celebracao({
+  frase,
+  subtitulo,
+  linhaSemana,
+  nivel,
+  nivelAnterior,
+}: Props) {
   const estilos = useEstilosCelebracao();
   const { width, height } = useWindowDimensions();
   const [aparecer] = useState(() => new Animated.Value(0));
   const [pulo] = useState(() => new Animated.Value(0));
+  const [pop] = useState(() => new Animated.Value(1));
+  const [exibido, setExibido] = useState(nivelAnterior ?? nivel);
 
   useEffect(() => {
     const animacao = Animated.parallel([
@@ -118,6 +132,28 @@ export function Celebracao({ frase, subtitulo }: Props) {
     animacao.start();
     return () => animacao.stop();
   }, [aparecer, pulo]);
+
+  useEffect(() => {
+    if (nivel === undefined || nivelAnterior === undefined) return;
+
+    let animacao: Animated.CompositeAnimation | undefined;
+    const temporizador = setTimeout(() => {
+      setExibido(nivel);
+      pop.setValue(0.5);
+      animacao = Animated.spring(pop, {
+        toValue: 1,
+        friction: 3,
+        tension: 140,
+        useNativeDriver: true,
+      });
+      animacao.start();
+    }, TROCA_ICONE_MS);
+
+    return () => {
+      clearTimeout(temporizador);
+      animacao?.stop();
+    };
+  }, [nivel, nivelAnterior, pop]);
 
   return (
     <Animated.View style={[estilos.fundo, { opacity: aparecer }]}>
@@ -147,9 +183,20 @@ export function Celebracao({ frase, subtitulo }: Props) {
           },
         ]}
       >
-        <Text style={estilos.emoji}>🎉</Text>
+        {exibido === undefined ? (
+          <Text style={estilos.emoji}>🎉</Text>
+        ) : (
+          <Animated.View
+            style={[estilos.iconeNivel, { transform: [{ scale: pop }] }]}
+          >
+            <IconeNivel nivel={exibido} tamanho={120} />
+          </Animated.View>
+        )}
         <Text style={estilos.frase}>{frase}</Text>
         <Text style={estilos.subtitulo}>{subtitulo}</Text>
+        {linhaSemana !== undefined && (
+          <Text style={estilos.semana}>{linhaSemana}</Text>
+        )}
       </Animated.View>
     </Animated.View>
   );
