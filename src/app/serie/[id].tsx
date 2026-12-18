@@ -8,7 +8,7 @@ import { Celebracao } from "@/components/Celebracao";
 import { Cronometro } from "@/components/cronometro";
 import { EditarExercicio } from "@/components/EditarExercicio";
 import type { Conquista } from "@/gamificacao/conquistas";
-import { confeteDoNivel } from "@/gamificacao/confetes";
+import { confeteAleatorio } from "@/gamificacao/confetes";
 import { frasesDisponiveis } from "@/gamificacao/frases";
 import { concluirTreinoComXp } from "@/gamificacao/progresso";
 import type { Recompensa } from "@/gamificacao/recompensas";
@@ -119,7 +119,7 @@ export default function DetalheSerie() {
     setTextoSemana(mensagemSemana ?? "");
     setPremios(novosPremios);
     setConquistas(novasConquistas);
-    setCoresConfete(confeteDoNivel(depois.nivel).cores);
+    setCoresConfete(confeteAleatorio().cores);
     setSubida(
       subiuDeNivel ? { anterior: antes.nivel, novo: depois.nivel } : null
     );

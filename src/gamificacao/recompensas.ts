@@ -1,5 +1,5 @@
 import { BONECOS } from "@/gamificacao/bonecos";
-import { CONFETES } from "@/gamificacao/confetes";
+import { NIVEIS_ESCUDO } from "@/gamificacao/escudos";
 import { PACOTES_FRASES } from "@/gamificacao/frases";
 import { TITULOS } from "@/gamificacao/titulos";
 
@@ -8,8 +8,8 @@ export type TipoRecompensa =
   | "fundo"
   | "boneco"
   | "frase"
-  | "confete"
-  | "titulo";
+  | "titulo"
+  | "escudo";
 
 export type Recompensa = {
   tipo: TipoRecompensa;
@@ -28,8 +28,8 @@ export const ICONES_RECOMPENSA: Record<TipoRecompensa, string> = {
   fundo: "🖼️",
   boneco: "🧍",
   frase: "💬",
-  confete: "🎊",
   titulo: "🏅",
+  escudo: "🛡️",
 };
 
 const FIXAS: Recompensa[] = [
@@ -54,6 +54,10 @@ const FIXAS: Recompensa[] = [
   { tipo: "paleta", id: "dourado", nome: "Paleta Dourado", nivel: 30 },
   { tipo: "fundo", id: "ouro", nome: "Fundo Ouro", nivel: 40 },
   { tipo: "fundo", id: "lenda", nome: "Fundo Lenda", nivel: 50 },
+  { tipo: "fundo", id: "esmeralda", nome: "Fundo Esmeralda", nivel: 65 },
+  { tipo: "fundo", id: "safira", nome: "Fundo Safira", nivel: 75 },
+  { tipo: "fundo", id: "rubi", nome: "Fundo Rubi", nivel: 85 },
+  { tipo: "fundo", id: "cristal", nome: "Fundo Cristal", nivel: 95 },
 ];
 
 export const RECOMPENSAS: Recompensa[] = [
@@ -74,20 +78,20 @@ export const RECOMPENSAS: Recompensa[] = [
       nivel: p.nivel,
     }),
   ),
-  ...CONFETES.map(
-    (c): Recompensa => ({
-      tipo: "confete",
-      id: c.id,
-      nome: `Confete ${c.nome}`,
-      nivel: c.nivel,
-    }),
-  ),
   ...TITULOS.map(
     (t): Recompensa => ({
       tipo: "titulo",
       id: t.id,
       nome: `Título ${t.nome}`,
       nivel: t.nivel,
+    }),
+  ),
+  ...NIVEIS_ESCUDO.map(
+    (nivel): Recompensa => ({
+      tipo: "escudo",
+      id: `nivel-${nivel}`,
+      nome: "Escudo de sequência",
+      nivel,
     }),
   ),
 ].sort((a, b) => a.nivel - b.nivel);

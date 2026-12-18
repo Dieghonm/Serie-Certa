@@ -10,8 +10,9 @@ import {
   XP_POR_SEMANA_SEGUIDA,
   XP_TREINO_CONCLUIDO,
 } from "@/gamificacao/balanceamento";
+import { analisarSemanas } from "@/gamificacao/escudos";
 import { calcularNivel, type InfoNivel } from "@/gamificacao/nivel";
-import { diasPorSemana, inicioDaSemana, semanaAnterior } from "@/gamificacao/semana";
+import { diasPorSemana, inicioDaSemana } from "@/gamificacao/semana";
 import type { Dificuldade } from "@/types/exercicio";
 
 export type ExercicioParaXp = {
@@ -36,6 +37,7 @@ type Entrada = {
   xpTotalAtual: number;
   datasAnteriores: string[];
   hoje: string;
+  escudosBonus?: number;
 };
 
 export function xpDoExercicio({ dificuldade, cardio }: ExercicioParaXp): number {
@@ -56,6 +58,7 @@ export function calcularGanhoTreino({
   xpTotalAtual,
   datasAnteriores,
   hoje,
+  escudosBonus = 0,
 }: Entrada): GanhoXp {
   if (datasAnteriores.includes(hoje)) {
     return {
@@ -86,15 +89,10 @@ export function calcularGanhoTreino({
   if (diasNaSemana === DIAS_META_SEMANA) {
     metaSemana = XP_META_SEMANA;
 
-    let seguidas = 0;
-    let semana = semanaAnterior(semanaAtual);
-    while (
-      seguidas < MAX_SEMANAS_SEGUIDAS &&
-      (porSemana.get(semana) ?? 0) >= DIAS_META_SEMANA
-    ) {
-      seguidas += 1;
-      semana = semanaAnterior(semana);
-    }
+    const seguidas = Math.min(
+      analisarSemanas(datasAnteriores, hoje, escudosBonus).semanasSeguidasAteAnterior,
+      MAX_SEMANAS_SEGUIDAS,
+    );
     constancia = seguidas * XP_POR_SEMANA_SEGUIDA;
   } else if (diasNaSemana > DIAS_META_SEMANA) {
     diasExtras = XP_DIA_EXTRA;

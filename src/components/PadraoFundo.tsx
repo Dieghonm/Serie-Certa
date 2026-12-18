@@ -6,6 +6,7 @@ import Svg, {
   G,
   Path,
   Pattern,
+  Polygon,
   Rect,
 } from "react-native-svg";
 import type { PadraoFundo as Padrao } from "@/styles/fundos";
@@ -113,7 +114,30 @@ function Tile({ tipo, cor, detalhe }: PropsFigura & { tipo: Padrao["tipo"] }) {
       );
     case "escovado":
       return <Rect x={0} y={0} width={LADO_ESCOVADO} height={1.2} fill={cor} />;
+    case "vitreo":
+      return null;
   }
+}
+
+function Vitreo({ padrao }: { padrao: Padrao }) {
+  const o = padrao.opacidade;
+
+  return (
+    <Svg
+      style={StyleSheet.absoluteFill}
+      width="100%"
+      height="100%"
+      viewBox="0 0 100 100"
+      preserveAspectRatio="none"
+      pointerEvents="none"
+    >
+      <Rect x={0} y={0} width={100} height={35} fill={padrao.cor} opacity={0.05 * o} />
+      <Polygon points="20,0 45,0 15,100 -10,100" fill={padrao.cor} opacity={0.1 * o} />
+      <Polygon points="55,0 62,0 32,100 25,100" fill={padrao.cor} opacity={0.14 * o} />
+      <Polygon points="75,0 105,0 75,100 45,100" fill={padrao.cor} opacity={0.07 * o} />
+      <Polygon points="88,0 92,0 62,100 58,100" fill={padrao.cor} opacity={0.12 * o} />
+    </Svg>
+  );
 }
 
 type Props = {
@@ -122,6 +146,8 @@ type Props = {
 };
 
 export function PadraoFundo({ padrao, escala = 1 }: Props) {
+  if (padrao.tipo === "vitreo") return <Vitreo padrao={padrao} />;
+
   const base = padrao.tipo === "escovado" ? LADO_ESCOVADO : LADO;
   const lado = base * escala;
   const id = `padrao-${padrao.tipo}-${Math.round(escala * 100)}`;

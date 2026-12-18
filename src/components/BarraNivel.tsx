@@ -35,22 +35,26 @@ function PontosSemana({ cor, feitos, meta }: PropsPontos) {
   );
 }
 
-function legendaDaSemana(semana: ProgressoSemana): string {
+function legendaDaSemana(semana: ProgressoSemana, escudos: number): string {
   const base = semana.metaCumprida
     ? "Meta da semana cumprida"
     : `${semana.diasNaSemana}/${semana.meta} esta semana`;
   const seguidas = semana.semanasSeguidas;
-  if (seguidas === 0) return base;
-  return `${base} · ${seguidas} ${seguidas === 1 ? "semana seguida" : "semanas seguidas"}`;
+  const sequencia =
+    seguidas === 0
+      ? base
+      : `${base} · ${seguidas} ${seguidas === 1 ? "semana seguida" : "semanas seguidas"}`;
+  return escudos > 0 ? `${sequencia} · 🛡️ ${escudos}` : sequencia;
 }
 
 type Props = {
   info: InfoNivel;
   semana?: ProgressoSemana;
+  escudos?: number;
   onPress?: () => void;
 };
 
-export function BarraNivel({ info, semana, onPress }: Props) {
+export function BarraNivel({ info, semana, escudos = 0, onPress }: Props) {
   const estilos = useEstilosBarraNivel();
   const { cores } = useTema();
   const cor = corDoNivel(info.nivel);
@@ -95,7 +99,7 @@ export function BarraNivel({ info, semana, onPress }: Props) {
               feitos={Math.min(semana.diasNaSemana, semana.meta)}
               meta={semana.meta}
             />
-            <Text style={estilos.legenda}>{legendaDaSemana(semana)}</Text>
+            <Text style={estilos.legenda}>{legendaDaSemana(semana, escudos)}</Text>
           </View>
         )}
       </Degrade>

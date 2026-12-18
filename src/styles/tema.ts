@@ -36,6 +36,9 @@ export type Cores = {
   textoSobreDestaqueHeader: string;
 };
 
+const FUNDO_BASE = "#0B0F14";
+const VEU_PADRAO = "rgba(0, 0, 0, 0.18)";
+
 function comAlfa(hex: string, alfa: number): string {
   const n = parseInt(hex.slice(1), 16);
   return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${alfa})`;
@@ -44,12 +47,11 @@ function comAlfa(hex: string, alfa: number): string {
 type BasePaleta = {
   primaria: string;
   notas: string;
-  fundoBase: string;
   cartao: string;
   header: string;
 };
 
-function paletaEscura({ primaria, notas, fundoBase, cartao, header }: BasePaleta): Cores {
+function paletaEscura({ primaria, notas, cartao, header }: BasePaleta): Cores {
   return {
     primaria,
     primariaClara: comAlfa(primaria, 0.22),
@@ -59,8 +61,8 @@ function paletaEscura({ primaria, notas, fundoBase, cartao, header }: BasePaleta
     azulClaro: comAlfa(notas, 0.22),
 
     fundo: "transparent",
-    fundoBase,
-    veu: comAlfa(fundoBase, 0.35),
+    fundoBase: FUNDO_BASE,
+    veu: VEU_PADRAO,
 
     cartao: comAlfa(cartao, 0.78),
     superficie: "rgba(255, 255, 255, 0.09)",
@@ -88,7 +90,6 @@ function paletaEscura({ primaria, notas, fundoBase, cartao, header }: BasePaleta
 const laranja = paletaEscura({
   primaria: "#FFA05C",
   notas: "#7CC4FF",
-  fundoBase: "#5A2316",
   cartao: "#6E3321",
   header: "#7A3922",
 });
@@ -130,7 +131,6 @@ const roxo: Cores = {
 const oceano = paletaEscura({
   primaria: "#5CCBFF",
   notas: "#FFB35C",
-  fundoBase: "#0E3B5E",
   cartao: "#15507F",
   header: "#175C92",
 });
@@ -138,7 +138,6 @@ const oceano = paletaEscura({
 const floresta = paletaEscura({
   primaria: "#6FE3A0",
   notas: "#7CC4FF",
-  fundoBase: "#14452F",
   cartao: "#1D5C3F",
   header: "#236C49",
 });
@@ -146,7 +145,6 @@ const floresta = paletaEscura({
 const rosa = paletaEscura({
   primaria: "#FF86BF",
   notas: "#8FC2FF",
-  fundoBase: "#5B1E40",
   cartao: "#732A52",
   header: "#86335F",
 });
@@ -154,7 +152,6 @@ const rosa = paletaEscura({
 const dourado = paletaEscura({
   primaria: "#FFCB47",
   notas: "#7CC4FF",
-  fundoBase: "#524413",
   cartao: "#675619",
   header: "#75621D",
 });

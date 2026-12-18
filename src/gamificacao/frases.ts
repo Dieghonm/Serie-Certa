@@ -29,10 +29,43 @@ export const PACOTES_FRASES: PacoteFrases[] = [
     ],
   },
   {
+    id: "foco",
+    nome: "Foco",
+    nivel: 7,
+    frases: [
+      "Mente forte!",
+      "Um passo de cada vez!",
+      "Treino feito, cabeça leve!",
+      "Rotina é poder!",
+    ],
+  },
+  {
     id: "forca",
     nome: "Força",
     nivel: 16,
     frases: ["Monstro!", "Nível bruto!", "Esse é o caminho!", "Ferro pago!"],
+  },
+  {
+    id: "garra",
+    nome: "Garra",
+    nivel: 22,
+    frases: [
+      "Sem moleza!",
+      "Suor bem investido!",
+      "Hoje foi dia de garra!",
+      "Pesado e firme!",
+    ],
+  },
+  {
+    id: "resistencia",
+    nome: "Resistência",
+    nivel: 32,
+    frases: [
+      "Fôlego de campeão!",
+      "Aguentou firme!",
+      "Resistência é tudo!",
+      "Mais forte que ontem!",
+    ],
   },
   {
     id: "lenda",
@@ -43,6 +76,28 @@ export const PACOTES_FRASES: PacoteFrases[] = [
       "Imparável!",
       "Ninguém te segura!",
       "Disciplina é tudo!",
+    ],
+  },
+  {
+    id: "imortal",
+    nome: "Imortal",
+    nivel: 70,
+    frases: [
+      "Inabalável!",
+      "Seu nome é constância!",
+      "Anos de ferro!",
+      "Respeito total!",
+    ],
+  },
+  {
+    id: "gloria",
+    nome: "Glória",
+    nivel: 90,
+    frases: [
+      "Glória eterna!",
+      "Você é o exemplo!",
+      "No topo da montanha!",
+      "Mestre da disciplina!",
     ],
   },
 ];

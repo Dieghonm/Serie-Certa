@@ -2,7 +2,7 @@ import type { TomTema } from "@/styles/tema";
 import { useFundoSalvo, useNomeTema } from "@/utils/preferencias";
 
 export type PadraoFundo = {
-  tipo: "cachorro" | "gato" | "porquinho" | "escovado";
+  tipo: "cachorro" | "gato" | "porquinho" | "escovado" | "vitreo";
   cor: string;
   detalhe: string;
   opacidade: number;
@@ -107,7 +107,35 @@ export const FUNDOS: Fundo[] = [
     id: "lenda",
     nome: "Lenda",
     tom: "escuro",
-    degrade: ["#000000", "#1A0933", "#4A1A7A"],
+    diagonal: true,
+    degrade: ["#0A0418", "#2E1566", "#7F5BD0", "#C9B3FF", "#6B45BE", "#241150", "#0A0418"],
+    padrao: { tipo: "vitreo", cor: "#FFFFFF", detalhe: "#000000", opacidade: 1 },
+  },
+  {
+    id: "esmeralda",
+    nome: "Esmeralda",
+    tom: "escuro",
+    degrade: ["#04261B", "#0E7A55", "#5FE0B0"],
+  },
+  {
+    id: "safira",
+    nome: "Safira",
+    tom: "escuro",
+    degrade: ["#061233", "#1B3FA8", "#6FA3FF"],
+  },
+  {
+    id: "rubi",
+    nome: "Rubi",
+    tom: "escuro",
+    degrade: ["#2B0610", "#9E1B3A", "#FF6F8E"],
+  },
+  {
+    id: "cristal",
+    nome: "Cristal",
+    tom: "escuro",
+    diagonal: true,
+    degrade: ["#07222F", "#1E7FA0", "#BFEFFF", "#2A8FB0", "#082A38"],
+    padrao: { tipo: "vitreo", cor: "#FFFFFF", detalhe: "#000000", opacidade: 1 },
   },
 ];
 

@@ -1,5 +1,6 @@
 import { DIAS_META_SEMANA } from "@/gamificacao/balanceamento";
-import { diasPorSemana, inicioDaSemana, semanaAnterior } from "@/gamificacao/semana";
+import { analisarSemanas } from "@/gamificacao/escudos";
+import { diasPorSemana, inicioDaSemana } from "@/gamificacao/semana";
 import type { GanhoXp } from "@/gamificacao/xp";
 
 export type ProgressoSemana = {
@@ -12,18 +13,13 @@ export type ProgressoSemana = {
 export function calcularProgressoSemana(
   datas: string[],
   hoje: string,
+  escudosBonus = 0,
 ): ProgressoSemana {
   const porSemana = diasPorSemana(datas);
   const semanaAtual = inicioDaSemana(hoje);
   const diasNaSemana = porSemana.get(semanaAtual) ?? 0;
   const metaCumprida = diasNaSemana >= DIAS_META_SEMANA;
-
-  let semanasSeguidas = 0;
-  let semana = metaCumprida ? semanaAtual : semanaAnterior(semanaAtual);
-  while ((porSemana.get(semana) ?? 0) >= DIAS_META_SEMANA) {
-    semanasSeguidas += 1;
-    semana = semanaAnterior(semana);
-  }
+  const { semanasSeguidas } = analisarSemanas(datas, hoje, escudosBonus);
 
   return {
     diasNaSemana,

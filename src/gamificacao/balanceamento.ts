@@ -18,6 +18,9 @@ export const XP_DIA_EXTRA = 50;
 export const XP_POR_SEMANA_SEGUIDA = 25;
 export const MAX_SEMANAS_SEGUIDAS = 6;
 
+export const SEMANAS_POR_ESCUDO = 2;
+export const MAX_ESCUDOS = 3;
+
 export const XP_NIVEIS_INICIAIS = [200, 500, 550, 600];
 export const XP_NIVEL_SEGUINTE = 1400;
 export const XP_AUMENTO_POR_NIVEL = 15;

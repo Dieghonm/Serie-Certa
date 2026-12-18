@@ -8,6 +8,7 @@ import {
 } from "@/utils/armazenamento";
 import { chaveHoje } from "@/utils/datas";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
+import { analisarSemanas, escudosDeNivel } from "@/gamificacao/escudos";
 import { calcularNivel, type InfoNivel } from "@/gamificacao/nivel";
 import {
   calcularProgressoSemana,
@@ -24,6 +25,7 @@ export default function Inicio() {
   const [treinos, setTreinos] = useState<Treino[]>([]);
   const [conclusoes, setConclusoes] = useState<Conclusao[]>([]);
   const [nivel, setNivel] = useState<InfoNivel>(() => calcularNivel(0));
+  const [escudos, setEscudos] = useState(0);
   const [semana, setSemana] = useState<ProgressoSemana>(() =>
     calcularProgressoSemana([], chaveHoje())
   );
@@ -38,13 +40,15 @@ export default function Inicio() {
 
         const lista = await listarConclusoes();
         setConclusoes(lista);
-        setSemana(
-          calcularProgressoSemana(
-            lista.map((c) => c.data),
-            chaveHoje()
-          )
-        );
-        setNivel(calcularNivel(await lerXpTotal()));
+
+        const info = calcularNivel(await lerXpTotal());
+        const bonus = escudosDeNivel(info.nivel);
+        const datas = lista.map((c) => c.data);
+        const hoje = chaveHoje();
+
+        setNivel(info);
+        setSemana(calcularProgressoSemana(datas, hoje, bonus));
+        setEscudos(analisarSemanas(datas, hoje, bonus).escudos);
       }
       carregar();
     }, [])
@@ -55,6 +59,7 @@ export default function Inicio() {
       <BarraNivel
         info={nivel}
         semana={semana}
+        escudos={escudos}
         onPress={() => router.push("/perfil")}
       />
 

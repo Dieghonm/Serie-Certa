@@ -1,7 +1,9 @@
 import { DIAS_META_SEMANA } from "@/gamificacao/balanceamento";
+import { analisarSemanas, escudosDeNivel } from "@/gamificacao/escudos";
 import { calcularNivel } from "@/gamificacao/nivel";
 import { diasPorSemana, inicioDaSemana } from "@/gamificacao/semana";
 import type { Conclusao } from "@/types/treino";
+import { chaveHoje } from "@/utils/datas";
 
 export type Estatisticas = {
   treinos: number;
@@ -174,11 +176,11 @@ export function calcularEstatisticas(
 ): Estatisticas {
   const dias = [...new Set(conclusoes.map((c) => c.data))].sort();
   const porSemana = diasPorSemana(dias);
+  const nivel = calcularNivel(xpTotal).nivel;
 
-  const semanasCompletas = [...porSemana.entries()]
-    .filter(([, quantidade]) => quantidade >= DIAS_META_SEMANA)
-    .map(([semana]) => semana)
-    .sort();
+  const semanasCompletas = [...porSemana.values()].filter(
+    (quantidade) => quantidade >= DIAS_META_SEMANA,
+  ).length;
 
   const gruposPorSemana = new Map<string, Set<string>>();
   for (const c of conclusoes) {
@@ -191,16 +193,18 @@ export function calcularEstatisticas(
     gruposPorSemana.set(semana, grupos);
   }
 
+  const situacao = analisarSemanas(dias, chaveHoje(), escudosDeNivel(nivel));
+
   return {
     treinos: conclusoes.length,
     maiorSequenciaDias: maiorSequencia(dias.map(indiceDoDia), 1),
-    semanasCompletas: semanasCompletas.length,
-    maiorSequenciaSemanas: maiorSequencia(semanasCompletas.map(indiceDoDia), 7),
+    semanasCompletas,
+    maiorSequenciaSemanas: situacao.maiorSequencia,
     maxGruposNaSemana: Math.max(
       0,
       ...[...gruposPorSemana.values()].map((g) => g.size),
     ),
-    nivel: calcularNivel(xpTotal).nivel,
+    nivel,
   };
 }
 

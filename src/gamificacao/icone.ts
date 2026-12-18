@@ -1,16 +1,16 @@
 import { NIVEL_MAXIMO } from "@/gamificacao/balanceamento";
 
 export type FormatoNivel =
-  | "circulo"
-  | "quadrado"
-  | "hexagono"
+  | "anilha"
+  | "haltere"
+  | "kettlebell"
   | "escudo"
   | "estrela"
-  | "losango"
-  | "octogono"
-  | "coroa"
+  | "trofeu"
   | "chama"
-  | "raio";
+  | "coroa"
+  | "raio"
+  | "diamante";
 
 export type CorNivel = {
   nome: string;
@@ -20,28 +20,28 @@ export type CorNivel = {
 };
 
 export const FORMATOS: FormatoNivel[] = [
-  "circulo",
-  "quadrado",
-  "hexagono",
+  "anilha",
+  "haltere",
+  "kettlebell",
   "escudo",
   "estrela",
-  "losango",
-  "octogono",
-  "coroa",
+  "trofeu",
   "chama",
+  "coroa",
   "raio",
+  "diamante",
 ];
 
 export const CORES_NIVEL: CorNivel[] = [
-  { nome: "cinza", principal: "#7B8794", textoSobre: "#FFFFFF" },
-  { nome: "verde", principal: "#2FB56A", textoSobre: "#FFFFFF" },
+  { nome: "aço", principal: "#8A97A8", textoSobre: "#0B0F14" },
+  { nome: "verde", principal: "#34C77B", textoSobre: "#FFFFFF" },
   { nome: "azul", principal: "#3D8BFD", textoSobre: "#FFFFFF" },
+  { nome: "turquesa", principal: "#19C3B5", textoSobre: "#0B0F14" },
   { nome: "roxo", principal: "#8B5CF6", textoSobre: "#FFFFFF" },
   { nome: "rosa", principal: "#EC4899", textoSobre: "#FFFFFF" },
-  { nome: "laranja", principal: "#FF7A45", textoSobre: "#0B0F14" },
+  { nome: "laranja", principal: "#FF8A3D", textoSobre: "#0B0F14" },
   { nome: "vermelho", principal: "#E5484D", textoSobre: "#FFFFFF" },
   { nome: "dourado", principal: "#F5B82E", textoSobre: "#0B0F14" },
-  { nome: "prata", principal: "#C5CDD8", textoSobre: "#0B0F14" },
   {
     nome: "arco-íris",
     principal: "#A35CFF",

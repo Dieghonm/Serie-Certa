@@ -6,6 +6,7 @@ import { IconeNivel } from "@/components/IconeNivel";
 import { Seletor } from "@/components/Seletor";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
 import { CONQUISTAS, conquistasCumpridas } from "@/gamificacao/conquistas";
+import { analisarSemanas, escudosDeNivel } from "@/gamificacao/escudos";
 import { corDoNivel } from "@/gamificacao/icone";
 import { calcularNivel, xpTotalDoNivel } from "@/gamificacao/nivel";
 import { calcularProgressoSemana } from "@/gamificacao/progressoSemana";
@@ -65,10 +66,10 @@ export default function Perfil() {
   const info = calcularNivel(dados.xpTotal);
   const cor = corDoNivel(info.nivel);
   const titulo = tituloDoNivel(info.nivel);
-  const semana = calcularProgressoSemana(
-    dados.conclusoes.map((c) => c.data),
-    chaveHoje()
-  );
+  const datas = dados.conclusoes.map((c) => c.data);
+  const bonus = escudosDeNivel(info.nivel);
+  const semana = calcularProgressoSemana(datas, chaveHoje(), bonus);
+  const situacao = analisarSemanas(datas, chaveHoje(), bonus);
   const marco = proximoMarco(info.nivel);
   const faltamNivel = info.xpNecessario - info.xpNoNivel;
   const idsProximos = new Set(
@@ -113,6 +114,24 @@ export default function Perfil() {
         </View>
 
         <Text style={estilos.faltam}>{textoFaltam}</Text>
+      </View>
+
+      <View style={estilos.cartao}>
+        <Text style={estilos.titulo}>Escudos de sequência</Text>
+        <View style={estilos.premioLinha}>
+          <Text style={estilos.premioIcone}>🛡️</Text>
+          <Text style={estilos.premioNome}>{`${situacao.escudos} disponível(is)`}</Text>
+        </View>
+        <Text style={estilos.premioInfo}>
+          Você ganha 1 escudo a cada 2 semanas seguidas com a meta cumprida (até 3
+          guardados) e alguns níveis também dão um. Quando uma semana termina sem a
+          meta, um escudo é usado e a sequência continua.
+        </Text>
+        {situacao.protegidas > 0 && (
+          <Text style={estilos.premioInfo}>
+            {`Semanas protegidas até agora: ${situacao.protegidas}`}
+          </Text>
+        )}
       </View>
 
       <View style={estilos.cartao}>

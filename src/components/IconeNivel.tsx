@@ -3,6 +3,7 @@ import { Animated, Easing, Text, View } from "react-native";
 import Svg, {
   Circle,
   Defs,
+  G,
   LinearGradient,
   Path,
   Polygon,
@@ -21,29 +22,29 @@ const ID_DEGRADE = "degradeIcone";
 const COR_BRILHO = "#FFD966";
 
 const AJUSTE_TEXTO: Record<FormatoNivel, number> = {
-  circulo: 0,
-  quadrado: 0,
-  hexagono: 0,
+  anilha: 0,
+  haltere: 0,
+  kettlebell: 0.13,
   escudo: -0.02,
   estrela: 0.05,
-  losango: 0,
-  octogono: 0,
-  coroa: 0.22,
+  trofeu: -0.17,
   chama: 0.2,
+  coroa: 0.22,
   raio: 0,
+  diamante: -0.08,
 };
 
 const ESCALA_TEXTO: Record<FormatoNivel, number> = {
-  circulo: 1,
-  quadrado: 1,
-  hexagono: 1,
+  anilha: 1,
+  haltere: 0.6,
+  kettlebell: 0.9,
   escudo: 1,
   estrela: 0.75,
-  losango: 1,
-  octogono: 1,
-  coroa: 0.8,
+  trofeu: 0.7,
   chama: 0.8,
+  coroa: 0.8,
   raio: 0.75,
+  diamante: 0.8,
 };
 
 function pontosEstrela(pontas: number, externo: number, interno: number): string {
@@ -67,12 +68,48 @@ type PropsForma = {
 
 function Forma({ formato, preenchimento }: PropsForma) {
   switch (formato) {
-    case "circulo":
-      return <Circle cx={50} cy={50} r={46} fill={preenchimento} />;
-    case "quadrado":
-      return <Rect x={6} y={6} width={88} height={88} rx={22} fill={preenchimento} />;
-    case "hexagono":
-      return <Polygon points="50,4 90,27 90,73 50,96 10,73 10,27" fill={preenchimento} />;
+    case "anilha":
+      return (
+        <>
+          <Circle cx={50} cy={50} r={46} fill={preenchimento} />
+          <Circle
+            cx={50}
+            cy={50}
+            r={44}
+            fill="none"
+            stroke="rgba(255, 255, 255, 0.25)"
+            strokeWidth={2}
+          />
+          <Circle
+            cx={50}
+            cy={50}
+            r={37}
+            fill="none"
+            stroke="rgba(0, 0, 0, 0.22)"
+            strokeWidth={3}
+          />
+        </>
+      );
+    case "haltere":
+      return (
+        <G>
+          <Rect x={3} y={22} width={13} height={56} rx={5} fill={preenchimento} />
+          <Rect x={16} y={30} width={9} height={40} rx={3} fill={preenchimento} />
+          <Rect x={25} y={33} width={50} height={34} rx={5} fill={preenchimento} />
+          <Rect x={75} y={30} width={9} height={40} rx={3} fill={preenchimento} />
+          <Rect x={84} y={22} width={13} height={56} rx={5} fill={preenchimento} />
+        </G>
+      );
+    case "kettlebell":
+      return (
+        <G>
+          <Path
+            d="M32 38 C32 4 68 4 68 38 L58 38 C58 16 42 16 42 38 Z"
+            fill={preenchimento}
+          />
+          <Circle cx={50} cy={64} r={33} fill={preenchimento} />
+        </G>
+      );
     case "escudo":
       return (
         <Path
@@ -82,15 +119,32 @@ function Forma({ formato, preenchimento }: PropsForma) {
       );
     case "estrela":
       return <Polygon points={PONTOS_ESTRELA} fill={preenchimento} />;
-    case "losango":
-      return <Polygon points="50,3 95,50 50,97 5,50" fill={preenchimento} />;
-    case "octogono":
+    case "trofeu":
       return (
-        <Polygon points="31,4 69,4 96,31 96,69 69,96 31,96 4,69 4,31" fill={preenchimento} />
-      );
-    case "coroa":
-      return (
-        <Path d="M6 84 L6 28 L29 50 L50 12 L71 50 L94 28 L94 84 Z" fill={preenchimento} />
+        <G>
+          <Path
+            d="M24 6 H76 V36 C76 54 64 64 50 64 C36 64 24 54 24 36 Z"
+            fill={preenchimento}
+          />
+          <Path
+            d="M24 14 H10 V26 C10 38 18 44 26 46"
+            fill="none"
+            stroke={preenchimento}
+            strokeWidth={6}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <Path
+            d="M76 14 H90 V26 C90 38 82 44 74 46"
+            fill="none"
+            stroke={preenchimento}
+            strokeWidth={6}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <Rect x={44} y={64} width={12} height={14} fill={preenchimento} />
+          <Rect x={26} y={78} width={48} height={16} rx={5} fill={preenchimento} />
+        </G>
       );
     case "chama":
       return (
@@ -99,8 +153,25 @@ function Forma({ formato, preenchimento }: PropsForma) {
           fill={preenchimento}
         />
       );
+    case "coroa":
+      return (
+        <Path d="M6 84 L6 28 L29 50 L50 12 L71 50 L94 28 L94 84 Z" fill={preenchimento} />
+      );
     case "raio":
       return <Polygon points="58,2 20,54 45,54 38,98 82,42 56,42" fill={preenchimento} />;
+    case "diamante":
+      return (
+        <>
+          <Polygon points="26,8 74,8 96,36 50,94 4,36" fill={preenchimento} />
+          <Path
+            d="M4 36 H96 M26 8 L38 36 L50 94 L62 36 L74 8"
+            fill="none"
+            stroke="rgba(255, 255, 255, 0.3)"
+            strokeWidth={2}
+            strokeLinejoin="round"
+          />
+        </>
+      );
   }
 }
 
@@ -165,7 +236,14 @@ export function IconeNivel({ nivel, tamanho = 52 }: Props) {
       <Svg width={tamanho} height={tamanho} viewBox="0 0 100 100">
         {degrade !== undefined && (
           <Defs>
-            <LinearGradient id={ID_DEGRADE} x1="0" y1="0" x2="1" y2="1">
+            <LinearGradient
+              id={ID_DEGRADE}
+              gradientUnits="userSpaceOnUse"
+              x1="0"
+              y1="0"
+              x2="100"
+              y2="100"
+            >
               {degrade.map((c, i) => (
                 <Stop key={c} offset={i / (degrade.length - 1)} stopColor={c} />
               ))}
