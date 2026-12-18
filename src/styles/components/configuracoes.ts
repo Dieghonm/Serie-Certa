@@ -45,6 +45,8 @@ export const useEstilosConfiguracoes = criarEstilos((cores) => ({
     alignItems: "center",
     justifyContent: "center",
   },
+  previaCabeca: { backgroundColor: cores.superficie },
+  textoPrevia: { fontSize: 28 },
   pontoPrevia: {
     width: 24,
     height: 24,

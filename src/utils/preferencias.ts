@@ -14,7 +14,6 @@ export const NOMES_TEMA = [
   "ameixa",
   "terracota",
   "dourado",
-
 ] as const;
 export type NomeTema = (typeof NOMES_TEMA)[number];
 
@@ -22,6 +21,7 @@ const CHAVE_GENERO = "serie-certa:genero";
 const CHAVE_TEMA = "serie-certa:tema";
 const CHAVE_FUNDO = "serie-certa:fundo";
 const CHAVE_BONECO = "serie-certa:boneco";
+const CHAVE_CABECA = "serie-certa:cabeca";
 
 const ouvintes = new Set<() => void>();
 
@@ -109,4 +109,23 @@ export function salvarBoneco(id: string): void {
 
 export function useBonecoSalvo(): string | null {
   return useSyncExternalStore(assinar, lerBonecoSalvo, lerBonecoSalvo);
+}
+
+let cabecaAtual: string | null | undefined = undefined;
+
+export function lerCabecaSalva(): string | null {
+  if (cabecaAtual === undefined) {
+    cabecaAtual = ler(CHAVE_CABECA);
+  }
+  return cabecaAtual;
+}
+
+export function salvarCabeca(id: string): void {
+  cabecaAtual = id;
+  gravar(CHAVE_CABECA, id);
+  avisar();
+}
+
+export function useCabecaSalva(): string | null {
+  return useSyncExternalStore(assinar, lerCabecaSalva, lerCabecaSalva);
 }

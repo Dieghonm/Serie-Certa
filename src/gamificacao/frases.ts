@@ -31,7 +31,7 @@ export const PACOTES_FRASES: PacoteFrases[] = [
   {
     id: "foco",
     nome: "Foco",
-    nivel: 7,
+    nivel: 8,
     frases: [
       "Mente forte!",
       "Um passo de cada vez!",
@@ -42,13 +42,13 @@ export const PACOTES_FRASES: PacoteFrases[] = [
   {
     id: "forca",
     nome: "Força",
-    nivel: 16,
+    nivel: 17,
     frases: ["Monstro!", "Nível bruto!", "Esse é o caminho!", "Ferro pago!"],
   },
   {
     id: "garra",
     nome: "Garra",
-    nivel: 22,
+    nivel: 24,
     frases: [
       "Sem moleza!",
       "Suor bem investido!",
@@ -92,7 +92,7 @@ export const PACOTES_FRASES: PacoteFrases[] = [
   {
     id: "gloria",
     nome: "Glória",
-    nivel: 90,
+    nivel: 88,
     frases: [
       "Glória eterna!",
       "Você é o exemplo!",

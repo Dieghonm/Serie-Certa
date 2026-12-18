@@ -14,6 +14,8 @@ export const useEstilosMapaMuscular = criarEstilos((cores) => ({
     justifyContent: "center",
     gap: espacamentos.medio,
   },
+  sobreposicao: { position: "absolute" },
+  imagemCabeca: { width: "100%", height: "100%" },
   legenda: {
     flexDirection: "row",
     justifyContent: "center",
