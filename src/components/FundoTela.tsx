@@ -2,8 +2,9 @@ import { ReactNode } from "react";
 import { View } from "react-native";
 import { Image } from "expo-image";
 import { LinearGradient } from "expo-linear-gradient";
+import { PadraoFundo } from "@/components/PadraoFundo";
 import { useEstilosFundoTela } from "@/styles/components/fundoTela";
-import { useFundo } from "@/styles/fundos";
+import { direcaoDegrade, useFundo } from "@/styles/fundos";
 import { useTema } from "@/styles/tema";
 
 const VEU_FORTE_ESCURO = "rgba(11, 15, 20, 0.72)";
@@ -32,8 +33,13 @@ export function FundoTela({ children }: { children: ReactNode }) {
         />
       )}
       {fundo.degrade !== undefined && (
-        <LinearGradient colors={fundo.degrade} style={estilos.imagem} />
+        <LinearGradient
+          colors={fundo.degrade}
+          {...direcaoDegrade(fundo)}
+          style={estilos.imagem}
+        />
       )}
+      {fundo.padrao !== undefined && <PadraoFundo padrao={fundo.padrao} />}
       <View style={[estilos.veu, { backgroundColor: veu }]} />
       {children}
     </View>

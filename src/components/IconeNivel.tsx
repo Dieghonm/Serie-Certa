@@ -28,9 +28,22 @@ const AJUSTE_TEXTO: Record<FormatoNivel, number> = {
   estrela: 0.05,
   losango: 0,
   octogono: 0,
-  coroa: 0.07,
-  chama: 0.12,
+  coroa: 0.22,
+  chama: 0.2,
   raio: 0,
+};
+
+const ESCALA_TEXTO: Record<FormatoNivel, number> = {
+  circulo: 1,
+  quadrado: 1,
+  hexagono: 1,
+  escudo: 1,
+  estrela: 0.75,
+  losango: 1,
+  octogono: 1,
+  coroa: 0.8,
+  chama: 0.8,
+  raio: 0.75,
 };
 
 function pontosEstrela(pontas: number, externo: number, interno: number): string {
@@ -45,7 +58,7 @@ function pontosEstrela(pontas: number, externo: number, interno: number): string
   return pontos.join(" ");
 }
 
-const PONTOS_ESTRELA = pontosEstrela(5, 48, 21);
+const PONTOS_ESTRELA = pontosEstrela(5, 48, 27);
 
 type PropsForma = {
   formato: FormatoNivel;
@@ -105,7 +118,8 @@ export function IconeNivel({ nivel, tamanho = 52 }: Props) {
   const brilhante = nivelBrilhante(nivel);
   const degrade = cor.degrade;
   const texto = String(nivel);
-  const tamanhoFonte = tamanho * (texto.length >= 3 ? 0.3 : 0.4);
+  const tamanhoFonte =
+    tamanho * (texto.length >= 3 ? 0.3 : 0.4) * ESCALA_TEXTO[formato];
 
   useEffect(() => {
     if (!brilhante) return;

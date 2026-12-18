@@ -1,15 +1,16 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { Modal, Pressable, ScrollView, Text, View } from "react-native";
+import { Modal, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { Image } from "expo-image";
 import { LinearGradient } from "expo-linear-gradient";
 import { Botao } from "@/components/Botao";
+import { PadraoFundo } from "@/components/PadraoFundo";
 import { Seletor } from "@/components/Seletor";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
 import { BONECOS } from "@/gamificacao/bonecos";
 import { calcularNivel } from "@/gamificacao/nivel";
 import { estaDesbloqueada, nivelDaRecompensa } from "@/gamificacao/recompensas";
 import { useEstilosConfiguracoes } from "@/styles/components/configuracoes";
-import { FUNDOS, useFundo, type Fundo } from "@/styles/fundos";
+import { FUNDOS, direcaoDegrade, useFundo, type Fundo } from "@/styles/fundos";
 import { PALETAS, useTema } from "@/styles/tema";
 import {
   salvarBoneco,
@@ -47,10 +48,21 @@ function PreviaFundo({ fundo }: { fundo: Fundo }) {
   if (fundo.imagem !== undefined) {
     return <Image source={fundo.imagem} style={estilos.previa} contentFit="cover" />;
   }
-  if (fundo.degrade !== undefined) {
-    return <LinearGradient colors={fundo.degrade} style={estilos.previa} />;
-  }
-  return <View style={estilos.previa} />;
+
+  return (
+    <View style={estilos.previa}>
+      {fundo.degrade !== undefined && (
+        <LinearGradient
+          colors={fundo.degrade}
+          {...direcaoDegrade(fundo)}
+          style={StyleSheet.absoluteFill}
+        />
+      )}
+      {fundo.padrao !== undefined && (
+        <PadraoFundo padrao={fundo.padrao} escala={0.45} />
+      )}
+    </View>
+  );
 }
 
 type PropsItem = {

@@ -1,5 +1,6 @@
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
+import { BotaoDev } from "@/components/BotaoDev";
 import { FundoTela } from "@/components/FundoTela";
 import { MenuCabecalho } from "@/components/MenuCabecalho";
 import { useTema } from "@/styles/tema";
@@ -33,6 +34,7 @@ export default function RootLayout() {
           options={{ title: "Série", headerRight: () => null }}
         />
       </Stack>
+      <BotaoDev />
     </>
   );
 }

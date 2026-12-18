@@ -44,9 +44,9 @@ export const CORES_NIVEL: CorNivel[] = [
   { nome: "prata", principal: "#C5CDD8", textoSobre: "#0B0F14" },
   {
     nome: "arco-íris",
-    principal: "#8B5CF6",
+    principal: "#A35CFF",
     textoSobre: "#FFFFFF",
-    degrade: ["#FF4D4D", "#FFA94D", "#FFE14D", "#4DDB7A", "#4DA6FF", "#B05CFF"],
+    degrade: ["#FF4FA3", "#FFB23D", "#3DDCB0", "#4D8DFF", "#A35CFF"],
   },
 ];
 

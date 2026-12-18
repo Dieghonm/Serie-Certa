@@ -2,41 +2,96 @@ import { useMemo } from "react";
 import { ImageStyle, StyleSheet, TextStyle, ViewStyle } from "react-native";
 import { NOMES_TEMA, type NomeTema, useNomeTema } from "@/utils/preferencias";
 
-const escuro = {
-  primaria: "#FF7A45",
-  primariaClara: "rgba(255, 122, 69, 0.18)",
-  textoSobrePrimaria: "#0B0F14",
+export type Cores = {
+  primaria: string;
+  primariaClara: string;
+  textoSobrePrimaria: string;
 
-  azul: "#4C9AFF",
-  azulClaro: "rgba(76, 154, 255, 0.18)",
+  azul: string;
+  azulClaro: string;
 
-  fundo: "transparent",
-  fundoBase: "#0B0F14",
-  veu: "rgba(11, 15, 20, 0.30)",
+  fundo: string;
+  fundoBase: string;
+  veu: string;
 
-  cartao: "rgba(16, 22, 30, 0.72)",
-  superficie: "rgba(255, 255, 255, 0.07)",
-  borda: "rgba(255, 255, 255, 0.12)",
+  cartao: string;
+  superficie: string;
+  borda: string;
 
-  cartaoSolido: "#131A22",
+  cartaoSolido: string;
 
-  texto: "#F5F7FA",
-  textoSecundario: "#A3AEBD",
+  texto: string;
+  textoSecundario: string;
 
-  perigo: "#F0566A",
-  perigoClaro: "rgba(240, 86, 106, 0.14)",
-  textoSobrePerigo: "#FFFFFF",
+  perigo: string;
+  perigoClaro: string;
+  textoSobrePerigo: string;
 
-  header: "#0B0F14",
-  textoHeader: "#F5F7FA",
-  textoHeaderSecundario: "#A3AEBD",
-  superficieHeader: "rgba(255, 255, 255, 0.07)",
-  bordaHeader: "rgba(255, 255, 255, 0.12)",
-  destaqueHeader: "#FF7A45",
-  textoSobreDestaqueHeader: "#0B0F14",
+  header: string;
+  textoHeader: string;
+  textoHeaderSecundario: string;
+  superficieHeader: string;
+  bordaHeader: string;
+  destaqueHeader: string;
+  textoSobreDestaqueHeader: string;
 };
 
-export type Cores = typeof escuro;
+function comAlfa(hex: string, alfa: number): string {
+  const n = parseInt(hex.slice(1), 16);
+  return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${alfa})`;
+}
+
+type BasePaleta = {
+  primaria: string;
+  notas: string;
+  fundoBase: string;
+  cartao: string;
+  header: string;
+};
+
+function paletaEscura({ primaria, notas, fundoBase, cartao, header }: BasePaleta): Cores {
+  return {
+    primaria,
+    primariaClara: comAlfa(primaria, 0.22),
+    textoSobrePrimaria: "#1B1410",
+
+    azul: notas,
+    azulClaro: comAlfa(notas, 0.22),
+
+    fundo: "transparent",
+    fundoBase,
+    veu: comAlfa(fundoBase, 0.35),
+
+    cartao: comAlfa(cartao, 0.78),
+    superficie: "rgba(255, 255, 255, 0.09)",
+    borda: "rgba(255, 255, 255, 0.18)",
+
+    cartaoSolido: cartao,
+
+    texto: "#FFFFFF",
+    textoSecundario: "rgba(255, 255, 255, 0.72)",
+
+    perigo: "#FF6B81",
+    perigoClaro: "rgba(255, 107, 129, 0.18)",
+    textoSobrePerigo: "#FFFFFF",
+
+    header,
+    textoHeader: "#FFFFFF",
+    textoHeaderSecundario: "rgba(255, 255, 255, 0.74)",
+    superficieHeader: "rgba(255, 255, 255, 0.13)",
+    bordaHeader: "rgba(255, 255, 255, 0.24)",
+    destaqueHeader: primaria,
+    textoSobreDestaqueHeader: "#1B1410",
+  };
+}
+
+const laranja = paletaEscura({
+  primaria: "#FFA05C",
+  notas: "#7CC4FF",
+  fundoBase: "#5A2316",
+  cartao: "#6E3321",
+  header: "#7A3922",
+});
 
 const roxo: Cores = {
   primaria: "#4E2C99",
@@ -72,21 +127,37 @@ const roxo: Cores = {
   textoSobreDestaqueHeader: "#2A1760",
 };
 
-function comAlfa(hex: string, alfa: number): string {
-  const n = parseInt(hex.slice(1), 16);
-  return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${alfa})`;
-}
+const oceano = paletaEscura({
+  primaria: "#5CCBFF",
+  notas: "#FFB35C",
+  fundoBase: "#0E3B5E",
+  cartao: "#15507F",
+  header: "#175C92",
+});
 
-function paletaEscura(primaria: string, notas: string = escuro.azul): Cores {
-  return {
-    ...escuro,
-    primaria,
-    primariaClara: comAlfa(primaria, 0.18),
-    azul: notas,
-    azulClaro: comAlfa(notas, 0.18),
-    destaqueHeader: primaria,
-  };
-}
+const floresta = paletaEscura({
+  primaria: "#6FE3A0",
+  notas: "#7CC4FF",
+  fundoBase: "#14452F",
+  cartao: "#1D5C3F",
+  header: "#236C49",
+});
+
+const rosa = paletaEscura({
+  primaria: "#FF86BF",
+  notas: "#8FC2FF",
+  fundoBase: "#5B1E40",
+  cartao: "#732A52",
+  header: "#86335F",
+});
+
+const dourado = paletaEscura({
+  primaria: "#FFCB47",
+  notas: "#7CC4FF",
+  fundoBase: "#524413",
+  cartao: "#675619",
+  header: "#75621D",
+});
 
 export type TomTema = "escuro" | "claro";
 
@@ -97,14 +168,14 @@ type Tema = {
   coresBoneco: { corpo: string; cabelo: string };
 };
 
-const BONECO_ESCURO = { corpo: "#3F3F3F", cabelo: "#BEBEBE" };
+const BONECO_ESCURO = { corpo: "#5A5A5A", cabelo: "#D2D2D2" };
 const BONECO_ROXO = { corpo: "#9C8FBC", cabelo: "#6F5F99" };
 
 const temas: Record<NomeTema, Tema> = {
   escuro: {
     nome: "escuro",
     tom: "escuro",
-    cores: escuro,
+    cores: laranja,
     coresBoneco: BONECO_ESCURO,
   },
   roxo: {
@@ -116,25 +187,25 @@ const temas: Record<NomeTema, Tema> = {
   azul: {
     nome: "azul",
     tom: "escuro",
-    cores: paletaEscura("#4C9AFF", "#FF7A45"),
+    cores: oceano,
     coresBoneco: BONECO_ESCURO,
   },
   verde: {
     nome: "verde",
     tom: "escuro",
-    cores: paletaEscura("#2FB56A"),
+    cores: floresta,
     coresBoneco: BONECO_ESCURO,
   },
   rosa: {
     nome: "rosa",
     tom: "escuro",
-    cores: paletaEscura("#EC4899"),
+    cores: rosa,
     coresBoneco: BONECO_ESCURO,
   },
   dourado: {
     nome: "dourado",
     tom: "escuro",
-    cores: paletaEscura("#F5B82E"),
+    cores: dourado,
     coresBoneco: BONECO_ESCURO,
   },
 };
