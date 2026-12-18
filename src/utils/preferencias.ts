@@ -3,7 +3,19 @@ import { gravar, ler } from "@/utils/chaveValor";
 
 export type Genero = "male" | "female";
 
-export const NOMES_TEMA = ["escuro", "roxo", "azul", "verde", "rosa", "dourado"] as const;
+export const NOMES_TEMA = [
+  "escuro",
+  "roxo",
+  "azul",
+  "vinho",
+  "verde",
+  "petroleo",
+  "rosa",
+  "ameixa",
+  "terracota",
+  "dourado",
+
+] as const;
 export type NomeTema = (typeof NOMES_TEMA)[number];
 
 const CHAVE_GENERO = "serie-certa:genero";
