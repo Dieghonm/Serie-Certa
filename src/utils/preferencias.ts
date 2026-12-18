@@ -9,6 +9,7 @@ export type NomeTema = (typeof NOMES_TEMA)[number];
 const CHAVE_GENERO = "serie-certa:genero";
 const CHAVE_TEMA = "serie-certa:tema";
 const CHAVE_FUNDO = "serie-certa:fundo";
+const CHAVE_BONECO = "serie-certa:boneco";
 
 const ouvintes = new Set<() => void>();
 
@@ -77,4 +78,23 @@ export function salvarFundo(id: string): void {
 
 export function useFundoSalvo(): string | null {
   return useSyncExternalStore(assinar, lerFundoSalvo, lerFundoSalvo);
+}
+
+let bonecoAtual: string | null | undefined = undefined;
+
+export function lerBonecoSalvo(): string | null {
+  if (bonecoAtual === undefined) {
+    bonecoAtual = ler(CHAVE_BONECO);
+  }
+  return bonecoAtual;
+}
+
+export function salvarBoneco(id: string): void {
+  bonecoAtual = id;
+  gravar(CHAVE_BONECO, id);
+  avisar();
+}
+
+export function useBonecoSalvo(): string | null {
+  return useSyncExternalStore(assinar, lerBonecoSalvo, lerBonecoSalvo);
 }

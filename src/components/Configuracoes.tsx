@@ -5,26 +5,38 @@ import { LinearGradient } from "expo-linear-gradient";
 import { Botao } from "@/components/Botao";
 import { Seletor } from "@/components/Seletor";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
+import { BONECOS } from "@/gamificacao/bonecos";
 import { calcularNivel } from "@/gamificacao/nivel";
 import { estaDesbloqueada, nivelDaRecompensa } from "@/gamificacao/recompensas";
 import { useEstilosConfiguracoes } from "@/styles/components/configuracoes";
 import { FUNDOS, useFundo, type Fundo } from "@/styles/fundos";
-import { PALETAS, useTema, type Cores } from "@/styles/tema";
-import { salvarFundo, salvarTema } from "@/utils/preferencias";
+import { PALETAS, useTema } from "@/styles/tema";
+import {
+  salvarBoneco,
+  salvarFundo,
+  salvarTema,
+  useBonecoSalvo,
+} from "@/utils/preferencias";
 
-type Aba = "fundos" | "paletas";
+type Aba = "fundos" | "paletas" | "bonecos";
 
 const ABAS: { valor: Aba; rotulo: string }[] = [
   { valor: "fundos", rotulo: "Fundos" },
   { valor: "paletas", rotulo: "Paletas" },
+  { valor: "bonecos", rotulo: "Bonecos" },
 ];
 
-function PreviaPaleta({ cores }: { cores: Cores }) {
+type PropsPreviaCores = {
+  fundo: string;
+  ponto: string;
+};
+
+function PreviaCores({ fundo, ponto }: PropsPreviaCores) {
   const estilos = useEstilosConfiguracoes();
 
   return (
-    <View style={[estilos.previa, { backgroundColor: cores.header }]}>
-      <View style={[estilos.pontoPrevia, { backgroundColor: cores.destaqueHeader }]} />
+    <View style={[estilos.previa, { backgroundColor: fundo }]}>
+      <View style={[estilos.pontoPrevia, { backgroundColor: ponto }]} />
     </View>
   );
 }
@@ -94,8 +106,9 @@ type Props = {
 
 export function Configuracoes({ visivel, onFechar }: Props) {
   const estilos = useEstilosConfiguracoes();
-  const { nome: paletaAtual } = useTema();
+  const { nome: paletaAtual, coresBoneco } = useTema();
   const fundoAtual = useFundo();
+  const bonecoAtual = useBonecoSalvo() ?? "padrao";
   const [aba, setAba] = useState<Aba>("fundos");
   const [nivel, setNivel] = useState(1);
 
@@ -125,8 +138,8 @@ export function Configuracoes({ visivel, onFechar }: Props) {
           <Seletor opcoes={ABAS} valor={aba} onMudar={setAba} />
 
           <Text style={estilos.dica}>
-            Novos fundos e paletas são liberados ao subir de nível. Veja o próximo
-            prêmio no Perfil.
+            Fundos, paletas e bonecos novos são liberados ao subir de nível. Veja o
+            próximo prêmio no Perfil.
           </Text>
 
           <ScrollView
@@ -145,17 +158,37 @@ export function Configuracoes({ visivel, onFechar }: Props) {
                     onPress={() => salvarFundo(f.id)}
                   />
                 ))
-              : PALETAS.map((p) => (
-                  <ItemOpcao
-                    key={p.id}
-                    nome={p.nome}
-                    previa={<PreviaPaleta cores={p.cores} />}
-                    selecionado={p.id === paletaAtual}
-                    bloqueado={!estaDesbloqueada("paleta", p.id, nivel)}
-                    nivelNecessario={nivelDaRecompensa("paleta", p.id)}
-                    onPress={() => salvarTema(p.id)}
-                  />
-                ))}
+              : aba === "paletas"
+                ? PALETAS.map((p) => (
+                    <ItemOpcao
+                      key={p.id}
+                      nome={p.nome}
+                      previa={
+                        <PreviaCores
+                          fundo={p.cores.header}
+                          ponto={p.cores.destaqueHeader}
+                        />
+                      }
+                      selecionado={p.id === paletaAtual}
+                      bloqueado={!estaDesbloqueada("paleta", p.id, nivel)}
+                      nivelNecessario={nivelDaRecompensa("paleta", p.id)}
+                      onPress={() => salvarTema(p.id)}
+                    />
+                  ))
+                : BONECOS.map((b) => {
+                    const cores = b.cores ?? coresBoneco;
+                    return (
+                      <ItemOpcao
+                        key={b.id}
+                        nome={b.nome}
+                        previa={<PreviaCores fundo={cores.corpo} ponto={cores.cabelo} />}
+                        selecionado={b.id === bonecoAtual}
+                        bloqueado={!estaDesbloqueada("boneco", b.id, nivel)}
+                        nivelNecessario={nivelDaRecompensa("boneco", b.id)}
+                        onPress={() => salvarBoneco(b.id)}
+                      />
+                    );
+                  })}
           </ScrollView>
 
           <Botao titulo="Fechar" variante="secundario" onPress={onFechar} />

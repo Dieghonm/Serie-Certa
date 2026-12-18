@@ -1,26 +1,56 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Modal, Platform, Pressable, Text, View } from "react-native";
 import { router, usePathname } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Configuracoes } from "@/components/Configuracoes";
+import { IconeNivel } from "@/components/IconeNivel";
+import { lerXpTotal } from "@/gamificacao/armazenamento";
+import { calcularNivel } from "@/gamificacao/nivel";
+import { tituloDoNivel } from "@/gamificacao/titulos";
 import { useEstilosMenuCabecalho } from "@/styles/components/menuCabecalho";
+import { formatarNumero } from "@/utils/numeros";
 
-const ITENS = [
-  { rotulo: "Treinos", icone: "🏋️", rota: "/" },
-  { rotulo: "Histórico", icone: "📅", rota: "/historico" },
-  { rotulo: "Compartilhar", icone: "🔗", rota: "/compartilhar" },
-  { rotulo: "Contato", icone: "✉️", rota: "/contato" },
-] as const;
+type Rota = "/" | "/perfil" | "/historico" | "/compartilhar" | "/contato";
 
-type Rota = (typeof ITENS)[number]["rota"];
+type Item = {
+  chave: string;
+  rotulo: string;
+  icone: string;
+  rota: Rota | null;
+};
+
+const GRUPOS: Item[][] = [
+  [
+    { chave: "treinos", rotulo: "Treinos", icone: "🏋️", rota: "/" },
+    { chave: "perfil", rotulo: "Perfil", icone: "👤", rota: "/perfil" },
+    { chave: "historico", rotulo: "Histórico", icone: "📅", rota: "/historico" },
+  ],
+  [
+    { chave: "compartilhar", rotulo: "Compartilhar", icone: "🔗", rota: "/compartilhar" },
+    { chave: "contato", rotulo: "Contato", icone: "✉️", rota: "/contato" },
+  ],
+  [{ chave: "configuracoes", rotulo: "Configurações", icone: "⚙️", rota: null }],
+];
 
 export function MenuCabecalho() {
   const estilos = useEstilosMenuCabecalho();
   const [aberto, setAberto] = useState(false);
   const [config, setConfig] = useState(false);
+  const [info, setInfo] = useState(() => calcularNivel(0));
   const caminho = usePathname();
   const insets = useSafeAreaInsets();
   const topo = insets.top + (Platform.OS === "ios" ? 44 : 56) + 4;
+
+  useEffect(() => {
+    if (!aberto) return;
+    let ativo = true;
+    lerXpTotal().then((xp) => {
+      if (ativo) setInfo(calcularNivel(xp));
+    });
+    return () => {
+      ativo = false;
+    };
+  }, [aberto]);
 
   function ir(rota: Rota) {
     setAberto(false);
@@ -30,6 +60,14 @@ export function MenuCabecalho() {
   function abrirConfiguracoes() {
     setAberto(false);
     setTimeout(() => setConfig(true), Platform.OS === "ios" ? 350 : 0);
+  }
+
+  function aoPressionar(item: Item) {
+    if (item.rota === null) {
+      abrirConfiguracoes();
+      return;
+    }
+    ir(item.rota);
   }
 
   return (
@@ -56,31 +94,45 @@ export function MenuCabecalho() {
           onPress={() => setAberto(false)}
         >
           <Pressable style={estilos.cartao} onPress={() => {}}>
-            {ITENS.map((item) => {
-              const ativo = caminho === item.rota;
-              return (
-                <Pressable
-                  key={item.rota}
-                  style={[estilos.item, ativo && estilos.itemAtivo]}
-                  onPress={() => ir(item.rota)}
-                  accessibilityRole="button"
-                >
-                  <Text style={estilos.icone}>{item.icone}</Text>
-                  <Text style={[estilos.textoItem, ativo && estilos.textoItemAtivo]}>
-                    {item.rotulo}
-                  </Text>
-                </Pressable>
-              );
-            })}
+            <View style={estilos.cabecalho}>
+              <IconeNivel nivel={info.nivel} tamanho={44} />
+              <View style={estilos.cabecalhoTextos}>
+                <Text style={estilos.cabecalhoNivel}>{`Nível ${info.nivel}`}</Text>
+                <Text style={estilos.cabecalhoXp}>
+                  {`${tituloDoNivel(info.nivel).nome} · ${formatarNumero(info.xpTotal)} XP`}
+                </Text>
+              </View>
+            </View>
 
-            <Pressable
-              style={estilos.item}
-              onPress={abrirConfiguracoes}
-              accessibilityRole="button"
-            >
-              <Text style={estilos.icone}>⚙️</Text>
-              <Text style={estilos.textoItem}>Configurações</Text>
-            </Pressable>
+            {GRUPOS.map((grupo, indice) => (
+              <View key={indice}>
+                <View style={estilos.divisor} />
+                {grupo.map((item) => {
+                  const ativo = item.rota !== null && caminho === item.rota;
+                  return (
+                    <Pressable
+                      key={item.chave}
+                      style={({ pressed }) => [
+                        estilos.item,
+                        ativo && estilos.itemAtivo,
+                        pressed && estilos.itemPressionado,
+                      ]}
+                      onPress={() => aoPressionar(item)}
+                      accessibilityRole="button"
+                      accessibilityState={{ selected: ativo }}
+                    >
+                      <View style={[estilos.caixaIcone, ativo && estilos.caixaIconeAtiva]}>
+                        <Text style={estilos.icone}>{item.icone}</Text>
+                      </View>
+                      <Text style={[estilos.textoItem, ativo && estilos.textoItemAtivo]}>
+                        {item.rotulo}
+                      </Text>
+                      <Text style={[estilos.seta, ativo && estilos.textoItemAtivo]}>›</Text>
+                    </Pressable>
+                  );
+                })}
+              </View>
+            ))}
           </Pressable>
         </Pressable>
       </Modal>

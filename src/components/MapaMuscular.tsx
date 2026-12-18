@@ -1,7 +1,7 @@
 import { Text, useWindowDimensions, View } from "react-native";
 import Body from "react-native-body-highlighter";
 import { useEstilosMapaMuscular } from "@/styles/components/mapaMuscular";
-import { useTema } from "@/styles/tema";
+import { useCoresBoneco } from "@/styles/boneco";
 import { Conclusao } from "@/types/treino";
 import { EstadoMusculo, estadoDoMusculo, TODOS_MUSCULOS } from "@/utils/musculos";
 import { useGenero } from "@/utils/preferencias";
@@ -20,10 +20,9 @@ const LEGENDA: { estado: EstadoMusculo; texto: string }[] = [
 
 export function MapaMuscular({ conclusoes }: { conclusoes: Conclusao[] }) {
   const estilos = useEstilosMapaMuscular();
-  const { coresBoneco } = useTema();
+  const coresBoneco = useCoresBoneco();
   const { width } = useWindowDimensions();
   const genero = useGenero();
-  // Cada figura mede 200 × 400 na escala 1.
   const escala = Math.min(0.6, (width - 80) / 400);
 
   const neutras = ["head", "neck", "hands", "knees", "ankles", "feet"] as const;

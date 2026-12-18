@@ -1,4 +1,15 @@
-export type TipoRecompensa = "paleta" | "fundo";
+import { BONECOS } from "@/gamificacao/bonecos";
+import { CONFETES } from "@/gamificacao/confetes";
+import { PACOTES_FRASES } from "@/gamificacao/frases";
+import { TITULOS } from "@/gamificacao/titulos";
+
+export type TipoRecompensa =
+  | "paleta"
+  | "fundo"
+  | "boneco"
+  | "frase"
+  | "confete"
+  | "titulo";
 
 export type Recompensa = {
   tipo: TipoRecompensa;
@@ -12,7 +23,16 @@ export type Marco = {
   recompensas: Recompensa[];
 };
 
-export const RECOMPENSAS: Recompensa[] = [
+export const ICONES_RECOMPENSA: Record<TipoRecompensa, string> = {
+  paleta: "🎨",
+  fundo: "🖼️",
+  boneco: "🧍",
+  frase: "💬",
+  confete: "🎊",
+  titulo: "🏅",
+};
+
+const FIXAS: Recompensa[] = [
   { tipo: "paleta", id: "escuro", nome: "Paleta Laranja", nivel: 1 },
   { tipo: "paleta", id: "roxo", nome: "Paleta Lilás", nivel: 1 },
   { tipo: "fundo", id: "escuro", nome: "Fundo Academia", nivel: 1 },
@@ -29,6 +49,42 @@ export const RECOMPENSAS: Recompensa[] = [
   { tipo: "fundo", id: "ouro", nome: "Fundo Ouro", nivel: 40 },
   { tipo: "fundo", id: "lenda", nome: "Fundo Lenda", nivel: 50 },
 ];
+
+export const RECOMPENSAS: Recompensa[] = [
+  ...FIXAS,
+  ...BONECOS.map(
+    (b): Recompensa => ({
+      tipo: "boneco",
+      id: b.id,
+      nome: `Boneco ${b.nome}`,
+      nivel: b.nivel,
+    }),
+  ),
+  ...PACOTES_FRASES.map(
+    (p): Recompensa => ({
+      tipo: "frase",
+      id: p.id,
+      nome: `Frases ${p.nome}`,
+      nivel: p.nivel,
+    }),
+  ),
+  ...CONFETES.map(
+    (c): Recompensa => ({
+      tipo: "confete",
+      id: c.id,
+      nome: `Confete ${c.nome}`,
+      nivel: c.nivel,
+    }),
+  ),
+  ...TITULOS.map(
+    (t): Recompensa => ({
+      tipo: "titulo",
+      id: t.id,
+      nome: `Título ${t.nome}`,
+      nivel: t.nivel,
+    }),
+  ),
+].sort((a, b) => a.nivel - b.nivel);
 
 export function nivelDaRecompensa(tipo: TipoRecompensa, id: string): number {
   const recompensa = RECOMPENSAS.find((r) => r.tipo === tipo && r.id === id);
@@ -50,4 +106,13 @@ export function proximoMarco(nivelAtual: number): Marco | null {
     nivel: primeira.nivel,
     recompensas: RECOMPENSAS.filter((r) => r.nivel === primeira.nivel),
   };
+}
+
+export function recompensasDesbloqueadas(
+  nivelAnterior: number,
+  nivelNovo: number,
+): Recompensa[] {
+  return RECOMPENSAS.filter(
+    (r) => r.nivel > nivelAnterior && r.nivel <= nivelNovo,
+  );
 }

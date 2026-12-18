@@ -1,4 +1,3 @@
-import type { ImageSourcePropType } from "react-native";
 import type { TomTema } from "@/styles/tema";
 import { useFundoSalvo, useNomeTema } from "@/utils/preferencias";
 
@@ -6,7 +5,7 @@ export type Fundo = {
   id: string;
   nome: string;
   tom: TomTema;
-  imagem?: ImageSourcePropType;
+  imagem?: number;
   degrade?: readonly [string, string, ...string[]];
 };
 

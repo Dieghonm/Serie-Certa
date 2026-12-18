@@ -7,7 +7,11 @@ import { CartaoExercicio } from "@/components/CartaoExercicio";
 import { Celebracao } from "@/components/Celebracao";
 import { Cronometro } from "@/components/cronometro";
 import { EditarExercicio } from "@/components/EditarExercicio";
+import type { Conquista } from "@/gamificacao/conquistas";
+import { confeteDoNivel } from "@/gamificacao/confetes";
+import { frasesDisponiveis } from "@/gamificacao/frases";
 import { concluirTreinoComXp } from "@/gamificacao/progresso";
+import type { Recompensa } from "@/gamificacao/recompensas";
 import {
   atualizarTreino,
   buscarTreino,
@@ -19,17 +23,7 @@ import { DESCANSO_PADRAO, ExercicioDoTreino, Treino } from "@/types/treino";
 
 const DURACAO_CELEBRACAO = 2000;
 const DURACAO_SUBIDA_NIVEL = 3200;
-
-const FRASES = [
-  "Parabéns!!",
-  "Mandou bem!",
-  "Missão cumprida!",
-  "Arrasou!",
-  "Que treino!",
-  "Orgulho de você!",
-  "Foco total!",
-  "É isso aí!",
-];
+const DURACAO_COM_PREMIOS = 4500;
 
 type SubidaDeNivel = {
   anterior: number;
@@ -61,6 +55,9 @@ export default function DetalheSerie() {
   const [concluidos, setConcluidos] = useState<string[]>([]);
   const [celebracao, setCelebracao] = useState<string | null>(null);
   const [subida, setSubida] = useState<SubidaDeNivel | null>(null);
+  const [premios, setPremios] = useState<Recompensa[]>([]);
+  const [conquistas, setConquistas] = useState<Conquista[]>([]);
+  const [coresConfete, setCoresConfete] = useState<string[]>([]);
   const estilosSerie = useEstilosSerie();
   const [textoXp, setTextoXp] = useState("");
   const [textoSemana, setTextoSemana] = useState("");
@@ -77,10 +74,15 @@ export default function DetalheSerie() {
 
   useEffect(() => {
     if (celebracao === null) return;
-    const duracao = subida === null ? DURACAO_CELEBRACAO : DURACAO_SUBIDA_NIVEL;
+    const temExtras = premios.length > 0 || conquistas.length > 0;
+    const duracao = temExtras
+      ? DURACAO_COM_PREMIOS
+      : subida === null
+        ? DURACAO_CELEBRACAO
+        : DURACAO_SUBIDA_NIVEL;
     const temporizador = setTimeout(() => router.replace("/"), duracao);
     return () => clearTimeout(temporizador);
-  }, [celebracao, subida]);
+  }, [celebracao, subida, premios, conquistas]);
 
   async function atualizar(alteracoes: Partial<Treino>) {
     if (treino === undefined) return;
@@ -101,19 +103,30 @@ export default function DetalheSerie() {
 
   async function concluir() {
     if (treino === undefined || celebracao !== null) return;
-    const { ganho, antes, depois, subiuDeNivel, mensagemSemana } =
-      await concluirTreinoComXp(treino.nome, concluidos);
+    const {
+      ganho,
+      antes,
+      depois,
+      subiuDeNivel,
+      premios: novosPremios,
+      conquistas: novasConquistas,
+      mensagemSemana,
+    } = await concluirTreinoComXp(treino.nome, concluidos);
+    const frases = frasesDisponiveis(depois.nivel);
     setTextoXp(
       ganho.jaTreinouHoje ? "XP do dia já contabilizado" : `+${ganho.total} XP`
     );
     setTextoSemana(mensagemSemana ?? "");
+    setPremios(novosPremios);
+    setConquistas(novasConquistas);
+    setCoresConfete(confeteDoNivel(depois.nivel).cores);
     setSubida(
       subiuDeNivel ? { anterior: antes.nivel, novo: depois.nivel } : null
     );
     setCelebracao(
       subiuDeNivel
         ? "Subiu de nível!"
-        : FRASES[Math.floor(Math.random() * FRASES.length)]
+        : frases[Math.floor(Math.random() * frases.length)]
     );
   }
 
@@ -277,6 +290,9 @@ export default function DetalheSerie() {
           linhaSemana={textoSemana === "" ? undefined : textoSemana}
           nivel={subida?.novo}
           nivelAnterior={subida?.anterior}
+          premios={premios}
+          conquistas={conquistas}
+          coresConfete={coresConfete}
         />
       )}
     </View>

@@ -1,10 +1,15 @@
 import { lerXpTotal, registrarGanho } from "@/gamificacao/armazenamento";
+import { conquistasNovas, type Conquista } from "@/gamificacao/conquistas";
 import { calcularNivel, type InfoNivel } from "@/gamificacao/nivel";
 import {
   calcularProgressoSemana,
   mensagemDaSemana,
   type ProgressoSemana,
 } from "@/gamificacao/progressoSemana";
+import {
+  recompensasDesbloqueadas,
+  type Recompensa,
+} from "@/gamificacao/recompensas";
 import {
   calcularGanhoTreino,
   type ExercicioParaXp,
@@ -20,6 +25,8 @@ export type ResultadoConclusao = {
   antes: InfoNivel;
   depois: InfoNivel;
   subiuDeNivel: boolean;
+  premios: Recompensa[];
+  conquistas: Conquista[];
   semana: ProgressoSemana;
   mensagemSemana: string | null;
 };
@@ -56,6 +63,7 @@ export async function concluirTreinoComXp(
 
   await registrarConclusao(nome, musculosDosExercicios(exercicioIds));
   const xpDepois = ganho.total > 0 ? await registrarGanho(ganho) : xpAntes;
+  const conclusoesDepois = await listarConclusoes();
 
   const antes = calcularNivel(xpAntes);
   const depois = calcularNivel(xpDepois);
@@ -68,6 +76,11 @@ export async function concluirTreinoComXp(
     antes,
     depois,
     subiuDeNivel: depois.nivel > antes.nivel,
+    premios: recompensasDesbloqueadas(antes.nivel, depois.nivel),
+    conquistas: conquistasNovas(
+      { conclusoes, xpTotal: xpAntes },
+      { conclusoes: conclusoesDepois, xpTotal: xpDepois },
+    ),
     semana,
     mensagemSemana,
   };

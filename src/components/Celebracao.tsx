@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
-import { Animated, Easing, Text, useWindowDimensions } from "react-native";
+import { Animated, Easing, Text, useWindowDimensions, View } from "react-native";
 import { IconeNivel } from "@/components/IconeNivel";
+import type { Conquista } from "@/gamificacao/conquistas";
+import { ICONES_RECOMPENSA, type Recompensa } from "@/gamificacao/recompensas";
 import { useEstilosCelebracao } from "@/styles/components/celebracao";
 
 type Props = {
@@ -9,6 +11,9 @@ type Props = {
   linhaSemana?: string;
   nivel?: number;
   nivelAnterior?: number;
+  premios?: Recompensa[];
+  conquistas?: Conquista[];
+  coresConfete?: string[];
 };
 
 const TROCA_ICONE_MS = 700;
@@ -107,6 +112,9 @@ export function Celebracao({
   linhaSemana,
   nivel,
   nivelAnterior,
+  premios,
+  conquistas,
+  coresConfete,
 }: Props) {
   const estilos = useEstilosCelebracao();
   const { width, height } = useWindowDimensions();
@@ -114,6 +122,10 @@ export function Celebracao({
   const [pulo] = useState(() => new Animated.Value(0));
   const [pop] = useState(() => new Animated.Value(1));
   const [exibido, setExibido] = useState(nivelAnterior ?? nivel);
+
+  const listaPremios = premios ?? [];
+  const listaConquistas = conquistas ?? [];
+  const temExtras = listaPremios.length > 0 || listaConquistas.length > 0;
 
   useEffect(() => {
     const animacao = Animated.parallel([
@@ -163,7 +175,7 @@ export function Celebracao({
           x={e.x * width}
           y={e.y * height}
           atraso={e.atraso}
-          cor={e.cor}
+          cor={coresConfete?.[i % coresConfete.length] ?? e.cor}
           raio={e.raio}
         />
       ))}
@@ -196,6 +208,23 @@ export function Celebracao({
         <Text style={estilos.subtitulo}>{subtitulo}</Text>
         {linhaSemana !== undefined && (
           <Text style={estilos.semana}>{linhaSemana}</Text>
+        )}
+        {temExtras && (
+          <View style={estilos.premios}>
+            <Text style={estilos.tituloPremios}>Desbloqueou</Text>
+            {listaPremios.map((r) => (
+              <View key={`${r.tipo}-${r.id}`} style={estilos.linhaPremio}>
+                <Text style={estilos.iconePremio}>{ICONES_RECOMPENSA[r.tipo]}</Text>
+                <Text style={estilos.nomePremio}>{r.nome}</Text>
+              </View>
+            ))}
+            {listaConquistas.map((c) => (
+              <View key={`conquista-${c.id}`} style={estilos.linhaPremio}>
+                <Text style={estilos.iconePremio}>{c.icone}</Text>
+                <Text style={estilos.nomePremio}>{`Conquista: ${c.nome}`}</Text>
+              </View>
+            ))}
+          </View>
         )}
       </Animated.View>
     </Animated.View>

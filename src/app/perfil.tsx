@@ -5,19 +5,23 @@ import { BarraProgressoNivel } from "@/components/BarraProgressoNivel";
 import { IconeNivel } from "@/components/IconeNivel";
 import { Seletor } from "@/components/Seletor";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
+import { CONQUISTAS, conquistasCumpridas } from "@/gamificacao/conquistas";
 import { corDoNivel } from "@/gamificacao/icone";
 import { calcularNivel, xpTotalDoNivel } from "@/gamificacao/nivel";
 import { calcularProgressoSemana } from "@/gamificacao/progressoSemana";
 import {
+  ICONES_RECOMPENSA,
   RECOMPENSAS,
   estaDesbloqueada,
   proximoMarco,
 } from "@/gamificacao/recompensas";
+import { tituloDoNivel } from "@/gamificacao/titulos";
 import { useEstilosPerfil } from "@/styles/telas/perfil";
 import { listarConclusoes } from "@/utils/armazenamento";
 import { chaveHoje } from "@/utils/datas";
 import { formatarNumero } from "@/utils/numeros";
 import { salvarGenero, useGenero, type Genero } from "@/utils/preferencias";
+import type { Conclusao } from "@/types/treino";
 
 const OPCOES_BONECO: { valor: Genero; rotulo: string }[] = [
   { valor: "male", rotulo: "Masculino" },
@@ -26,8 +30,7 @@ const OPCOES_BONECO: { valor: Genero; rotulo: string }[] = [
 
 type Dados = {
   xpTotal: number;
-  datas: string[];
-  treinos: number;
+  conclusoes: Conclusao[];
 };
 
 function Estatistica({ rotulo, valor }: { rotulo: string; valor: string }) {
@@ -44,7 +47,7 @@ function Estatistica({ rotulo, valor }: { rotulo: string; valor: string }) {
 export default function Perfil() {
   const estilos = useEstilosPerfil();
   const genero = useGenero();
-  const [dados, setDados] = useState<Dados>({ xpTotal: 0, datas: [], treinos: 0 });
+  const [dados, setDados] = useState<Dados>({ xpTotal: 0, conclusoes: [] });
 
   useFocusEffect(
     useCallback(() => {
@@ -53,11 +56,7 @@ export default function Perfil() {
           lerXpTotal(),
           listarConclusoes(),
         ]);
-        setDados({
-          xpTotal,
-          datas: conclusoes.map((c) => c.data),
-          treinos: conclusoes.length,
-        });
+        setDados({ xpTotal, conclusoes });
       }
       carregar();
     }, [])
@@ -65,11 +64,18 @@ export default function Perfil() {
 
   const info = calcularNivel(dados.xpTotal);
   const cor = corDoNivel(info.nivel);
-  const semana = calcularProgressoSemana(dados.datas, chaveHoje());
+  const titulo = tituloDoNivel(info.nivel);
+  const semana = calcularProgressoSemana(
+    dados.conclusoes.map((c) => c.data),
+    chaveHoje()
+  );
   const marco = proximoMarco(info.nivel);
   const faltamNivel = info.xpNecessario - info.xpNoNivel;
   const idsProximos = new Set(
     marco === null ? [] : marco.recompensas.map((r) => `${r.tipo}-${r.id}`)
+  );
+  const idsConquistas = new Set(
+    conquistasCumpridas(dados.conclusoes, dados.xpTotal).map((c) => c.id)
   );
 
   const textoFaltam = info.maximo
@@ -88,6 +94,9 @@ export default function Perfil() {
         <View style={estilos.heroi}>
           <IconeNivel nivel={info.nivel} tamanho={112} />
           <Text style={estilos.nivel}>{`Nível ${info.nivel}`}</Text>
+          <View style={estilos.selo}>
+            <Text style={estilos.textoSelo}>{titulo.nome}</Text>
+          </View>
           <Text style={estilos.subtitulo}>
             {`${formatarNumero(info.xpTotal)} XP no total`}
           </Text>
@@ -114,9 +123,7 @@ export default function Perfil() {
           <>
             {marco.recompensas.map((r) => (
               <View key={`${r.tipo}-${r.id}`} style={estilos.premioLinha}>
-                <Text style={estilos.premioIcone}>
-                  {r.tipo === "paleta" ? "🎨" : "🖼️"}
-                </Text>
+                <Text style={estilos.premioIcone}>{ICONES_RECOMPENSA[r.tipo]}</Text>
                 <Text style={estilos.premioNome}>{r.nome}</Text>
               </View>
             ))}
@@ -127,6 +134,30 @@ export default function Perfil() {
             </Text>
           </>
         )}
+      </View>
+
+      <View style={estilos.cartao}>
+        <View style={estilos.cabecalhoCartao}>
+          <Text style={estilos.titulo}>Conquistas</Text>
+          <Text style={estilos.contadorConquistas}>
+            {`${idsConquistas.size}/${CONQUISTAS.length}`}
+          </Text>
+        </View>
+        <View style={estilos.grade}>
+          {CONQUISTAS.map((c) => {
+            const feita = idsConquistas.has(c.id);
+            return (
+              <View
+                key={c.id}
+                style={[estilos.conquista, !feita && estilos.conquistaBloqueada]}
+              >
+                <Text style={estilos.conquistaIcone}>{feita ? c.icone : "🔒"}</Text>
+                <Text style={estilos.conquistaNome}>{c.nome}</Text>
+                <Text style={estilos.conquistaDescricao}>{c.descricao}</Text>
+              </View>
+            );
+          })}
+        </View>
       </View>
 
       <View style={estilos.cartao}>
@@ -145,7 +176,10 @@ export default function Perfil() {
             rotulo={info.maximo ? "Nível máximo" : `Nível ${info.nivel + 1} com`}
             valor={xpDoProximo}
           />
-          <Estatistica rotulo="Treinos concluídos" valor={String(dados.treinos)} />
+          <Estatistica
+            rotulo="Treinos concluídos"
+            valor={String(dados.conclusoes.length)}
+          />
           <Estatistica
             rotulo="Esta semana"
             valor={`${Math.min(semana.diasNaSemana, semana.meta)}/${semana.meta}`}
@@ -181,7 +215,7 @@ export default function Perfil() {
               <Text
                 style={[estilos.nomeLinha, !liberado && estilos.nomeLinhaBloqueado]}
               >
-                {r.nome}
+                {`${ICONES_RECOMPENSA[r.tipo]} ${r.nome}`}
               </Text>
               <Text style={estilos.nivelLinha}>
                 {r.nivel <= 1 ? "Desde o início" : `Nível ${r.nivel}`}
