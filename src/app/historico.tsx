@@ -1,7 +1,6 @@
 import { useCallback, useState } from "react";
 import { router, useFocusEffect } from "expo-router";
 import {
-  Alert,
   FlatList,
   KeyboardAvoidingView,
   Modal,
@@ -23,6 +22,7 @@ import { MESES, chaveDia, chaveHoje, formatarDia } from "@/utils/datas";
 import { Conclusao, Nota } from "@/types/treino";
 import { useEstilosCalendario } from "@/styles/telas/calendario";
 import { useTema } from "@/styles/tema";
+import { confirmar } from "@/utils/popup";
 
 const SEMANA = ["D", "S", "T", "Q", "Q", "S", "S"];
 
@@ -113,17 +113,16 @@ export default function Historico() {
   }
 
   function apagarNota(id: string) {
-    Alert.alert("Apagar mensagem", "Quer mesmo apagar esta mensagem?", [
-      { text: "Cancelar", style: "cancel" },
-      {
-        text: "Apagar",
-        style: "destructive",
-        onPress: async () => {
-          await excluirNota(id);
-          setNotas(await listarNotas());
-        },
+    confirmar(
+      "Apagar mensagem",
+      "Quer mesmo apagar esta mensagem?",
+      "Apagar",
+      async () => {
+        await excluirNota(id);
+        setNotas(await listarNotas());
       },
-    ]);
+      true
+    );
   }
 
   return (

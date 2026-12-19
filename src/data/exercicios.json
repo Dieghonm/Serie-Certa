@@ -3580,5 +3580,183 @@
       "costas"
     ],
     "dificuldade": "intermediario"
+  },
+  {
+    "id": "coice-em-pe-caneleira",
+    "codigo": 240,
+    "nome": "Coice em pé com caneleira",
+    "descricao": "Em pé, apoiado em uma parede ou cadeira e com a caneleira no tornozelo, leve a perna estendida para trás contraindo o glúteo, sem arquear a lombar, e retorne devagar.",
+    "img": "",
+    "grupoPrincipal": "gluteos",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["pernas"],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "coice-quatro-apoios-caneleira",
+    "codigo": 241,
+    "nome": "Coice em quatro apoios com caneleira",
+    "descricao": "Em quatro apoios com a caneleira no tornozelo, estenda a perna para trás e para cima contraindo o glúteo no topo, sem girar o quadril, e volte com controle.",
+    "img": "",
+    "grupoPrincipal": "gluteos",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["pernas"],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "abducao-em-pe-caneleira",
+    "codigo": 242,
+    "nome": "Abdução de quadril em pé com caneleira",
+    "descricao": "Em pé, apoiado em uma parede ou cadeira e com a caneleira no tornozelo, leve a perna lateralmente para fora sem inclinar o tronco e retorne devagar.",
+    "img": "",
+    "grupoPrincipal": "gluteos",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["pernas"],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "abducao-deitado-caneleira",
+    "codigo": 243,
+    "nome": "Abdução de quadril deitado com caneleira",
+    "descricao": "Deitado de lado, com a caneleira no tornozelo da perna de cima, eleve a perna lateralmente sem girar o quadril e desça devagar.",
+    "img": "",
+    "grupoPrincipal": "gluteos",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["pernas"],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "hidrante-caneleira",
+    "codigo": 244,
+    "nome": "Hidrante com caneleira",
+    "descricao": "Em quatro apoios, com a caneleira na coxa ou no tornozelo, eleve o joelho lateralmente mantendo-o flexionado, sem girar o quadril, e desça devagar.",
+    "img": "",
+    "grupoPrincipal": "gluteos",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": [],
+    "dificuldade": "intermediario"
+  },
+  {
+    "id": "elevacao-lateral-perna-quatro-apoios-caneleira",
+    "codigo": 245,
+    "nome": "Elevação lateral de perna em quatro apoios com caneleira",
+    "descricao": "Em quatro apoios com a caneleira no tornozelo, estenda uma perna para o lado até a altura do quadril e retorne com controle, mantendo o tronco estável.",
+    "img": "",
+    "grupoPrincipal": "gluteos",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["pernas"],
+    "dificuldade": "intermediario"
+  },
+  {
+    "id": "aducao-deitado-caneleira",
+    "codigo": 246,
+    "nome": "Adução de quadril deitado com caneleira",
+    "descricao": "Deitado de lado, com a perna de cima flexionada à frente e a caneleira no tornozelo da perna de baixo, eleve a perna de baixo em direção ao teto e desça devagar.",
+    "img": "",
+    "grupoPrincipal": "pernas",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": [],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "extensao-joelho-sentado-caneleira",
+    "codigo": 247,
+    "nome": "Extensão de joelho sentado com caneleira",
+    "descricao": "Sentado em uma cadeira, com a caneleira no tornozelo, estenda o joelho até a perna ficar reta, segure um instante e desça devagar.",
+    "img": "",
+    "grupoPrincipal": "pernas",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": [],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "flexao-joelho-em-pe-caneleira",
+    "codigo": 248,
+    "nome": "Flexão de joelho em pé com caneleira",
+    "descricao": "Em pé, apoiado em uma parede ou cadeira e com a caneleira no tornozelo, flexione o joelho levando o calcanhar em direção ao glúteo e retorne devagar.",
+    "img": "",
+    "grupoPrincipal": "pernas",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": [],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "flexao-joelho-deitado-caneleira",
+    "codigo": 249,
+    "nome": "Flexão de joelho deitado com caneleira",
+    "descricao": "Deitado de bruços, com a caneleira no tornozelo, flexione o joelho levando o calcanhar em direção ao glúteo e desça devagar sem tirar o quadril do chão.",
+    "img": "",
+    "grupoPrincipal": "pernas",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["gluteos"],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "elevacao-frontal-perna-caneleira",
+    "codigo": 250,
+    "nome": "Elevação frontal de perna em pé com caneleira",
+    "descricao": "Em pé, apoiado em uma parede ou cadeira e com a caneleira no tornozelo, eleve a perna estendida à frente até a altura do quadril e desça devagar.",
+    "img": "",
+    "grupoPrincipal": "pernas",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["core"],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "elevacao-joelho-em-pe-caneleira",
+    "codigo": 251,
+    "nome": "Elevação de joelho em pé com caneleira",
+    "descricao": "Em pé, com a caneleira no tornozelo e o tronco ereto, eleve o joelho até a altura do quadril contraindo o abdômen e desça com controle, alternando as pernas.",
+    "img": "",
+    "grupoPrincipal": "pernas",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["core"],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "elevacao-perna-reta-deitado-caneleira",
+    "codigo": 252,
+    "nome": "Elevação de perna reta deitado com caneleira",
+    "descricao": "Deitado de costas, com a caneleira no tornozelo e a outra perna flexionada, eleve a perna estendida até a altura do joelho da outra e desça devagar, sem arquear a lombar.",
+    "img": "",
+    "grupoPrincipal": "core",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": ["pernas"],
+    "dificuldade": "iniciante"
+  },
+  {
+    "id": "abdominal-infra-caneleira",
+    "codigo": 253,
+    "nome": "Abdominal infra com caneleira",
+    "descricao": "Deitado de costas, com as caneleiras nos tornozelos e as pernas estendidas, eleve as duas pernas até a vertical e desça devagar, sem deixar a lombar sair do chão.",
+    "img": "",
+    "grupoPrincipal": "core",
+    "tipos": ["casa", "academia"],
+    "gruposSecundarios": [],
+    "dificuldade": "avancado"
+  },
+  {
+    "id": "tesoura-caneleira",
+    "codigo": 254,
+    "nome": "Tesoura com caneleira",
+    "descricao": "Deitado de costas com as caneleiras nos tornozelos e as pernas estendidas e elevadas, alterne movimentos curtos de sobe e desce com as pernas.",
+    "img": "",
+    "grupoPrincipal": "core",
+    "tipos": ["casa", "academia"],
+    "emSegundos": true,
+    "gruposSecundarios": [],
+    "dificuldade": "avancado"
+  },
+  {
+    "id": "bicicleta-ar-caneleira",
+    "codigo": 255,
+    "nome": "Bicicleta no ar com caneleira",
+    "descricao": "Deitado de costas com as caneleiras nos tornozelos, pedale no ar com os joelhos flexionados mantendo o abdômen contraído e a lombar apoiada.",
+    "img": "",
+    "grupoPrincipal": "core",
+    "tipos": ["casa", "academia"],
+    "emSegundos": true,
+    "gruposSecundarios": ["pernas"],
+    "dificuldade": "intermediario"
   }
 ]

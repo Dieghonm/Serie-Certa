@@ -4,6 +4,7 @@ import { BotaoDev } from "@/components/BotaoDev";
 import { FundoTela } from "@/components/FundoTela";
 import { MenuCabecalho } from "@/components/MenuCabecalho";
 import { useTema } from "@/styles/tema";
+import { PopupHost } from "@/components/PopupHost";
 
 export default function RootLayout() {
   const { cores } = useTema();
@@ -34,6 +35,7 @@ export default function RootLayout() {
           options={{ title: "Série", headerRight: () => null }}
         />
       </Stack>
+      <PopupHost />
       <BotaoDev />
     </>
   );

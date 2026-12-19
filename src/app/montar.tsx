@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Stack, router, useLocalSearchParams } from "expo-router";
 import {
-  Alert,
   FlatList,
   Pressable,
   ScrollView,
@@ -21,6 +20,7 @@ import { Exercicio, TipoExercicio } from "@/types/exercicio";
 import { ExercicioDoTreino, Treino } from "@/types/treino";
 import { useEstilosMontar } from "@/styles/telas/montar";
 import { useTema } from "@/styles/tema";
+import { avisar } from "@/utils/popup"
 
 function prepararAba(tipo: TipoExercicio) {
   const doTipo = buscarPorTipo(tipo);
@@ -111,11 +111,11 @@ export default function Montar() {
     const nomeLimpo = nome.trim();
 
     if (nomeLimpo === "") {
-      Alert.alert("Atenção", "Informe o nome da série.");
+      avisar("Atenção", "Informe o nome da série.");
       return;
     }
     if (selecionados.length === 0) {
-      Alert.alert("Atenção", "Selecione pelo menos um exercício.");
+      avisar("Atenção", "Selecione pelo menos um exercício.")
       return;
     }
 

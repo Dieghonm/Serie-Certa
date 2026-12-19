@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { Stack, router, useFocusEffect, useLocalSearchParams } from "expo-router";
-import { Alert, ScrollView, Text, View } from "react-native";
+import { ScrollView, Text, View } from "react-native"
 import { AcoesTreino } from "@/components/AcoesTreino";
 import { Botao } from "@/components/Botao";
 import { CartaoExercicio } from "@/components/CartaoExercicio";
@@ -20,6 +20,7 @@ import {
 import { buscarPorId } from "@/utils/exercicios";
 import { useEstilosSerie } from "@/styles/telas/serie";
 import { DESCANSO_PADRAO, ExercicioDoTreino, Treino } from "@/types/treino";
+import { confirmar } from "@/utils/popup"
 
 const DURACAO_CELEBRACAO = 2000;
 const DURACAO_SUBIDA_NIVEL = 3200;
@@ -29,23 +30,6 @@ type SubidaDeNivel = {
   anterior: number;
   novo: number;
 };
-
-function confirmar(
-  titulo: string,
-  mensagem: string,
-  acao: string,
-  aoConfirmar: () => void,
-  destrutivo = false
-) {
-  Alert.alert(titulo, mensagem, [
-    { text: "Cancelar", style: "cancel" },
-    {
-      text: acao,
-      style: destrutivo ? "destructive" : "default",
-      onPress: aoConfirmar,
-    },
-  ]);
-}
 
 export default function DetalheSerie() {
   const { id } = useLocalSearchParams<{ id: string }>();

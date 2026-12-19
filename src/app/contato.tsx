@@ -1,9 +1,10 @@
 import { useRef, useState } from "react";
-import { Alert, Linking, Pressable, ScrollView, Text, TextInput, View } from "react-native";
+import { Linking, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { Botao } from "@/components/Botao";
 import { EMAIL_CONTATO, enviarContato } from "@/utils/contato";
 import { useEstilosContato } from "@/styles/telas/contato";
 import { useTema } from "@/styles/tema";
+import { avisar } from "@/utils/popup"
 
 const ESPERA_MS = 30000;
 const MAX_MENSAGEM = 1500;
@@ -27,11 +28,11 @@ export default function Contato() {
     };
 
     if (dados.nome === "" || dados.titulo === "" || dados.mensagem === "") {
-      Alert.alert("Atenção", "Preencha o nome, o título e a mensagem.");
+      avisar("Atenção", "Preencha o nome, o título e a mensagem.");
       return;
     }
     if (Date.now() - ultimoEnvio.current < ESPERA_MS) {
-      Alert.alert("Aguarde", "Espere alguns segundos antes de enviar outra mensagem.");
+      avisar("Aguarde", "Espere alguns segundos antes de enviar outra mensagem.");
       return;
     }
 
@@ -44,7 +45,7 @@ export default function Contato() {
       setNome("");
       setTitulo("");
       setMensagem("");
-      Alert.alert("Mensagem enviada", "Obrigado pelo contato!");
+      avisar("Mensagem enviada", "Obrigado pelo contato!");
       return;
     }
 
@@ -53,7 +54,7 @@ export default function Contato() {
       "sem-configuracao": `O envio não está configurado neste aparelho. Escreva para ${EMAIL_CONTATO}.`,
       erro: "Não foi possível enviar. Verifique a conexão e tente de novo.",
     } as const;
-    Alert.alert("Não enviado", textos[resultado]);
+    avisar("Não enviado", textos[resultado]);
   }
 
   function abrirEmail() {

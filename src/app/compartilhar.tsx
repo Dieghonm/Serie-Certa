@@ -1,6 +1,6 @@
 import { useCallback, useState } from "react";
 import { useFocusEffect } from "expo-router";
-import { Alert, Modal, Pressable, ScrollView, Text, TextInput, View } from "react-native";
+import { Modal, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import * as Clipboard from "expo-clipboard";
 import { Botao } from "@/components/Botao";
 import { CartaoTreino } from "@/components/cartaoTreino";
@@ -10,6 +10,7 @@ import { codigoDoExercicio, idDoCodigo } from "@/utils/exercicios";
 import { Treino } from "@/types/treino";
 import { useEstilosCompartilhar } from "@/styles/telas/compartilhar";
 import { useTema } from "@/styles/tema";
+import { avisar } from "@/utils/popup"
 
 type CodigoAberto = { nome: string; codigo: string };
 
@@ -34,7 +35,7 @@ export default function Compartilhar() {
   function abrirCodigo(treino: Treino) {
     const codigo = gerarCodigo(treino, codigoDoExercicio);
     if (codigo === null) {
-      Alert.alert("Não foi possível", "Os exercícios desta série ainda não têm número para o código.");
+      avisar("Não foi possível", "Os exercícios desta série ainda não têm número para o código.");
       return;
     }
     setCopiado(false);
@@ -54,7 +55,7 @@ export default function Compartilhar() {
   async function salvar() {
     const resultado = lerCodigo(texto, idDoCodigo);
     if (!resultado.ok) {
-      Alert.alert("Código inválido", resultado.erro);
+      avisar("Código inválido", resultado.erro);
       return;
     }
 
@@ -73,7 +74,7 @@ export default function Compartilhar() {
       resultado.ignorados > 0
         ? `\n\n${resultado.ignorados} exercício(s) não existem nesta versão do app e ficaram de fora.`
         : "";
-    Alert.alert("Série salva", `"${resultado.nome}" foi adicionada às suas séries.${aviso}`);
+    avisar("Série salva", `"${resultado.nome}" foi adicionada às suas séries.${aviso}`);
   }
 
   return (
