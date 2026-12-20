@@ -1,26 +1,23 @@
 import { useEffect, useState } from "react";
 import { Stack, router, useLocalSearchParams } from "expo-router";
-import {
-  FlatList,
-  Pressable,
-  ScrollView,
-  Text,
-  TextInput,
-  View,
-} from "react-native";
+import { FlatList, Pressable, ScrollView, Text, TextInput, View } from "react-native";
 import { Botao } from "@/components/Botao";
 import { ImagemExercicio } from "@/components/ImagemExercicio";
+import { Seletor } from "@/components/Seletor";
 import {
   atualizarTreino,
   buscarTreino,
   criarTreino,
 } from "@/utils/armazenamento";
 import { TIPOS, buscarPorId, buscarPorTipo, nomeDoGrupo } from "@/utils/exercicios";
+import { normalizar } from "@/utils/texto";
 import { Exercicio, TipoExercicio } from "@/types/exercicio";
 import { ExercicioDoTreino, Treino } from "@/types/treino";
 import { useEstilosMontar } from "@/styles/telas/montar";
 import { useTema } from "@/styles/tema";
-import { avisar } from "@/utils/popup"
+import { avisar } from "@/utils/popup";
+
+const OPCOES_ABAS = TIPOS.map((t) => ({ valor: t.id, rotulo: t.rotulo }));
 
 function prepararAba(tipo: TipoExercicio) {
   const doTipo = buscarPorTipo(tipo);
@@ -50,17 +47,18 @@ function novoItem(exercicioId: string): ExercicioDoTreino {
 }
 
 export default function Montar() {
-  const estilosMontar = useEstilosMontar();
+  const estilos = useEstilosMontar();
   const { cores } = useTema();
   const { id } = useLocalSearchParams<{ id?: string }>();
   const editando = id !== undefined;
 
   const [nome, setNome] = useState("");
+  const [busca, setBusca] = useState("");
   const [existentes, setExistentes] = useState<ExercicioDoTreino[]>([]);
   const [selecionados, setSelecionados] = useState<string[]>([]);
   const [aba, setAba] = useState<TipoExercicio>("academia");
   const [grupoAtivo, setGrupoAtivo] = useState("Todos");
-  const [mostrarSelecionados, setMostrarSelecionados] = useState(false);
+  const [revisando, setRevisando] = useState(false);
   const [expandidos, setExpandidos] = useState<string[]>([]);
 
   useEffect(() => {
@@ -76,15 +74,25 @@ export default function Montar() {
     carregar();
   }, [id]);
 
-  const { grupos, exercicios } = ABAS[aba];
+  const { grupos } = ABAS[aba];
+  const termo = normalizar(busca.trim());
 
-  const exerciciosFiltrados = exercicios.filter((exercicio) => {
-    const grupoCorresponde =
-      grupoAtivo === "Todos" || exercicio.grupoPrincipal === grupoAtivo;
-    const selecaoCorresponde =
-      !mostrarSelecionados || selecionados.includes(exercicio.id);
-    return grupoCorresponde && selecaoCorresponde;
-  });
+  // Na revisão, mostra tudo o que foi escolhido (todas as abas) na ordem da escolha.
+  const base: Exercicio[] = revisando
+    ? selecionados.flatMap((exercicioId) => {
+        const exercicio = buscarPorId(exercicioId);
+        return exercicio === undefined ? [] : [exercicio];
+      })
+    : ABAS[aba].exercicios.filter(
+        (e) => grupoAtivo === "Todos" || e.grupoPrincipal === grupoAtivo
+      );
+
+  const exerciciosFiltrados =
+    termo === ""
+      ? base
+      : base.filter((e) =>
+          normalizar(`${e.nome} ${nomeDoGrupo(e.grupoPrincipal)}`).includes(termo)
+        );
 
   function trocarAba(nova: TipoExercicio) {
     setAba(nova);
@@ -115,7 +123,7 @@ export default function Montar() {
       return;
     }
     if (selecionados.length === 0) {
-      avisar("Atenção", "Selecione pelo menos um exercício.")
+      avisar("Atenção", "Selecione pelo menos um exercício.");
       return;
     }
 
@@ -146,181 +154,168 @@ export default function Montar() {
     const expandido = expandidos.includes(item.id);
 
     return (
-      <View
-        style={[
-          estilosMontar.cartao,
-          selecionado && estilosMontar.cartaoSelecionado,
-        ]}
-      >
-        <View style={estilosMontar.cartaoTopo}>
+      <View style={[estilos.cartao, selecionado && estilos.cartaoSelecionado]}>
+        <View style={estilos.cartaoTopo}>
           <Pressable
-            style={estilosMontar.areaSelecao}
+            style={estilos.areaSelecao}
             onPress={() => alternarSelecao(item.id)}
             accessibilityRole="checkbox"
             accessibilityState={{ checked: selecionado }}
             accessibilityLabel={item.nome}
           >
-            <Text style={estilosMontar.nomeExercicio}>{item.nome}</Text>
-            <Text style={estilosMontar.marcador}>{selecionado ? "☑" : "☐"}</Text>
+            <View style={[estilos.caixa, selecionado && estilos.caixaMarcada]}>
+              {selecionado && <Text style={estilos.textoCaixa}>✓</Text>}
+            </View>
+            <View style={estilos.textos}>
+              <Text style={estilos.nomeExercicio} numberOfLines={2}>
+                {item.nome}
+              </Text>
+              <Text style={estilos.grupo}>{nomeDoGrupo(item.grupoPrincipal)}</Text>
+            </View>
           </Pressable>
 
           <Pressable
-            style={estilosMontar.botaoExpandir}
+            style={estilos.botaoExpandir}
             onPress={() => alternarExpandido(item.id)}
             hitSlop={6}
             accessibilityRole="button"
             accessibilityLabel={expandido ? "Recolher exercício" : "Expandir exercício"}
           >
-            <Text style={estilosMontar.textoExpandir}>{expandido ? "▲" : "▼"}</Text>
+            <Text style={estilos.textoExpandir}>{expandido ? "▲" : "▼"}</Text>
           </Pressable>
         </View>
 
         {expandido && (
           <>
             <ImagemExercicio uri={item.img} animar={false} />
-            <Text style={estilosMontar.descricao}>{item.descricao}</Text>
-            <Text style={estilosMontar.grupo}>{nomeDoGrupo(item.grupoPrincipal)}</Text>
+            <Text style={estilos.descricao}>{item.descricao}</Text>
           </>
         )}
       </View>
     );
   }
 
-  const cabecalho = (
-    <View style={estilosMontar.cabecalhoLista}>
-      {grupos.length > 2 && (
-        <ScrollView
-          horizontal
-          showsHorizontalScrollIndicator={false}
-          keyboardShouldPersistTaps="handled"
-          style={estilosMontar.filtros}
-        >
-          <View style={estilosMontar.filtrosLinha}>
-            {grupos.map((grupo) => {
-              const ativo = grupoAtivo === grupo;
-              return (
-                <Pressable
-                  key={grupo}
-                  onPress={() => setGrupoAtivo(grupo)}
-                  style={[estilosMontar.chip, ativo && estilosMontar.chipAtivo]}
-                >
-                  <Text
-                    style={[
-                      estilosMontar.textoChip,
-                      ativo && estilosMontar.textoChipAtivo,
-                    ]}
-                  >
-                    {nomeDoGrupo(grupo)}
-                  </Text>
-                </Pressable>
-              );
-            })}
-          </View>
-        </ScrollView>
-      )}
+  const textoVazio = revisando && termo === ""
+    ? "Nenhum exercício selecionado."
+    : termo !== ""
+      ? `Nenhum exercício para "${busca.trim()}".`
+      : "Nenhum exercício encontrado.";
 
-      <Pressable
-        onPress={() => setMostrarSelecionados((atual) => !atual)}
-        style={estilosMontar.alternarLinha}
-      >
-        <Text style={estilosMontar.caixa}>{mostrarSelecionados ? "☑" : "☐"}</Text>
-        <Text style={estilosMontar.textoAlternar}>
-          Mostrar apenas selecionados nesta aba
-        </Text>
-      </Pressable>
-    </View>
-  );
+  const total = selecionados.length;
 
   return (
-    <View style={estilosMontar.container}>
-      <Stack.Screen
-        options={{ title: editando ? "Editar série" : "Montar série" }}
+    <View style={estilos.container}>
+      <Stack.Screen options={{ title: editando ? "Editar série" : "Montar série" }} />
+
+      <TextInput
+        style={estilos.campo}
+        value={nome}
+        onChangeText={setNome}
+        placeholderTextColor={cores.textoSecundario}
+        placeholder="Nome da série (ex: Costas e bíceps)"
+        maxLength={60}
       />
 
-      <View style={estilosMontar.fixo}>
-        <Text style={estilosMontar.rotulo}>Nome da série</Text>
+      <View style={estilos.buscaCaixa}>
+        <Text style={estilos.lupa}>🔍</Text>
         <TextInput
-          style={estilosMontar.campo}
-          value={nome}
-          onChangeText={setNome}
+          style={estilos.campoBusca}
+          value={busca}
+          onChangeText={setBusca}
           placeholderTextColor={cores.textoSecundario}
-          placeholder="Ex: Costas e bíceps"
+          placeholder="Buscar exercício"
+          autoCorrect={false}
+          returnKeyType="search"
         />
-
-        <Text style={estilosMontar.rotulo}>
-          Selecionados ({selecionados.length})
-        </Text>
-        {selecionados.length === 0 ? (
-          <Text style={estilosMontar.semSelecao}>
-            Toque nos exercícios abaixo para adicionar.
-          </Text>
-        ) : (
-          <ScrollView
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            keyboardShouldPersistTaps="handled"
-            style={estilosMontar.filtros}
+        {busca !== "" && (
+          <Pressable
+            onPress={() => setBusca("")}
+            hitSlop={8}
+            accessibilityRole="button"
+            accessibilityLabel="Limpar busca"
+            style={estilos.botaoLimpar}
           >
-            <View style={estilosMontar.filtrosLinha}>
-              {selecionados.map((exercicioId) => (
-                <Pressable
-                  key={exercicioId}
-                  onPress={() => alternarSelecao(exercicioId)}
-                  style={estilosMontar.chipSelecionado}
-                  accessibilityRole="button"
-                  accessibilityLabel={`Remover ${buscarPorId(exercicioId)?.nome ?? exercicioId}`}
-                >
-                  <Text style={estilosMontar.textoChipSelecionado}>
-                    {buscarPorId(exercicioId)?.nome ?? exercicioId}  ✕
-                  </Text>
-                </Pressable>
-              ))}
-            </View>
-          </ScrollView>
+            <Text style={estilos.textoLimpar}>✕</Text>
+          </Pressable>
         )}
-
-        <View style={estilosMontar.abas}>
-          {TIPOS.map((tipo) => {
-            const ativa = aba === tipo.id;
-            return (
-              <Pressable
-                key={tipo.id}
-                onPress={() => trocarAba(tipo.id)}
-                style={[estilosMontar.aba, ativa && estilosMontar.abaAtiva]}
-                accessibilityRole="button"
-                accessibilityState={{ selected: ativa }}
-              >
-                <Text
-                  style={[estilosMontar.textoAba, ativa && estilosMontar.textoAbaAtiva]}
-                >
-                  {tipo.rotulo}
-                </Text>
-              </Pressable>
-            );
-          })}
-        </View>
       </View>
 
+      {!revisando && (
+        <>
+          <Seletor opcoes={OPCOES_ABAS} valor={aba} onMudar={trocarAba} />
+
+          {grupos.length > 2 && (
+            <ScrollView
+              horizontal
+              showsHorizontalScrollIndicator={false}
+              keyboardShouldPersistTaps="handled"
+              style={estilos.filtros}
+            >
+              <View style={estilos.filtrosLinha}>
+                {grupos.map((grupo) => {
+                  const ativo = grupoAtivo === grupo;
+                  return (
+                    <Pressable
+                      key={grupo}
+                      onPress={() => setGrupoAtivo(grupo)}
+                      style={[estilos.chip, ativo && estilos.chipAtivo]}
+                    >
+                      <Text style={[estilos.textoChip, ativo && estilos.textoChipAtivo]}>
+                        {nomeDoGrupo(grupo)}
+                      </Text>
+                    </Pressable>
+                  );
+                })}
+              </View>
+            </ScrollView>
+          )}
+        </>
+      )}
+
       <FlatList
-        style={estilosMontar.lista}
-        contentContainerStyle={estilosMontar.listaConteudo}
+        style={estilos.lista}
+        contentContainerStyle={estilos.listaConteudo}
         data={exerciciosFiltrados}
-        extraData={[selecionados, expandidos, estilosMontar]}
+        extraData={[selecionados, expandidos, revisando, estilos]}
         keyExtractor={(e) => e.id}
         renderItem={renderizarExercicio}
-        ListHeaderComponent={cabecalho}
-        ListEmptyComponent={
-          <Text style={estilosMontar.vazio}>Nenhum exercício encontrado.</Text>
-        }
+        ListEmptyComponent={<Text style={estilos.vazio}>{textoVazio}</Text>}
         keyboardShouldPersistTaps="handled"
-        initialNumToRender={6}
+        keyboardDismissMode="on-drag"
+        initialNumToRender={8}
         windowSize={5}
       />
 
-      <Botao
-        titulo={editando ? "Salvar alterações" : "Salvar série"}
-        onPress={salvar}
-      />
+      <View style={estilos.barra}>
+        <Pressable
+          onPress={() => setRevisando((atual) => !atual)}
+          disabled={total === 0 && !revisando}
+          accessibilityRole="button"
+          style={[
+            estilos.botaoSelecionados,
+            revisando && estilos.botaoSelecionadosAtivo,
+            total === 0 && !revisando && estilos.botaoSelecionadosDesativado,
+          ]}
+        >
+          <Text
+            style={[
+              estilos.textoSelecionados,
+              revisando && estilos.textoSelecionadosAtivo,
+            ]}
+          >
+            {revisando
+              ? "‹ Voltar à lista"
+              : `${total} ${total === 1 ? "selecionado" : "selecionados"}`}
+          </Text>
+        </Pressable>
+
+        <View style={estilos.barraSalvar}>
+          <Botao
+            titulo={editando ? "Salvar alterações" : "Salvar série"}
+            onPress={salvar}
+          />
+        </View>
+      </View>
     </View>
   );
 }

@@ -36,7 +36,7 @@ export default function RootLayout() {
         />
       </Stack>
       <PopupHost />
-      <BotaoDev />
+      {/* <BotaoDev /> */}
     </>
   );
 }

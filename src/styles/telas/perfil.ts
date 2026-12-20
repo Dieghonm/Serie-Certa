@@ -160,4 +160,22 @@ export const useEstilosPerfil = criarEstilos((cores) => ({
     fontSize: 12,
     fontWeight: "700",
   },
+    direitaCabecalho: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 10,
+  },
+  setaSecao: { color: cores.primaria, fontSize: 12 },
+  blocoBoneco: {
+    gap: 8,
+    paddingTop: 12,
+    borderTopWidth: 1,
+    borderTopColor: cores.borda,
+  },
+    listaGanhos: {
+    gap: 4,
+    paddingTop: 12,
+    borderTopWidth: 1,
+    borderTopColor: cores.borda,
+  },
 }));

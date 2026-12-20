@@ -6,7 +6,7 @@ import { Botao } from "@/components/Botao";
 import { CartaoExercicio } from "@/components/CartaoExercicio";
 import { Celebracao } from "@/components/Celebracao";
 import { Cronometro } from "@/components/cronometro";
-import { EditarExercicio } from "@/components/EditarExercicio";
+import { PopupExercicio, type ModoPopup } from "@/components/PopupExercicio";
 import type { Conquista } from "@/gamificacao/conquistas";
 import { confeteAleatorio } from "@/gamificacao/confetes";
 import { frasesDisponiveis } from "@/gamificacao/frases";
@@ -31,11 +31,13 @@ type SubidaDeNivel = {
   novo: number;
 };
 
+type EstadoPopup = { modo: ModoPopup; exercicioId: string } | null;
+
 export default function DetalheSerie() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const [treino, setTreino] = useState<Treino | undefined>(undefined);
   const [carregando, setCarregando] = useState(true);
-  const [editandoId, setEditandoId] = useState<string | null>(null);
+  const [popup, setPopup] = useState<EstadoPopup>(null);
   const [concluidos, setConcluidos] = useState<string[]>([]);
   const [celebracao, setCelebracao] = useState<string | null>(null);
   const [subida, setSubida] = useState<SubidaDeNivel | null>(null);
@@ -45,7 +47,7 @@ export default function DetalheSerie() {
   const estilosSerie = useEstilosSerie();
   const [textoXp, setTextoXp] = useState("");
   const [textoSemana, setTextoSemana] = useState("");
-
+  
   useFocusEffect(
     useCallback(() => {
       async function carregar() {
@@ -122,17 +124,14 @@ export default function DetalheSerie() {
     );
   }
 
-  function salvarExercicio(
-    exercicioId: string,
-    alteracoes: Partial<ExercicioDoTreino>
-  ) {
+  function salvarExercicio(exercicioId: string, alteracoes: Partial<ExercicioDoTreino>) {
     if (treino === undefined) return;
     atualizar({
       exercicios: treino.exercicios.map((e) =>
         e.exercicioId === exercicioId ? { ...e, ...alteracoes } : e
       ),
     });
-    setEditandoId(null);
+    setPopup({ modo: "ver", exercicioId });
   }
 
   function mover(indice: number, delta: -1 | 1) {
@@ -158,11 +157,9 @@ export default function DetalheSerie() {
   const { nome, arquivado, exercicios, descanso } = treino;
   const feitos = exercicios.filter((e) => concluidos.includes(e.exercicioId)).length;
   const podeConcluir = feitos > exercicios.length / 2;
-  const indiceEditando = exercicios.findIndex((e) => e.exercicioId === editandoId);
-  const itemEditando = exercicios.find((e) => e.exercicioId === editandoId);
-
-  const exercicioEditando =
-    itemEditando === undefined ? undefined : buscarPorId(itemEditando.exercicioId);
+  const indiceAberto = exercicios.findIndex((e) => e.exercicioId === popup?.exercicioId);
+  const itemAberto = exercicios.find((e) => e.exercicioId === popup?.exercicioId);
+  const exercicioAberto = itemAberto === undefined ? undefined : buscarPorId(itemAberto.exercicioId);
 
   return (
     <View style={estilosSerie.container}>
@@ -196,7 +193,7 @@ export default function DetalheSerie() {
               item={item}
               editavel={!arquivado}
               concluido={concluidos.includes(item.exercicioId)}
-              onEditar={() => setEditandoId(item.exercicioId)}
+              onAbrir={() => setPopup({ modo: "ver", exercicioId: item.exercicioId })}
               onAlternarConcluido={() => alternarConcluido(item.exercicioId)}
             />
           );
@@ -249,21 +246,20 @@ export default function DetalheSerie() {
         )}
       </ScrollView>
 
-      {itemEditando !== undefined && (
-        <EditarExercicio
-          key={itemEditando.exercicioId}
-          nome={exercicioEditando?.nome ?? ""}
-          emSegundos={exercicioEditando?.emSegundos ?? false}
-          emMinutos={exercicioEditando?.emMinutos ?? false}
-          item={itemEditando}
-          posicao={indiceEditando + 1}
+      {popup !== null && itemAberto !== undefined && exercicioAberto !== undefined && (
+        <PopupExercicio
+          modo={popup.modo}
+          exercicio={exercicioAberto}
+          item={itemAberto}
+          editavel={!arquivado}
+          posicao={indiceAberto + 1}
           total={exercicios.length}
-          onSubir={() => mover(indiceEditando, -1)}
-          onDescer={() => mover(indiceEditando, 1)}
-          onSalvar={(alteracoes) =>
-            salvarExercicio(itemEditando.exercicioId, alteracoes)
-          }
-          onFechar={() => setEditandoId(null)}
+          onEditar={() => setPopup({ modo: "editar", exercicioId: itemAberto.exercicioId })}
+          onVoltar={() => setPopup({ modo: "ver", exercicioId: itemAberto.exercicioId })}
+          onSubir={() => mover(indiceAberto, -1)}
+          onDescer={() => mover(indiceAberto, 1)}
+          onSalvar={(alteracoes) => salvarExercicio(itemAberto.exercicioId, alteracoes)}
+          onFechar={() => setPopup(null)}
         />
       )}
 

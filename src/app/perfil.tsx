@@ -1,6 +1,6 @@
-import { useCallback, useState } from "react";
+import { useCallback, useState, type ReactNode } from "react";
 import { useFocusEffect } from "expo-router";
-import { ScrollView, Text, View } from "react-native";
+import { Pressable, ScrollView, Text, View } from "react-native";
 import { BarraProgressoNivel } from "@/components/BarraProgressoNivel";
 import { IconeNivel } from "@/components/IconeNivel";
 import { Seletor } from "@/components/Seletor";
@@ -45,6 +45,101 @@ function Estatistica({ rotulo, valor }: { rotulo: string; valor: string }) {
   );
 }
 
+type PropsSecao = {
+  titulo: string;
+  contador?: string;
+  children: ReactNode;
+};
+
+function Secao({ titulo, contador, children }: PropsSecao) {
+  const estilos = useEstilosPerfil();
+  const [aberta, setAberta] = useState(false);
+
+  return (
+    <View style={estilos.cartao}>
+      <Pressable
+        onPress={() => setAberta((atual) => !atual)}
+        hitSlop={6}
+        accessibilityRole="button"
+        accessibilityState={{ expanded: aberta }}
+        accessibilityLabel={`${titulo}, ${aberta ? "recolher" : "expandir"}`}
+        style={estilos.cabecalhoCartao}
+      >
+        <Text style={estilos.titulo}>{titulo}</Text>
+        <View style={estilos.direitaCabecalho}>
+          {contador !== undefined && (
+            <Text style={estilos.contadorConquistas}>{contador}</Text>
+          )}
+          <Text style={estilos.setaSecao}>{aberta ? "▲" : "▼"}</Text>
+        </View>
+      </Pressable>
+
+      {aberta && children}
+    </View>
+  );
+}
+
+function CartaoPremios({ nivel, xpTotal }: { nivel: number; xpTotal: number }) {
+  const estilos = useEstilosPerfil();
+  const [aberto, setAberto] = useState(false);
+  const marco = proximoMarco(nivel);
+  const ganhos = RECOMPENSAS.filter((r) => estaDesbloqueada(r.tipo, r.id, nivel));
+
+  return (
+    <View style={estilos.cartao}>
+      <Pressable
+        onPress={() => setAberto((atual) => !atual)}
+        hitSlop={6}
+        accessibilityRole="button"
+        accessibilityState={{ expanded: aberto }}
+        accessibilityLabel={`Próximo prêmio, ${aberto ? "recolher" : "expandir"}`}
+        style={estilos.cabecalhoCartao}
+      >
+        <Text style={estilos.titulo}>Próximo prêmio</Text>
+        <View style={estilos.direitaCabecalho}>
+          <Text style={estilos.contadorConquistas}>{`${ganhos.length} ganhos`}</Text>
+          <Text style={estilos.setaSecao}>{aberto ? "▲" : "▼"}</Text>
+        </View>
+      </Pressable>
+
+      {marco === null ? (
+        <Text style={estilos.premioInfo}>Você já desbloqueou todos os prêmios!</Text>
+      ) : (
+        <>
+          {marco.recompensas.map((r) => (
+            <View key={`${r.tipo}-${r.id}`} style={estilos.premioLinha}>
+              <Text style={estilos.premioIcone}>{ICONES_RECOMPENSA[r.tipo]}</Text>
+              <Text style={estilos.premioNome}>{r.nome}</Text>
+            </View>
+          ))}
+          <Text style={estilos.premioInfo}>
+            {`Nível ${marco.nivel} · faltam ${formatarNumero(
+              Math.max(0, xpTotalDoNivel(marco.nivel) - xpTotal)
+            )} XP`}
+          </Text>
+        </>
+      )}
+
+      {aberto && (
+        <View style={estilos.listaGanhos}>
+          <Text style={estilos.titulo}>Já ganhos</Text>
+          {ganhos.map((r) => (
+            <View key={`${r.tipo}-${r.id}`} style={estilos.linhaPremio}>
+              <Text style={estilos.marca}>✓</Text>
+              <Text style={estilos.nomeLinha}>
+                {`${ICONES_RECOMPENSA[r.tipo]} ${r.nome}`}
+              </Text>
+              <Text style={estilos.nivelLinha}>
+                {r.nivel <= 1 ? "Desde o início" : `Nível ${r.nivel}`}
+              </Text>
+            </View>
+          ))}
+        </View>
+      )}
+    </View>
+  );
+}
+
 export default function Perfil() {
   const estilos = useEstilosPerfil();
   const genero = useGenero();
@@ -70,11 +165,7 @@ export default function Perfil() {
   const bonus = escudosDeNivel(info.nivel);
   const semana = calcularProgressoSemana(datas, chaveHoje(), bonus);
   const situacao = analisarSemanas(datas, chaveHoje(), bonus);
-  const marco = proximoMarco(info.nivel);
   const faltamNivel = info.xpNecessario - info.xpNoNivel;
-  const idsProximos = new Set(
-    marco === null ? [] : marco.recompensas.map((r) => `${r.tipo}-${r.id}`)
-  );
   const idsConquistas = new Set(
     conquistasCumpridas(dados.conclusoes, dados.xpTotal).map((c) => c.id)
   );
@@ -114,6 +205,15 @@ export default function Perfil() {
         </View>
 
         <Text style={estilos.faltam}>{textoFaltam}</Text>
+
+        <View style={estilos.blocoBoneco}>
+          <Text style={estilos.titulo}>Boneco</Text>
+          <Seletor
+            opcoes={OPCOES_BONECO}
+            valor={genero}
+            onMudar={(novo) => salvarGenero(novo)}
+          />
+        </View>
       </View>
 
       <View style={estilos.cartao}>
@@ -132,51 +232,6 @@ export default function Perfil() {
             {`Semanas protegidas até agora: ${situacao.protegidas}`}
           </Text>
         )}
-      </View>
-
-      <View style={estilos.cartao}>
-        <Text style={estilos.titulo}>Próximo prêmio</Text>
-        {marco === null ? (
-          <Text style={estilos.premioInfo}>Você já desbloqueou todos os prêmios!</Text>
-        ) : (
-          <>
-            {marco.recompensas.map((r) => (
-              <View key={`${r.tipo}-${r.id}`} style={estilos.premioLinha}>
-                <Text style={estilos.premioIcone}>{ICONES_RECOMPENSA[r.tipo]}</Text>
-                <Text style={estilos.premioNome}>{r.nome}</Text>
-              </View>
-            ))}
-            <Text style={estilos.premioInfo}>
-              {`Nível ${marco.nivel} · faltam ${formatarNumero(
-                Math.max(0, xpTotalDoNivel(marco.nivel) - info.xpTotal)
-              )} XP`}
-            </Text>
-          </>
-        )}
-      </View>
-
-      <View style={estilos.cartao}>
-        <View style={estilos.cabecalhoCartao}>
-          <Text style={estilos.titulo}>Conquistas</Text>
-          <Text style={estilos.contadorConquistas}>
-            {`${idsConquistas.size}/${CONQUISTAS.length}`}
-          </Text>
-        </View>
-        <View style={estilos.grade}>
-          {CONQUISTAS.map((c) => {
-            const feita = idsConquistas.has(c.id);
-            return (
-              <View
-                key={c.id}
-                style={[estilos.conquista, !feita && estilos.conquistaBloqueada]}
-              >
-                <Text style={estilos.conquistaIcone}>{feita ? c.icone : "🔒"}</Text>
-                <Text style={estilos.conquistaNome}>{c.nome}</Text>
-                <Text style={estilos.conquistaDescricao}>{c.descricao}</Text>
-              </View>
-            );
-          })}
-        </View>
       </View>
 
       <View style={estilos.cartao}>
@@ -210,39 +265,27 @@ export default function Perfil() {
         </View>
       </View>
 
-      <View style={estilos.cartao}>
-        <Text style={estilos.titulo}>Boneco</Text>
-        <Seletor
-          opcoes={OPCOES_BONECO}
-          valor={genero}
-          onMudar={(novo) => salvarGenero(novo)}
-        />
-      </View>
-
-      <View style={estilos.cartao}>
-        <Text style={estilos.titulo}>Todos os prêmios</Text>
-        {RECOMPENSAS.map((r) => {
-          const liberado = estaDesbloqueada(r.tipo, r.id, info.nivel);
-          const proxima = idsProximos.has(`${r.tipo}-${r.id}`);
-
-          return (
-            <View
-              key={`${r.tipo}-${r.id}`}
-              style={[estilos.linhaPremio, proxima && estilos.linhaProxima]}
-            >
-              <Text style={estilos.marca}>{liberado ? "✓" : "🔒"}</Text>
-              <Text
-                style={[estilos.nomeLinha, !liberado && estilos.nomeLinhaBloqueado]}
+      <Secao
+        titulo="Conquistas"
+        contador={`${idsConquistas.size}/${CONQUISTAS.length}`}
+      >
+        <View style={estilos.grade}>
+          {CONQUISTAS.map((c) => {
+            const feita = idsConquistas.has(c.id);
+            return (
+              <View
+                key={c.id}
+                style={[estilos.conquista, !feita && estilos.conquistaBloqueada]}
               >
-                {`${ICONES_RECOMPENSA[r.tipo]} ${r.nome}`}
-              </Text>
-              <Text style={estilos.nivelLinha}>
-                {r.nivel <= 1 ? "Desde o início" : `Nível ${r.nivel}`}
-              </Text>
-            </View>
-          );
-        })}
-      </View>
+                <Text style={estilos.conquistaIcone}>{feita ? c.icone : "🔒"}</Text>
+                <Text style={estilos.conquistaNome}>{c.nome}</Text>
+                <Text style={estilos.conquistaDescricao}>{c.descricao}</Text>
+              </View>
+            );
+          })}
+        </View>
+      </Secao>
+      <CartaoPremios nivel={info.nivel} xpTotal={dados.xpTotal} />
     </ScrollView>
   );
 }

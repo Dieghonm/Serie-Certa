@@ -12,13 +12,16 @@ export const useEstilosBotao = criarEstilos((cores) => ({
     alignItems: "center",
     justifyContent: "center",
   },
+  // Fundo opaco (não depende da imagem de fundo) + contorno na cor de destaque
   secundario: {
-    backgroundColor: cores.superficie,
-    borderColor: cores.borda,
+    backgroundColor: cores.cartaoSolido,
+    borderColor: cores.primaria,
+    borderWidth: 1.5,
   },
   perigo: {
-    backgroundColor: "transparent",
+    backgroundColor: cores.cartaoSolido,
     borderColor: cores.perigo,
+    borderWidth: 1.5,
   },
   texto: {
     color: cores.textoSobrePrimaria,
