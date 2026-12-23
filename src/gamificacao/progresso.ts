@@ -2,6 +2,7 @@ import { lerXpTotal, registrarGanho } from "@/gamificacao/armazenamento";
 import { conquistasNovas, type Conquista } from "@/gamificacao/conquistas";
 import { escudosDeNivel } from "@/gamificacao/escudos";
 import { calcularNivel, type InfoNivel } from "@/gamificacao/nivel";
+import { encerrarTituloFrango } from "@/gamificacao/frango";
 import {
   calcularProgressoSemana,
   mensagemDaSemana,
@@ -20,6 +21,7 @@ import { listarConclusoes, registrarConclusao } from "@/utils/armazenamento";
 import { chaveHoje } from "@/utils/datas";
 import { buscarPorId } from "@/utils/exercicios";
 import { musculosDosExercicios } from "@/utils/musculos";
+import { salvarCabeca } from "@/utils/preferencias";
 
 export type ResultadoConclusao = {
   ganho: GanhoXp;
@@ -77,12 +79,19 @@ export async function concluirTreinoComXp(
   );
   const mensagemSemana = mensagemDaSemana(ganho, semana);
 
+  encerrarTituloFrango();
+
+  // Cabeça ganha por nível já entra equipada
+  const premios = recompensasDesbloqueadas(antes.nivel, depois.nivel);
+  const novaCabeca = premios.filter((p) => p.tipo === "cabeca" && p.id !== "nova").pop();
+  if (novaCabeca !== undefined) salvarCabeca(novaCabeca.id);
+
   return {
     ganho,
     antes,
     depois,
     subiuDeNivel: depois.nivel > antes.nivel,
-    premios: recompensasDesbloqueadas(antes.nivel, depois.nivel),
+    premios,
     conquistas: conquistasNovas(
       { conclusoes, xpTotal: xpAntes },
       { conclusoes: conclusoesDepois, xpTotal: xpDepois },

@@ -7,6 +7,8 @@ import { PadraoFundo } from "@/components/PadraoFundo";
 import { Seletor } from "@/components/Seletor";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
 import { BONECOS, CABECAS, type OpcaoCabeca } from "@/gamificacao/recompensas";
+import { cabecaEspecial } from "@/gamificacao/especiais";
+import { frangoDesbloqueado } from "@/gamificacao/frango";
 import { calcularNivel } from "@/gamificacao/nivel";
 import { estaDesbloqueada, nivelDaRecompensa } from "@/gamificacao/recompensas";
 import { useEstilosConfiguracoes } from "@/styles/components/configuracoes";
@@ -19,6 +21,7 @@ import {
   salvarTema,
   useBonecoSalvo,
   useCabecaSalva,
+  useGenero,
 } from "@/utils/preferencias";
 
 type Aba = "fundos" | "paletas" | "bonecos" | "cabecas";
@@ -145,6 +148,7 @@ export function Configuracoes({ visivel, onFechar }: Props) {
   const fundoAtual = useFundo();
   const bonecoAtual = useBonecoSalvo() ?? "padrao";
   const cabecaAtual = useCabecaSalva() ?? "padrao";
+  const genero = useGenero();
   const [aba, setAba] = useState<Aba>("fundos");
   const [nivel, setNivel] = useState(1);
 
@@ -207,13 +211,16 @@ export function Configuracoes({ visivel, onFechar }: Props) {
       });
     }
 
-    return CABECAS.map((c) => (
+    const especial = cabecaEspecial(genero);
+    const cabecas = CABECAS.filter((c) => c.id !== "frango" || frangoDesbloqueado());
+
+    return (especial ? [especial, ...cabecas] : cabecas).map((c) => (
       <ItemOpcao
         key={c.id}
         nome={c.nome}
         previa={<PreviaCabeca cabeca={c} />}
         selecionado={c.id === cabecaAtual}
-        bloqueado={!estaDesbloqueada("cabeca", c.id, nivel)}
+        bloqueado={c !== especial && c.id !== "frango" && !estaDesbloqueada("cabeca", c.id, nivel)}
         nivelNecessario={nivelDaRecompensa("cabeca", c.id)}
         onPress={() => salvarCabeca(c.id)}
       />

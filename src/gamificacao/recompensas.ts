@@ -46,8 +46,7 @@ export const RECOMPENSAS: Recompensa[] = [
   r(1, "cabeca", "padrao", "Cabeça Padrão"),
   r(1, "titulo", "iniciante", "Título Iniciante"),
 
-  r(2, "cabeca", "frango", "Cabeça Frango"),
-  r(2, "titulo", "frango", "Título Frango"),
+  r(2, "cabeca", "bone", "Cabeça Boné"),
 
   r(3, "paleta", "roxo", "Paleta Lilás"),
   r(4, "fundo", "roxo", "Fundo Lilás"),
@@ -221,10 +220,14 @@ export type OpcaoCabeca = {
 
 export const AJUSTE_PADRAO: AjusteCabeca = { escala: 2.1, deslocamentoY: 0 };
 
-const AJUSTE_CHAPEU: AjusteCabeca = { escala: 2.5, deslocamentoY: -0.2 };
+export const AJUSTE_CHAPEU: AjusteCabeca = { escala: 2.5, deslocamentoY: -0.2 };
 
 // Para a cabeça "nova", adicione aqui uma linha "nova" quando as imagens estiverem prontas
 const IMAGENS_CABECA: Record<string, ImagensCabeca> = {
+  bone: {
+    frente: require("../../assets/cabecas/bone_frente.png"),
+    verso: require("../../assets/cabecas/bone_verso.png"),
+  },
   frango: {
     frente: require("../../assets/cabecas/frango_frente.png"),
     verso: require("../../assets/cabecas/frango_verso.png"),
@@ -256,15 +259,20 @@ const IMAGENS_CABECA: Record<string, ImagensCabeca> = {
 };
 
 const AJUSTES_CABECA: Record<string, AjusteCabeca> = {
+  bone: AJUSTE_CHAPEU,
   "chapeu-chopper": AJUSTE_CHAPEU,
   "chapeu-palha": AJUSTE_CHAPEU,
 };
 
-export const CABECAS: OpcaoCabeca[] = doTipo("cabeca", "Cabeça ").map((c) => ({
-  ...c,
-  imagens: IMAGENS_CABECA[c.id],
-  ajuste: AJUSTES_CABECA[c.id],
-}));
+export const CABECAS: OpcaoCabeca[] = [
+  ...doTipo("cabeca", "Cabeça ").map((c) => ({
+    ...c,
+    imagens: IMAGENS_CABECA[c.id],
+    ajuste: AJUSTES_CABECA[c.id],
+  })),
+  // Não vem por nível: é ganha ao abandonar um treino (ver frango.ts)
+  { id: "frango", nome: "Frango", nivel: 1, imagens: IMAGENS_CABECA.frango },
+];
 
 export function cabecaPorId(id: string | null): OpcaoCabeca | undefined {
   return CABECAS.find((c) => c.id === id);

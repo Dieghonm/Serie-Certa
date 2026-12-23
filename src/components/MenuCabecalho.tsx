@@ -5,8 +5,8 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Configuracoes } from "@/components/Configuracoes";
 import { IconeNivel } from "@/components/IconeNivel";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
+import { tituloAtual } from "@/gamificacao/frango";
 import { calcularNivel } from "@/gamificacao/nivel";
-import { tituloDoNivel } from "@/gamificacao/recompensas";
 import { useEstilosMenuCabecalho } from "@/styles/components/menuCabecalho";
 import { formatarNumero } from "@/utils/numeros";
 
@@ -99,7 +99,7 @@ export function MenuCabecalho() {
               <View style={estilos.cabecalhoTextos}>
                 <Text style={estilos.cabecalhoNivel}>{`Nível ${info.nivel}`}</Text>
                 <Text style={estilos.cabecalhoXp}>
-                  {`${tituloDoNivel(info.nivel).nome} · ${formatarNumero(info.xpTotal)} XP`}
+                  {`${tituloAtual(info.nivel).nome} · ${formatarNumero(info.xpTotal)} XP`}
                 </Text>
               </View>
             </View>

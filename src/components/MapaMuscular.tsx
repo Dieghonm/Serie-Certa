@@ -1,7 +1,8 @@
 import { Text, useWindowDimensions, View } from "react-native";
 import Body, { type ExtendedBodyPart, type Slug } from "react-native-body-highlighter";
 import { Image } from "expo-image";
-import { AJUSTE_PADRAO, cabecaPorId, type OpcaoCabeca } from "@/gamificacao/recompensas";
+import { AJUSTE_PADRAO, type OpcaoCabeca } from "@/gamificacao/recompensas";
+import { cabecaEmUso } from "@/gamificacao/especiais";
 import { useEstilosMapaMuscular } from "@/styles/components/mapaMuscular";
 import { useCoresBoneco } from "@/styles/boneco";
 import { Conclusao } from "@/types/treino";
@@ -80,7 +81,7 @@ export function MapaMuscular({ conclusoes }: { conclusoes: Conclusao[] }) {
   const coresBoneco = useCoresBoneco();
   const { width } = useWindowDimensions();
   const genero = useGenero();
-  const cabeca = cabecaPorId(useCabecaSalva());
+  const cabeca = cabecaEmUso(useCabecaSalva(), genero);
   const escala = Math.min(0.6, (width - 80) / 400);
 
   const neutras = ["head", "neck", "hands", "knees", "ankles", "feet"] as const;

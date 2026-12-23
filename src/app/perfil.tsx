@@ -8,6 +8,7 @@ import { lerXpTotal } from "@/gamificacao/armazenamento";
 import { CONQUISTAS, conquistasCumpridas } from "@/gamificacao/conquistas";
 import { analisarSemanas, escudosDeNivel } from "@/gamificacao/escudos";
 import { corDoNivel } from "@/gamificacao/icone";
+import { tituloAtual } from "@/gamificacao/frango";
 import { calcularNivel, xpTotalDoNivel } from "@/gamificacao/nivel";
 import { calcularProgressoSemana } from "@/gamificacao/progressoSemana";
 import {
@@ -15,7 +16,6 @@ import {
   RECOMPENSAS,
   estaDesbloqueada,
   proximoMarco,
-  tituloDoNivel,
 } from "@/gamificacao/recompensas";
 import { useEstilosPerfil } from "@/styles/telas/perfil";
 import { listarConclusoes } from "@/utils/armazenamento";
@@ -160,7 +160,7 @@ export default function Perfil() {
 
   const info = calcularNivel(dados.xpTotal);
   const cor = corDoNivel(info.nivel);
-  const titulo = tituloDoNivel(info.nivel);
+  const titulo = tituloAtual(info.nivel);
   const datas = dados.conclusoes.map((c) => c.data);
   const bonus = escudosDeNivel(info.nivel);
   const semana = calcularProgressoSemana(datas, chaveHoje(), bonus);

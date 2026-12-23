@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Stack, router, useFocusEffect, useLocalSearchParams } from "expo-router";
 import { ScrollView, Text, View } from "react-native"
 import { AcoesTreino } from "@/components/AcoesTreino";
@@ -7,6 +7,7 @@ import { CartaoExercicio } from "@/components/CartaoExercicio";
 import { Celebracao } from "@/components/Celebracao";
 import { Cronometro } from "@/components/cronometro";
 import { PopupExercicio, type ModoPopup } from "@/components/PopupExercicio";
+import { ganharFrango, MINIMO_FRANGO } from "@/gamificacao/frango";
 import type { Conquista } from "@/gamificacao/conquistas";
 import { confeteAleatorio } from "@/gamificacao/confetes";
 import { frasesDisponiveis } from "@/gamificacao/recompensas";
@@ -20,7 +21,7 @@ import {
 import { buscarPorId } from "@/utils/exercicios";
 import { useEstilosSerie } from "@/styles/telas/serie";
 import { DESCANSO_PADRAO, ExercicioDoTreino, Treino } from "@/types/treino";
-import { confirmar } from "@/utils/popup"
+import { avisar, confirmar } from "@/utils/popup"
 
 const DURACAO_CELEBRACAO = 2000;
 const DURACAO_SUBIDA_NIVEL = 3200;
@@ -48,6 +49,27 @@ export default function DetalheSerie() {
   const [textoXp, setTextoXp] = useState("");
   const [textoSemana, setTextoSemana] = useState("");
   
+  const abandonando = useRef(false);
+
+  useEffect(() => {
+    if (treino === undefined || treino.arquivado || celebracao !== null) {
+      abandonando.current = false;
+      return;
+    }
+    const marcados = treino.exercicios.filter((e) => concluidos.includes(e.exercicioId)).length;
+    abandonando.current = marcados >= MINIMO_FRANGO && marcados <= treino.exercicios.length / 2;
+  }, [treino, concluidos, celebracao]);
+
+  // Vale para qualquer saída da tela: botão, seta de voltar ou gesto
+  useEffect(
+    () => () => {
+      if (!abandonando.current) return;
+      ganharFrango();
+      avisar("Virou frango! 🐔", "Você saiu antes da metade do treino.");
+    },
+    []
+  );
+
   useFocusEffect(
     useCallback(() => {
       async function carregar() {

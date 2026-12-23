@@ -7,6 +7,7 @@ import {
   prepararSeriesIniciais,
 } from "@/utils/armazenamento";
 import { chaveHoje } from "@/utils/datas";
+import { atualizarCabecaEspecial } from "@/gamificacao/especiais";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
 import { analisarSemanas, escudosDeNivel } from "@/gamificacao/escudos";
 import { calcularNivel, type InfoNivel } from "@/gamificacao/nivel";
@@ -33,6 +34,7 @@ export default function Inicio() {
 
   useFocusEffect(
     useCallback(() => {
+      atualizarCabecaEspecial();
       async function carregar() {
         await prepararSeriesIniciais();
         const todos = await listarTreinos();
