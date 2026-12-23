@@ -1,9 +1,15 @@
+// PROPAGANDA DESLIGADA PARA TESTE
+export function BannerAnuncio() {
+  return null;
+}
+
+/* CÓDIGO ORIGINAL
 import { Platform, View } from "react-native";
 import { useEstilosPopupExercicio } from "@/styles/components/popupExercicio";
 import { temAnuncios } from "@/utils/anuncios";
 
-const BLOCO_ANDROID = "ca-app-pub-7575632514010930~1069962407";
-const BLOCO_IOS = "ca-app-pub-7575632514010930~7990768982";
+const BLOCO_ANDROID = "";
+const BLOCO_IOS = "";
 
 export function BannerAnuncio() {
   const estilos = useEstilosPopupExercicio();
@@ -24,3 +30,4 @@ export function BannerAnuncio() {
     </View>
   );
 }
+*/

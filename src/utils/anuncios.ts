@@ -1,3 +1,9 @@
+// PROPAGANDA DESLIGADA PARA TESTE
+export const temAnuncios = false;
+
+export function iniciarAnuncios() {}
+
+/* CÓDIGO ORIGINAL
 import { TurboModuleRegistry } from "react-native";
 
 export const temAnuncios =
@@ -9,3 +15,4 @@ export function iniciarAnuncios() {
     mobileAds().initialize();
   });
 }
+*/

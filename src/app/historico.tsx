@@ -23,6 +23,7 @@ import { Conclusao, Nota } from "@/types/treino";
 import { useEstilosCalendario } from "@/styles/telas/calendario";
 import { useTema } from "@/styles/tema";
 import { confirmar } from "@/utils/popup";
+import { useEspacoInferior } from "@/utils/espacoInferior";
 
 const SEMANA = ["D", "S", "T", "Q", "Q", "S", "S"];
 
@@ -50,6 +51,8 @@ export default function Historico() {
   const [notas, setNotas] = useState<Nota[]>([]);
   const [diaAberto, setDiaAberto] = useState<string | null>(null);
   const [rascunho, setRascunho] = useState("");
+  const paddingBottom = useEspacoInferior();
+  
 
   useFocusEffect(
     useCallback(() => {
@@ -126,7 +129,7 @@ export default function Historico() {
   }
 
   return (
-    <View style={estilos.container}>
+    <View style={[estilos.container, { paddingBottom }]}>
       <View style={estilos.cabecalho}>
         <Pressable style={estilos.botaoMes} onPress={() => mudarMes(-1)}>
           <Text style={estilos.textoBotaoMes}>‹</Text>

@@ -16,6 +16,7 @@ import { ExercicioDoTreino, Treino } from "@/types/treino";
 import { useEstilosMontar } from "@/styles/telas/montar";
 import { useTema } from "@/styles/tema";
 import { avisar } from "@/utils/popup";
+import { useEspacoInferior } from "@/utils/espacoInferior";
 
 const OPCOES_ABAS = TIPOS.map((t) => ({ valor: t.id, rotulo: t.rotulo }));
 
@@ -60,6 +61,7 @@ export default function Montar() {
   const [grupoAtivo, setGrupoAtivo] = useState("Todos");
   const [revisando, setRevisando] = useState(false);
   const [expandidos, setExpandidos] = useState<string[]>([]);
+  const paddingBottom = useEspacoInferior();
 
   useEffect(() => {
     if (id === undefined) return;
@@ -154,7 +156,7 @@ export default function Montar() {
     const expandido = expandidos.includes(item.id);
 
     return (
-      <View style={[estilos.cartao, selecionado && estilos.cartaoSelecionado]}>
+      <View style={[estilos.cartao, selecionado && estilos.cartaoSelecionado, { paddingBottom }]}>
         <View style={estilos.cartaoTopo}>
           <Pressable
             style={estilos.areaSelecao}

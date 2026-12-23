@@ -5,10 +5,12 @@ import { CartaoTreino } from "@/components/cartaoTreino";
 import { listarTreinos } from "@/utils/armazenamento";
 import { Treino } from "@/types/treino";
 import { useEstilosHistorico } from "@/styles/telas/historico";
+import { useEspacoInferior } from "@/utils/espacoInferior";
 
 export default function Arquivadas() {
   const [treinos, setTreinos] = useState<Treino[]>([]);
   const estilosHistorico = useEstilosHistorico();
+  const paddingBottom = useEspacoInferior();
 
   useFocusEffect(
     useCallback(() => {
@@ -21,7 +23,7 @@ export default function Arquivadas() {
   );
 
   return (
-    <View style={estilosHistorico.container}>
+    <View style={[estilosHistorico.container, { paddingBottom }]}>
       <FlatList
         contentContainerStyle={estilosHistorico.lista}
         data={treinos}

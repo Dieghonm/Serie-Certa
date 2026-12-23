@@ -21,6 +21,7 @@ import { Botao } from "@/components/Botao";
 import { BarraNivel } from "@/components/BarraNivel";
 import { CartaoTreino } from "@/components/cartaoTreino";
 import { MapaMuscular } from "@/components/MapaMuscular";
+import { useEspacoInferior } from "@/utils/espacoInferior";
 
 export default function Inicio() {
   const [treinos, setTreinos] = useState<Treino[]>([]);
@@ -31,6 +32,7 @@ export default function Inicio() {
     calcularProgressoSemana([], chaveHoje())
   );
   const estilosInicio = useEstilosInicio();
+  const paddingBottom = useEspacoInferior();
 
   useFocusEffect(
     useCallback(() => {
@@ -57,7 +59,7 @@ export default function Inicio() {
   );
 
   return (
-    <View style={estilosInicio.container}>
+    <View style={[estilosInicio.container, { paddingBottom }]}>
       <BarraNivel
         info={nivel}
         semana={semana}
