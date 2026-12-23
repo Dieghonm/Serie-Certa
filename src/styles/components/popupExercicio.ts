@@ -92,17 +92,5 @@ export const useEstilosPopupExercicio = criarEstilos((cores) => ({
   textoComentario: { color: cores.texto, lineHeight: 20 },
 
   acoes: { gap: espacamentos.pequeno },
-
-  // Margem grande para o banner não ficar colado nos botões (evita clique acidental)
-  banner: {
-    marginTop: espacamentos.grande,
-    height: 60,
-    borderRadius: raios.medio,
-    borderWidth: 1,
-    borderStyle: "dashed",
-    borderColor: cores.borda,
-    alignItems: "center",
-    justifyContent: "center",
-  },
-  textoBanner: { color: cores.textoSecundario, fontSize: 12 },
+  banner: { marginTop: espacamentos.grande, alignItems: "center" },
 }));

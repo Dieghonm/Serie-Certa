@@ -9,7 +9,7 @@ import { Cronometro } from "@/components/cronometro";
 import { PopupExercicio, type ModoPopup } from "@/components/PopupExercicio";
 import type { Conquista } from "@/gamificacao/conquistas";
 import { confeteAleatorio } from "@/gamificacao/confetes";
-import { frasesDisponiveis } from "@/gamificacao/frases";
+import { frasesDisponiveis } from "@/gamificacao/recompensas";
 import { concluirTreinoComXp } from "@/gamificacao/progresso";
 import type { Recompensa } from "@/gamificacao/recompensas";
 import {

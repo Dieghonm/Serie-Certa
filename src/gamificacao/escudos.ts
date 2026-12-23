@@ -8,8 +8,10 @@ import {
   inicioDaSemana,
   semanaAnterior,
 } from "@/gamificacao/semana";
+import { RECOMPENSAS } from "@/gamificacao/recompensas";
 
-export const NIVEIS_ESCUDO = [14, 21, 34, 44, 53, 63, 73, 83, 93];
+export const NIVEIS_ESCUDO = RECOMPENSAS.filter((r) => r.tipo === "escudo").map((r) => r.nivel);
+
 
 export function escudosDeNivel(nivel: number): number {
   return NIVEIS_ESCUDO.filter((n) => n <= nivel).length;

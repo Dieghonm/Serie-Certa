@@ -1,4 +1,4 @@
-import { BONECOS } from "@/gamificacao/bonecos";
+import { BONECOS } from "@/gamificacao/recompensas";
 import { useTema } from "@/styles/tema";
 import { useBonecoSalvo } from "@/utils/preferencias";
 

@@ -1,54 +1,26 @@
-import { Text, View } from "react-native";
+import { Platform, View } from "react-native";
 import { useEstilosPopupExercicio } from "@/styles/components/popupExercicio";
+import { temAnuncios } from "@/utils/anuncios";
 
-// Troque o conteúdo deste componente pelo banner real da sua rede de anúncios.
+const BLOCO_ANDROID = "ca-app-pub-7575632514010930~1069962407";
+const BLOCO_IOS = "ca-app-pub-7575632514010930~7990768982";
+
 export function BannerAnuncio() {
   const estilos = useEstilosPopupExercicio();
+  if (!temAnuncios) return null;
+
+  const { BannerAd, BannerAdSize, TestIds } =
+    require("react-native-google-mobile-ads") as typeof import("react-native-google-mobile-ads");
+
+  const bloco = Platform.OS === "ios" ? BLOCO_IOS : BLOCO_ANDROID;
+
   return (
-    <View style={estilos.banner} accessibilityLabel="Espaço de anúncio">
-      <Text style={estilos.textoBanner}>Anúncio</Text>
+    <View style={estilos.banner}>
+      <BannerAd
+        unitId={__DEV__ || !bloco ? TestIds.BANNER : bloco}
+        size={BannerAdSize.BANNER}
+        onAdFailedToLoad={(erro) => console.log("Erro no banner:", erro)}
+      />
     </View>
   );
 }
-
-// import { Platform, Text, View } from "react-native";
-// import { useEstilosPopupExercicio } from "@/styles/components/popupExercicio";
-
-// export function BannerAnuncio() {
-//   const estilos = useEstilosPopupExercicio();
-
-//   // Na Web, mantém o espaço reservado sem importar o SDK nativo
-//   if (Platform.OS === "web") {
-//     return (
-//       <View style={estilos.banner} accessibilityLabel="Espaço de anúncio">
-//         <Text style={estilos.textoBanner}>Anúncio</Text>
-//       </View>
-//     );
-//   }
-
-//   // No Android e iOS, carrega o módulo nativo sob demanda
-//   const {
-//     BannerAd,
-//     BannerAdSize,
-//     TestIds,
-//   } = require("react-native-google-mobile-ads") as typeof import("react-native-google-mobile-ads");
-
-//   const adUnitId = __DEV__
-//     ? TestIds.ADAPTIVE_BANNER
-//     : Platform.select({
-//         android: "ca-app-pub-SEU_ID/SEU_BLOCO_ANDROID",
-//         ios: "ca-app-pub-SEU_ID/SEU_BLOCO_IOS",
-//       })!;
-
-//   return (
-//     <View style={estilos.banner} accessibilityLabel="Espaço de anúncio">
-//       <BannerAd
-//         unitId={adUnitId}
-//         size={BannerAdSize.ANCHORED_ADAPTIVE_BANNER}
-//         onAdFailedToLoad={(erro) => {
-//           console.log("Erro ao carregar banner:", erro);
-//         }}
-//       />
-//     </View>
-//   );
-// }

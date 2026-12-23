@@ -15,8 +15,8 @@ import {
   RECOMPENSAS,
   estaDesbloqueada,
   proximoMarco,
+  tituloDoNivel,
 } from "@/gamificacao/recompensas";
-import { tituloDoNivel } from "@/gamificacao/titulos";
 import { useEstilosPerfil } from "@/styles/telas/perfil";
 import { listarConclusoes } from "@/utils/armazenamento";
 import { chaveHoje } from "@/utils/datas";

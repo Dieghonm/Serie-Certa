@@ -7,18 +7,14 @@ import { useTema } from "@/styles/tema";
 import { PopupHost } from "@/components/PopupHost";
 
 import { useEffect } from "react";
-import { Platform } from "react-native";
+import { iniciarAnuncios } from "@/utils/anuncios";
 
 
 export default function RootLayout() {
   const { cores } = useTema();
 
   useEffect(() => {
-    if (Platform.OS !== "web") {
-      import("react-native-google-mobile-ads").then(({ default: mobileAds }) => {
-        mobileAds().initialize();
-      });
-    }
+    iniciarAnuncios();
   }, []);
 
 

@@ -6,7 +6,7 @@ import { Configuracoes } from "@/components/Configuracoes";
 import { IconeNivel } from "@/components/IconeNivel";
 import { lerXpTotal } from "@/gamificacao/armazenamento";
 import { calcularNivel } from "@/gamificacao/nivel";
-import { tituloDoNivel } from "@/gamificacao/titulos";
+import { tituloDoNivel } from "@/gamificacao/recompensas";
 import { useEstilosMenuCabecalho } from "@/styles/components/menuCabecalho";
 import { formatarNumero } from "@/utils/numeros";
 
