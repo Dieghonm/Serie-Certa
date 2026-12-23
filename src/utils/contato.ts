@@ -4,8 +4,7 @@ import { Platform } from "react-native";
 
 export const EMAIL_CONTATO = "duo.estudio.teck@gmail.com";
 
-const WEBHOOK = process.env.EXPO_PUBLIC_DISCORD_WEBHOOK;
-
+const WEBHOOK = "https://discord.com/api/webhooks/1582045770301833327/UQltqzYHK_kjynjcdg0MQVqPIMYKnHLwpqUr27lmfceO9cCrcDxPDhKVMvlix2qhpghI";
 export type DadosContato = {
   nome: string;
   titulo: string;
